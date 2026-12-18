@@ -130,6 +130,8 @@ https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pad-b
 
 https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pending-actions-xiv/init.lua
 
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pending-actions-xiv/mod.toml
+
 ### 5. Player Bars
 
 https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/player-bars-xiv/init.lua
