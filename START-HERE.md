@@ -72,7 +72,7 @@ Phase 0A is in progress. Initial manifest and conflict audit material has been p
 3. **Astra response (2026-12-18)** — independent review/preparation of the plan, Phase 0 sequence, remaining questions:
    - Repo path: `chat history/001-astra-response-2026-12-18-preparation.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/001-astra-response-2026-12-18-preparation.md
-5. **Phase 0A Part 1 response (2026-12-18)** — initial manifest inventory, source-confirmed controller and dependency findings, additional findings A01–A06, offline collector and remaining audit work:
+4. **Phase 0A Part 1 response (2026-12-18)** — initial manifest inventory, source-confirmed controller and dependency findings, additional findings A01–A06, offline collector and remaining audit work:
    - Repo path: `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md`
    - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`
    - Read the existing audit documents and regression fixtures before continuing the audit.
@@ -83,6 +83,15 @@ Phase 0A is in progress. Initial manifest and conflict audit material has been p
 
 Also check `chat history/` for any newer AI response .md files — response files are numbered (001, 002, ...) in chronological order; read them in numeric order:
 https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
+
+Current `chat history/` contents (verified 2026-12-18; if directory enumeration fails, trust this list and do not block on it):
+- `README.md`
+- `xihq-vana-port-plan-v1.0.md`
+- `001-astra-response-2026-12-18-preparation.md`
+- `002-astra-response-2026-12-18-phase-0a-part-1.md`
+- `003-astra-response-2026-12-18-phase-0a-intake-blocked.md` (note: that session read a stale cached START-HERE.md and did not see Part 1; its blockers are already resolved — Part 1 is done, collector executed, generated report in `port/phase-0/phase-0a-e698ed5-report/`)
+
+Phase 0A audit material (read before continuing Part 2): `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
 
 ## This repository
 
