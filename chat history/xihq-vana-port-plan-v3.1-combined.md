@@ -2683,7 +2683,6 @@ Keep it optional.
 Enable only if:
 
 - The existing behavior is useful to the user.
-- Server policy permits it.
 - Its observed refusal behavior is correct on CatsEyeXI.
 - It does not obscure casting or action labels.
 
@@ -4161,11 +4160,12 @@ Do not interpret separate packaging as permission to bypass server rules.
 
 ## 18.3 Server compatibility
 
+CatsEyeXI permission has already been obtained. Do not ask CatsEyeXI staff for permission again, and do not gate development or testing on obtaining approval.
+
 Retain all CatsEyeXI compatibility gates from version 1.0.
 
 In particular:
 
-- Client permission.
 - Intended addon behavior.
 - Expanded inventory correctness.
 - Custom item interpretation.
@@ -4175,11 +4175,6 @@ In particular:
 - Marker permissions.
 - Action sequencing restrictions.
 
-Do not assume that an existing implementation is automatically permitted merely because it already works technically.
-
-CatsEyeXI addon policy reference:
-
-https://catseyexi.com/addon-policy
 
 ## 18.4 Inventory safety procedure
 
@@ -5742,13 +5737,9 @@ Use the user's exact delivered archive if it differs from the public branch.
 
 ---
 
-## 27.6 Server policy
+## 27.6 Server permission
 
-CatsEyeXI addon policy:
-
-https://catseyexi.com/addon-policy
-
-Confirm the applicable policy and obtain any required approval before real gameplay testing of active controller behavior.
+CatsEyeXI permission has already been obtained. Do not ask for it again.
 
 ---
 
@@ -5783,7 +5774,7 @@ These are options, not decisions. Default remains v3.0 above.
 | xiv-rdm-buffs | REWORK: keep, controller-oriented rows | INTEGRATE into core | If //buffs collision + mouse rows make standalone maintenance not worth it |
 | suggestions | OPTIONAL | DROP entirely | If combat-menu density / suggestion evaluation cost shows in Phase 0 benchmarks |
 | xiv-parser | OPTIONAL | DROP (unload in 60fps profile; hidden != inactive) | If parser polling costs measurable frame time even hidden |
-| pending-actions-xiv | OPTIONAL | UNDECIDED: test before enabling (packet permission, CatsEyeXI policy, stock duplication, accuracy) | Always test first; alternative is stricter gating of the same optional status |
+| pending-actions-xiv | OPTIONAL | UNDECIDED: test before enabling (packet permission, stock duplication, accuracy) | Always test first; alternative is stricter gating of the same optional status |
 | xiv-enemy-info | ADAPT, Start capture removed (lines 535-560) | KEEP + patch Start | Same outcome; v3.0 detail preferred |
 
 ## A.2 Alternative consolidation scope
@@ -5796,7 +5787,7 @@ Trade-off: fewer independent mods / single ownership afterwards, but larger upfr
 - Performance budget must cover entire enabled ecosystem, not just new core; retained mods are not free. (v3.0 Phase 0E A/B/C measurement covers this; keep v2.0 framing as acceptance criterion.)
 - Target Bar is shared provider for Party List/Focus/Enemy Info; Timers is shared service — do not treat retained mods as isolated. (Consistent with v3.0.)
 - Parser hidden is not necessarily inactive — verify unload vs hide in benchmarks.
-- Pending Actions packet-reading permission needs CatsEyeXI policy check before enabling.
+- Pending Actions packet-reading permission should be tested before enabling.
 - Enemy Info Start + HUD Toggles Back conflicts must be resolved before visual work. (Same in v3.0.)
 
 ## A.4 Points v3.0 has that v2.0 missed (keep from base)

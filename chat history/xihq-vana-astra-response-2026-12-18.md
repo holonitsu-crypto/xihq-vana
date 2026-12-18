@@ -774,33 +774,9 @@ The engineering plan's performance targets are:
 
 These are development targets, not measured results or guarantees. (muse.ai)
 
-## 12. Server policy — important finding
+## 12. Server permission
 
-I checked the official CatsEyeXI addon policy.
-
-It distinguishes between cosmetic/accessibility changes, informational displays, attended active helpers, unattended automation and cheating.
-
-The important part for this project is that unlisted active gameplay addons require review before use, even when the player is actively present.
-
-Purely informational and cosmetic functionality is generally treated differently. (catseyexi.com)
-
-I also did not find an explicit mention of Vana on the policy page itself. (catseyexi.com)
-
-Therefore, if you already have confirmation from CatsEyeXI staff regarding Vana Client or your specific controller mods, please provide it.
-
-Otherwise, I recommend eventually sending them something like:
-
-> Hello, I am developing a controller-accessibility and interface addon for Vana Client Android.
->
-> The addon is intended to provide a cross-hotbar, controller navigation, HUD focus and targeting accessibility.
->
-> Gameplay actions would require deliberate individual physical controller input. It would not perform unattended gameplay, automated rotations, automated movement, automatic claiming or bypass normal gameplay restrictions.
->
-> Could you confirm whether Vana Client Android is permitted and whether this type of controller addon requires individual approval before testing on CatsEyeXI?
-
-This does not prevent source auditing, offline development or preparation of passive diagnostics.
-
-It is a gate before active gameplay testing on the server.
+CatsEyeXI permission has already been obtained. Do not ask CatsEyeXI staff for permission again, and do not gate development or testing on obtaining approval.
 
 ## 13. Testing and release strategy
 
@@ -886,7 +862,6 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 - ☐ Screenshots.
 - ☐ Existing build and testing scripts.
 - ☐ Performance measurements.
-- ☐ Server approval for active behavior.
 
 ### Do not do yet
 
@@ -910,7 +885,7 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 | Visual preservation requirements | ✅ Established |
 | Development roadmap | ✅ Established |
 | Initial GitHub accessibility | ✅ Confirmed |
-| Initial server policy review | ✅ Completed |
+| CatsEyeXI permission | ✅ Obtained |
 | Exact installed environment | 🟡 Awaiting confirmation |
 | Original v1.0 requirements | 🟡 Awaiting document |
 | Full source audit | ⏳ Next task |
