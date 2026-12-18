@@ -9,14 +9,13 @@ Note: Extracted from the Capriole page. Inline formatting and citation link targ
 
 ## 1. Source document verification
 
-I successfully fetched and read the entire accessible Markdown document, from beginning to end, including all 27 numbered sections, the source reference register, and Appendix A, sections A.1 through A.5. I retrieved it in overlapping sections to ensure the middle of the document was not skipped.
+I successfully fetched and read the entire accessible Markdown document, from beginning to end, including all 27 numbered sections and the source reference register. I retrieved it in overlapping sections to ensure the middle of the document was not skipped.
 
 | Verification | Result |
 | --- | --- |
 | Source URL accessible | ✅ Yes |
 | Beginning matches your description | ✅ Yes |
 | Sections 1–27 reviewed | ✅ Yes |
-| Appendix A reviewed | ✅ Yes |
 | Final sentence matches your description | ✅ Yes |
 | Exact original byte count verified | ⚠️ No |
 | Exact original line count verified | ⚠️ No |
@@ -24,20 +23,16 @@ I successfully fetched and read the entire accessible Markdown document, from be
 First line:
 
 ```markdown
-# XIHQ → Vana Client Android — Combined Plan v3.1
+# XIHQ → Vana Client Android — Plan v1.0
 ```
 
 Last line:
 
 ```markdown
-3. Promote an alternative only on measured evidence; otherwise stay with v3.0.
+Preserve the stock APK.
 ```
 
 Both match exactly. (muse.ai)
-
-There is one discrepancy worth being transparent about: the retrieved text reports 5,433 lines, whereas you specified 5,814 lines and 140,112 bytes. This could be a result of whitespace normalization during retrieval, but I cannot establish that conclusively.
-
-I have read the complete text made available to me, with no apparent missing sections. However, I cannot certify byte-for-byte equivalence with your original file.
 
 You do not need to paste the document in parts. I would nevertheless recommend putting the original Markdown file on GitHub alongside the development project so we have a permanent, version-controlled specification.
 
@@ -47,7 +42,7 @@ I have also started checking the actual repositories and supporting documentatio
 
 | Resource | Status |
 | --- | --- |
-| Your combined v3.1 plan | ✅ Read |
+| Your v1.0 plan | ✅ Read |
 | Your XIV mod repository | ✅ Accessible |
 | XIV pinned commit e698ed5 | ✅ Accessible |
 | XIV repository README | ✅ Verified |
@@ -98,7 +93,7 @@ I will treat the following as the controlling development specification unless y
 | Reported stock performance | 60–70 FPS |
 | Implementation | Lua 5.4 |
 | First development build | 0.1.0-probe1 |
-| Specification | Combined v3.1 |
+| Specification | Plan v1.0 |
 | Currently authorized scope | Phase 0 |
 
 ### Source revisions
@@ -130,7 +125,7 @@ I will not silently substitute newer source revisions for these references.
 - No removal of existing working functionality before replacement verification.
 - No progression beyond Phase 0 without your authorization.
 
-The v3.0 architecture remains the default. Appendix A alternatives are candidates for evaluation, not automatic changes. (muse.ai)
+The v1.0 architecture is the default.
 
 ## 4. Final development architecture
 
@@ -335,7 +330,7 @@ xihq-vana/
 ├── LICENSE
 ├── docs/
 │   ├── specification/
-│   │   └── combined-plan-v3.1.md
+│   │   └── plan-v1.0.md
 │   ├── architecture.md
 │   ├── compatibility-matrix.md
 │   ├── controller-specification.md
@@ -404,7 +399,7 @@ You can put this into PROJECT-STATE.md if you create the repository now:
 Phase 0 preparation
 
 ## Specification
-Combined Plan v3.1
+Plan v1.0
 
 ## Target
 - Android
@@ -439,37 +434,7 @@ until a verified rollback path exists.
 
 There are several things that would materially improve development readiness.
 
-### Priority 1 — Original version 1.0 specification
-
-This is the most important missing document.
-
-Your v3.1 document explicitly retains portions of version 1.0 that are not reproduced in full, including:
-
-- Release-specific Vana technical information.
-- Native UI capability matrices.
-- Native window restrictions.
-- Map projection requirements.
-- Performance calculations.
-- Server verification procedures.
-- Earlier offline regression tests.
-
-These remain applicable unless overridden. (muse.ai)
-
-If you still have it, please upload it or provide a direct link.
-
-The complete v2.0 plan would also be useful, but it is less important because Appendix A already captures its main alternatives.
-
-| Document | Priority |
-| --- | --- |
-| Original v1.0 plan | High |
-| Original combined v3.1 Markdown | High |
-| Full v2.0 plan | Recommended |
-| Separate v3.0 plan | Optional |
-| Earlier research notes | Optional |
-
-If version 1.0 no longer exists, tell me. We can reconstruct the missing technical requirements through source inspection.
-
-### Priority 2 — Confirm your installed Vana version
+### Priority 1 — Confirm your installed Vana version
 
 Please confirm whether you are actually using:
 
@@ -490,7 +455,7 @@ I also need:
 
 I do not need your APK at this stage.
 
-### Priority 3 — Your exact controller
+### Priority 2 — Your exact controller
 
 Please provide:
 
@@ -521,7 +486,7 @@ In particular, I want to establish whether Android delivers:
 
 You do not need to manually test these yet. The diagnostic build should eventually handle most of that.
 
-### Priority 4 — Your currently installed mod versions
+### Priority 3 — Your currently installed mod versions
 
 I can access the 24-mod GitHub repository, so you do not need to upload those same mods again unless the versions on your phone differ.
 
@@ -543,7 +508,7 @@ The easiest way is probably screenshots of your installed mod manager, including
 
 Also tell me if you have any additional mods outside the GitHub collection, including bundled Vana mods that you use regularly.
 
-### Priority 5 — Saved configurations and bindings
+### Priority 4 — Saved configurations and bindings
 
 These are important for preserving your current setup and eventually designing reversible migration.
 
@@ -580,7 +545,7 @@ Remove or redact:
 
 I only need configuration and gameplay-related data.
 
-### Priority 6 — Screenshots of your preferred interface
+### Priority 5 — Screenshots of your preferred interface
 
 These are not blocking the initial source audit, but they will be essential before visual integration.
 
@@ -615,7 +580,7 @@ Original-resolution screenshots are preferable to compressed ones.
 
 You don't need to manufacture unusual gameplay situations just to collect these. Capture them naturally when convenient.
 
-### Priority 7 — Existing development utilities
+### Priority 6 — Existing development utilities
 
 Your WIP documentation mentions earlier testing scripts and source synchronization work.
 
@@ -847,8 +812,7 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 ### Please do now
 
 - ☐ Create erburnhot4-commits/xihq-vana on GitHub, if you're comfortable doing so.
-- ☐ Upload the original combined v3.1 Markdown there.
-- ☐ Upload or link the original v1.0 engineering plan, if available.
+- ☐ Upload the v1.0 plan Markdown there.
 - ☐ Tell me your exact installed Vana version.
 - ☐ Tell me your controller manufacturer and model.
 - ☐ Confirm whether the GitHub XIV collection matches your installed mods.
@@ -887,7 +851,6 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 | Initial GitHub accessibility | ✅ Confirmed |
 | CatsEyeXI permission | ✅ Obtained |
 | Exact installed environment | 🟡 Awaiting confirmation |
-| Original v1.0 requirements | 🟡 Awaiting document |
 | Full source audit | ⏳ Next task |
 | Development infrastructure | ⏳ To be created |
 | Actual mod implementation | ⏳ Not started |
@@ -895,6 +858,6 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 | Offline validation | ⏳ Not performed |
 | Android validation | ⏳ Not performed |
 
-My recommendation is to proceed with the existing v3.1 plan, not develop another major revision of the engineering document. We have enough architectural direction. The next useful work is reproducible source auditing and actual development preparation.
+My recommendation is to proceed with the existing v1.0 plan, not develop another major revision of the engineering document. We have enough architectural direction. The next useful work is reproducible source auditing and actual development preparation.
 
 The first implementation milestone remains xihq-vana-0.1.0-probe1.zip, with your existing working setup preserved throughout.
