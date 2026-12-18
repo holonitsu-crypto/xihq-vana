@@ -1,0 +1,52 @@
+{
+  "android_tested": false,
+  "audit_part": 2,
+  "bundle_differences": 5,
+  "compiler": "Lua 5.4.7  Copyright (C) 1994-2024 Lua.org, PUC-Rio",
+  "counts": {
+    "asset_candidate_count": 3937,
+    "embedded_module_candidates": 125,
+    "lua_file_count": 230,
+    "manifest_count": 24,
+    "tracked_objects": 4201
+  },
+  "embedded_status_references": 868,
+  "errors": [],
+  "literal_asset_candidates": 2816,
+  "literal_import_candidates": 303,
+  "loader_candidates": 13,
+  "lua_mod_code_executed": false,
+  "lua_syntax_checks": 355,
+  "lua_syntax_failures": 0,
+  "lua_syntax_requested": true,
+  "mechanical_checks_passed": true,
+  "no_permission_manifests": [
+    "player-bars-xiv",
+    "timers",
+    "xiv-config",
+    "xiv-parser",
+    "xiv-skillchain"
+  ],
+  "non_png_asset_candidates": 270,
+  "permission_counts": {
+    "actions": 10,
+    "automation": 1,
+    "input.capture": 4,
+    "packets.read": 1,
+    "ui.native": 11
+  },
+  "phase": "0A",
+  "png_pixel_decode_performed": false,
+  "png_structure_checks": 3667,
+  "project": "xihq-vana",
+  "remaining_nonasset_objects": 10,
+  "reported_command_collisions": [
+    "buffs"
+  ],
+  "revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd",
+  "schema": 1,
+  "semantic_audit_complete": false,
+  "unresolved_literal_asset_candidates": 87,
+  "unresolved_literal_import_candidates": 0,
+  "warnings": []
+}

@@ -1,0 +1,1127 @@
+[
+  {
+    "bundle": "focus-target-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "71a5d3a87c723a602f3245e15e1c869c3cbd06267ee72d5a44dfacee2defb7a9",
+    "loose": "focus-target-xiv/src/config_schema.lua",
+    "loose_normalized_sha256": "71a5d3a87c723a602f3245e15e1c869c3cbd06267ee72d5a44dfacee2defb7a9",
+    "module": "src.config_schema",
+    "owner": "focus-target-xiv"
+  },
+  {
+    "bundle": "focus-target-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "focus-target-xiv/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "focus-target-xiv"
+  },
+  {
+    "bundle": "focus-target-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "focus-target-xiv/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "focus-target-xiv"
+  },
+  {
+    "bundle": "focus-target-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f278ea82e5900dc4be199fcd003f3d3ebf3cc92693655b0c58e86d66d8d4426c",
+    "loose": "focus-target-xiv/src/target_palette.lua",
+    "loose_normalized_sha256": "f278ea82e5900dc4be199fcd003f3d3ebf3cc92693655b0c58e86d66d8d4426c",
+    "module": "src.target_palette",
+    "owner": "focus-target-xiv"
+  },
+  {
+    "bundle": "focus-target-xiv/_m18_01.lua",
+    "comparison": "DIFFERENT",
+    "embedded_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "loose": "focus-target-xiv/src/xiv.lua",
+    "loose_normalized_sha256": "5295afa9b494e5df514994668551d805bd4b9db768244b290f451fc3b2e6d2ce",
+    "module": "src.xiv",
+    "owner": "focus-target-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "17b44874446a4c3ad89aa9502d50b59a90ee8a463ca69da10dc566431cbd3364",
+    "loose": "hotbars-xiv/src/builder.lua",
+    "loose_normalized_sha256": "17b44874446a4c3ad89aa9502d50b59a90ee8a463ca69da10dc566431cbd3364",
+    "module": "src.builder",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "2aa02729bcfa97e748660b9fe0a9f523a674822a237202be963c24bbf551afe2",
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "loose_normalized_sha256": "2aa02729bcfa97e748660b9fe0a9f523a674822a237202be963c24bbf551afe2",
+    "module": "src.jobs",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "50a68edc63555b32690ddc188dba52a312ffb1bd1884f9557a56bca28027d8bb",
+    "loose": "hotbars-xiv/src/data.lua",
+    "loose_normalized_sha256": "50a68edc63555b32690ddc188dba52a312ffb1bd1884f9557a56bca28027d8bb",
+    "module": "src.data",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5b86467c03fd3c6d723ac3f4d10fcac2ea0ae2165ef0fd808c9fdedb76322a18",
+    "loose": "hotbars-xiv/src/actions.lua",
+    "loose_normalized_sha256": "5b86467c03fd3c6d723ac3f4d10fcac2ea0ae2165ef0fd808c9fdedb76322a18",
+    "module": "src.actions",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a2c5d4075e9dad71fa116ba5ec1c190bc97bb8e952ca76d14a435927ef9ec578",
+    "loose": "hotbars-xiv/src/runner.lua",
+    "loose_normalized_sha256": "a2c5d4075e9dad71fa116ba5ec1c190bc97bb8e952ca76d14a435927ef9ec578",
+    "module": "src.runner",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "d49f9c60c322aae965e79fb5eef46085e2a7d539fc20ae21694df253c5b4fa96",
+    "loose": "hotbars-xiv/src/chooser.lua",
+    "loose_normalized_sha256": "d49f9c60c322aae965e79fb5eef46085e2a7d539fc20ae21694df253c5b4fa96",
+    "module": "src.chooser",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "33d5d452ec679f9fc62e70fc81a73721734eb4ba948151979f87524c00653fd7",
+    "loose": "hotbars-xiv/src/keys.lua",
+    "loose_normalized_sha256": "33d5d452ec679f9fc62e70fc81a73721734eb4ba948151979f87524c00653fd7",
+    "module": "src.keys",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "c3281e774a6103825cebe993ff64356d1158227287a4806ab0e7dd818ac5edce",
+    "loose": "hotbars-xiv/src/ghost.lua",
+    "loose_normalized_sha256": "c3281e774a6103825cebe993ff64356d1158227287a4806ab0e7dd818ac5edce",
+    "module": "src.ghost",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f2d66ea8b4b53e4e343f33913d5d44b8d83f73e49938504e443a3968a0b15154",
+    "loose": "hotbars-xiv/src/palette.lua",
+    "loose_normalized_sha256": "f2d66ea8b4b53e4e343f33913d5d44b8d83f73e49938504e443a3968a0b15154",
+    "module": "src.palette",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d",
+    "loose": "hotbars-xiv/src/style.lua",
+    "loose_normalized_sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d",
+    "module": "src.style",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "6d5ae2e95118a3b65c75d222d180b7707111809c01313b5326e7037767de451b",
+    "loose": "hotbars-xiv/src/bar.lua",
+    "loose_normalized_sha256": "6d5ae2e95118a3b65c75d222d180b7707111809c01313b5326e7037767de451b",
+    "module": "src.bar",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_05.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "4df14c9cb80f214798da38ee67b8ab3d5b99fd721e7d722d8eb60fe78530436f",
+    "loose": "hotbars-xiv/src/manager.lua",
+    "loose_normalized_sha256": "4df14c9cb80f214798da38ee67b8ab3d5b99fd721e7d722d8eb60fe78530436f",
+    "module": "src.manager",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "b3cd6daec131188de6b77c25bbd46f86af0e40d7e27f3cb471e0cacfd69f29aa",
+    "loose": "hotbars-xiv/src/menu.lua",
+    "loose_normalized_sha256": "b3cd6daec131188de6b77c25bbd46f86af0e40d7e27f3cb471e0cacfd69f29aa",
+    "module": "src.menu",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "hotbars-xiv/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e0c45ddf1616f8b2671c55eee87efe5588bbbf1e5b443ee5c385489702ea0e0a",
+    "loose": "hotbars-xiv/src/stock.lua",
+    "loose_normalized_sha256": "e0c45ddf1616f8b2671c55eee87efe5588bbbf1e5b443ee5c385489702ea0e0a",
+    "module": "src.stock",
+    "owner": "hotbars-xiv"
+  },
+  {
+    "bundle": "player-bars-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "1222503a567616801d8cad36bec037718ae3c5be8c8d801b24e949820d7b5c4a",
+    "loose": "player-bars-xiv/src/config_schema.lua",
+    "loose_normalized_sha256": "1222503a567616801d8cad36bec037718ae3c5be8c8d801b24e949820d7b5c4a",
+    "module": "src.config_schema",
+    "owner": "player-bars-xiv"
+  },
+  {
+    "bundle": "player-bars-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "player-bars-xiv/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "player-bars-xiv"
+  },
+  {
+    "bundle": "player-bars-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "player-bars-xiv/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "player-bars-xiv"
+  },
+  {
+    "bundle": "player-bars-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f9d35b74d9ac8a134c58397429426fcc5d880a2fa2922477f366c9752d6508fe",
+    "loose": "player-bars-xiv/src/vitals.lua",
+    "loose_normalized_sha256": "f9d35b74d9ac8a134c58397429426fcc5d880a2fa2922477f366c9752d6508fe",
+    "module": "src.vitals",
+    "owner": "player-bars-xiv"
+  },
+  {
+    "bundle": "player-bars-xiv/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "loose": "player-bars-xiv/src/xiv.lua",
+    "loose_normalized_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "module": "src.xiv",
+    "owner": "player-bars-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "40a43dfc400214b17f8e8bac98ef55a2d9fa7418e80e6d188f77bfb9f7d4b2df",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_000.lua",
+    "loose_normalized_sha256": "40a43dfc400214b17f8e8bac98ef55a2d9fa7418e80e6d188f77bfb9f7d4b2df",
+    "module": "src.budget_data.src_status_map_000",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "72e5d331294f3af6b137b119ae93cab6f9cf7894d3ffcec30c93f1343612bc60",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_001.lua",
+    "loose_normalized_sha256": "72e5d331294f3af6b137b119ae93cab6f9cf7894d3ffcec30c93f1343612bc60",
+    "module": "src.budget_data.src_status_map_001",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f688c8143b9f22e9b5f022f7bf5fd9fd2b952a6f13f70297874c86227a6a32e0",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_002.lua",
+    "loose_normalized_sha256": "f688c8143b9f22e9b5f022f7bf5fd9fd2b952a6f13f70297874c86227a6a32e0",
+    "module": "src.budget_data.src_status_map_002",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ba0b6bc83612a51a3b193fed248a512954e7ef8461a616f20ac9c4bbdc40785b",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_003.lua",
+    "loose_normalized_sha256": "ba0b6bc83612a51a3b193fed248a512954e7ef8461a616f20ac9c4bbdc40785b",
+    "module": "src.budget_data.src_status_map_003",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "c8cd607a028c0c26ee4d9be1299d87cb3dc9b6f6c5d13723f164b69b10a753ec",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_004.lua",
+    "loose_normalized_sha256": "c8cd607a028c0c26ee4d9be1299d87cb3dc9b6f6c5d13723f164b69b10a753ec",
+    "module": "src.budget_data.src_status_map_004",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e811bd5cf9a567309943bbbd27c6c1a4e4dbecf3db489f9faacd5f30b23e8334",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_005.lua",
+    "loose_normalized_sha256": "e811bd5cf9a567309943bbbd27c6c1a4e4dbecf3db489f9faacd5f30b23e8334",
+    "module": "src.budget_data.src_status_map_005",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "bc946cf31114bc83c5cf3fc9427f45fa8e403f8ac0743b81921b95a481e7e126",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_006.lua",
+    "loose_normalized_sha256": "bc946cf31114bc83c5cf3fc9427f45fa8e403f8ac0743b81921b95a481e7e126",
+    "module": "src.budget_data.src_status_map_006",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "19c4e3a5b2253abc5e75baaff5675d2e0dd5af29c10f921cd15856ed19e75251",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_007.lua",
+    "loose_normalized_sha256": "19c4e3a5b2253abc5e75baaff5675d2e0dd5af29c10f921cd15856ed19e75251",
+    "module": "src.budget_data.src_status_map_007",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "2ff0afe55885ce3a96fa8571e7540fa05b4abf59b3fa40bbb8932218ad90dfaa",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_008.lua",
+    "loose_normalized_sha256": "2ff0afe55885ce3a96fa8571e7540fa05b4abf59b3fa40bbb8932218ad90dfaa",
+    "module": "src.budget_data.src_status_map_008",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a3e8c65110c65db2539ee80758dbcde1db14ff50db08a007d4801f0b0932cedf",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_009.lua",
+    "loose_normalized_sha256": "a3e8c65110c65db2539ee80758dbcde1db14ff50db08a007d4801f0b0932cedf",
+    "module": "src.budget_data.src_status_map_009",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "1fafa34177d0c4b911313b929fe31b35de2a60a6f2fb01dcff2947a55f10eab0",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_010.lua",
+    "loose_normalized_sha256": "1fafa34177d0c4b911313b929fe31b35de2a60a6f2fb01dcff2947a55f10eab0",
+    "module": "src.budget_data.src_status_map_010",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "2667448adb64700dc44a9fda72f6f3d7fb63cfbbafbea5576043252d3717f1d7",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_011.lua",
+    "loose_normalized_sha256": "2667448adb64700dc44a9fda72f6f3d7fb63cfbbafbea5576043252d3717f1d7",
+    "module": "src.budget_data.src_status_map_011",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e5ad13f719516f581e74db0a7ae1069f234e26cbed13e874837ec2ffd1e2be8a",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_012.lua",
+    "loose_normalized_sha256": "e5ad13f719516f581e74db0a7ae1069f234e26cbed13e874837ec2ffd1e2be8a",
+    "module": "src.budget_data.src_status_map_012",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "2a09ce61e3be588cd1abb1ae6af4bf936ffc751f4dfa97f213466c4106fa61b0",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_013.lua",
+    "loose_normalized_sha256": "2a09ce61e3be588cd1abb1ae6af4bf936ffc751f4dfa97f213466c4106fa61b0",
+    "module": "src.budget_data.src_status_map_013",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "0a5d1a400a1c92718943125b8733f74368817dc6bb9fa0bdf3b8bac2a1bc028c",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_014.lua",
+    "loose_normalized_sha256": "0a5d1a400a1c92718943125b8733f74368817dc6bb9fa0bdf3b8bac2a1bc028c",
+    "module": "src.budget_data.src_status_map_014",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "43c63629ff143e240d9c5d3cfa5140e013114cbcc11260f960b2ee2e36a4889a",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_015.lua",
+    "loose_normalized_sha256": "43c63629ff143e240d9c5d3cfa5140e013114cbcc11260f960b2ee2e36a4889a",
+    "module": "src.budget_data.src_status_map_015",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "14321d1fba4669f2ee45cbd3f665bd882a558eff7a4ae7faa742febb05925a84",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_016.lua",
+    "loose_normalized_sha256": "14321d1fba4669f2ee45cbd3f665bd882a558eff7a4ae7faa742febb05925a84",
+    "module": "src.budget_data.src_status_map_016",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "aab2069edacb9a94f852445d70bb17867e63e72e2eb72d7c20ec5619fdde9b7b",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_017.lua",
+    "loose_normalized_sha256": "aab2069edacb9a94f852445d70bb17867e63e72e2eb72d7c20ec5619fdde9b7b",
+    "module": "src.budget_data.src_status_map_017",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "0781bb6223a24c9a40f53ef6213dff532426ba736feeb50abb506f4118264508",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_018.lua",
+    "loose_normalized_sha256": "0781bb6223a24c9a40f53ef6213dff532426ba736feeb50abb506f4118264508",
+    "module": "src.budget_data.src_status_map_018",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ddadd3347ec8ce6a60863b52bfb7607836925d08a22c52909d1149fc106e6a78",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_019.lua",
+    "loose_normalized_sha256": "ddadd3347ec8ce6a60863b52bfb7607836925d08a22c52909d1149fc106e6a78",
+    "module": "src.budget_data.src_status_map_019",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_05.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e8e200491e5a73a8a04b02f5813faaa0f6e556525578a98a0f62c59abb7cc59d",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_020.lua",
+    "loose_normalized_sha256": "e8e200491e5a73a8a04b02f5813faaa0f6e556525578a98a0f62c59abb7cc59d",
+    "module": "src.budget_data.src_status_map_020",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_05.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "0601a81656503b81d2330505897ea00d7c138066c22bd9ab73d67f9cbc0be8cb",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_021.lua",
+    "loose_normalized_sha256": "0601a81656503b81d2330505897ea00d7c138066c22bd9ab73d67f9cbc0be8cb",
+    "module": "src.budget_data.src_status_map_021",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_05.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f2b7a334ab31c7774279629eae3454529c17a16e872a7f3ffa263cb6d4d90198",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_022.lua",
+    "loose_normalized_sha256": "f2b7a334ab31c7774279629eae3454529c17a16e872a7f3ffa263cb6d4d90198",
+    "module": "src.budget_data.src_status_map_022",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_05.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "636466796eb9370ce347c189241061c612b4d78a6e2a8a02dfc146dcab28f6d8",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_023.lua",
+    "loose_normalized_sha256": "636466796eb9370ce347c189241061c612b4d78a6e2a8a02dfc146dcab28f6d8",
+    "module": "src.budget_data.src_status_map_023",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "2321923597833a60a3e26571c5add305732da5e11463e2727fb4966cb132e212",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_024.lua",
+    "loose_normalized_sha256": "2321923597833a60a3e26571c5add305732da5e11463e2727fb4966cb132e212",
+    "module": "src.budget_data.src_status_map_024",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "d4db4f33b04a49b874cc4a7ea61d44c18560be4ab4bacc7ff65ad283cbfd8bf6",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_025.lua",
+    "loose_normalized_sha256": "d4db4f33b04a49b874cc4a7ea61d44c18560be4ab4bacc7ff65ad283cbfd8bf6",
+    "module": "src.budget_data.src_status_map_025",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e9bb30e1abb6f6a1787ae1ea07951e5be472fe9c5be187bdf76c25ce02b0f01b",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_026.lua",
+    "loose_normalized_sha256": "e9bb30e1abb6f6a1787ae1ea07951e5be472fe9c5be187bdf76c25ce02b0f01b",
+    "module": "src.budget_data.src_status_map_026",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "53437a72ac4d92a4233d77032031bc5dc85bf9929a3b30becbedd9ddeceabd87",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_027.lua",
+    "loose_normalized_sha256": "53437a72ac4d92a4233d77032031bc5dc85bf9929a3b30becbedd9ddeceabd87",
+    "module": "src.budget_data.src_status_map_027",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_07.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "6867ec937c5280c6aa92cccc33d474ea3fed91b10e741693b82ee53ac30d00a5",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_028.lua",
+    "loose_normalized_sha256": "6867ec937c5280c6aa92cccc33d474ea3fed91b10e741693b82ee53ac30d00a5",
+    "module": "src.budget_data.src_status_map_028",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_07.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f2093fc06db35146b8f3344d48234c6ba2c6a992cf26efd81ecf322b47fa268a",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_029.lua",
+    "loose_normalized_sha256": "f2093fc06db35146b8f3344d48234c6ba2c6a992cf26efd81ecf322b47fa268a",
+    "module": "src.budget_data.src_status_map_029",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_07.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "c08de88707e642699d538d3be7ddf191cfddda12765dfcaec9cd745892efb5b6",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_030.lua",
+    "loose_normalized_sha256": "c08de88707e642699d538d3be7ddf191cfddda12765dfcaec9cd745892efb5b6",
+    "module": "src.budget_data.src_status_map_030",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_07.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e515845cfc4e47f347faced51d536f7ad636d90bf2eb433e0b97b6bf99e5fe27",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_031.lua",
+    "loose_normalized_sha256": "e515845cfc4e47f347faced51d536f7ad636d90bf2eb433e0b97b6bf99e5fe27",
+    "module": "src.budget_data.src_status_map_031",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_08.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "81d4524129e994f3092550edfadfd2a216448f7f1e6c7775745f3afae96b1e62",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_032.lua",
+    "loose_normalized_sha256": "81d4524129e994f3092550edfadfd2a216448f7f1e6c7775745f3afae96b1e62",
+    "module": "src.budget_data.src_status_map_032",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_08.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "903903538733b4fdc62422bb5d276f1e2f8bf7c15d879ce9c12e34b77dae2cd5",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_033.lua",
+    "loose_normalized_sha256": "903903538733b4fdc62422bb5d276f1e2f8bf7c15d879ce9c12e34b77dae2cd5",
+    "module": "src.budget_data.src_status_map_033",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_08.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "0bd21d612a4e36a1b6d868a0a1ca9f3a5e42d81133c32d7e33bd41169f03602f",
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_034.lua",
+    "loose_normalized_sha256": "0bd21d612a4e36a1b6d868a0a1ca9f3a5e42d81133c32d7e33bd41169f03602f",
+    "module": "src.budget_data.src_status_map_034",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_09.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "c38d71b243424a71ecde3b1e9030b3c196786d2d757e3cfd69517087e09702ce",
+    "loose": "target-bar-xiv/src/status_map.lua",
+    "loose_normalized_sha256": "c38d71b243424a71ecde3b1e9030b3c196786d2d757e3cfd69517087e09702ce",
+    "module": "src.status_map",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_09.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5a5929c14ea03f0151d45912699f86f6bb758491a8e26b0eae8ec9b99d8bda37",
+    "loose": "target-bar-xiv/src/status_observer.lua",
+    "loose_normalized_sha256": "5a5929c14ea03f0151d45912699f86f6bb758491a8e26b0eae8ec9b99d8bda37",
+    "module": "src.status_observer",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_09.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "target-bar-xiv/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_10.lua",
+    "comparison": "DIFFERENT",
+    "embedded_sha256": "1794b1afdbf2d22e4ba6aa9c9de03229783f041562eda58fb59aa68c6bd8ac1b",
+    "loose": "target-bar-xiv/src/xiv.lua",
+    "loose_normalized_sha256": "de87b068116d09221c4c27063b455e5026e98ca3daf18a4d6545e73726f8e3ca",
+    "module": "src.xiv",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_11.lua",
+    "comparison": "DIFFERENT",
+    "embedded_sha256": "8087330dd0f189ccc2d34e8d8015c52bc6b726a3fc21b39f8d523bb4c544136e",
+    "loose": "target-bar-xiv/src/combat.lua",
+    "loose_normalized_sha256": "f9c41c32790f27e4bc1a2ccbf62daccd6b613193a2dd97257bb6260915538e47",
+    "module": "src.combat",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_11.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "280adef1aa3ab2278fa19c80003eb9bfb6695f830fa26c24f9fee6478d429fd4",
+    "loose": "target-bar-xiv/src/config_schema.lua",
+    "loose_normalized_sha256": "280adef1aa3ab2278fa19c80003eb9bfb6695f830fa26c24f9fee6478d429fd4",
+    "module": "src.config_schema",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_11.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f278ea82e5900dc4be199fcd003f3d3ebf3cc92693655b0c58e86d66d8d4426c",
+    "loose": "target-bar-xiv/src/target_palette.lua",
+    "loose_normalized_sha256": "f278ea82e5900dc4be199fcd003f3d3ebf3cc92693655b0c58e86d66d8d4426c",
+    "module": "src.target_palette",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "target-bar-xiv/_m18_12.lua",
+    "comparison": "DIFFERENT",
+    "embedded_sha256": "bed8d9962aba6c99dd132d04e8edaa2df35920a826218c3a9c468cfd84c30a2a",
+    "loose": "target-bar-xiv/src/status_png.lua",
+    "loose_normalized_sha256": "281270cf52795b495b6abfd12e1c50a330ee9d717db76fa95ceda233db4cb88b",
+    "module": "src.status_png",
+    "owner": "target-bar-xiv"
+  },
+  {
+    "bundle": "timers/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "d0f1ea803f7da1505dea52c3e1afc09a13126d59046b819d8687855a7ae105a2",
+    "loose": "timers/durations.lua",
+    "loose_normalized_sha256": "d0f1ea803f7da1505dea52c3e1afc09a13126d59046b819d8687855a7ae105a2",
+    "module": "durations",
+    "owner": "timers"
+  },
+  {
+    "bundle": "timers/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "931ba4c46f9e9e3538d213bab95e2382f13da105e3d1661e88191826749eda6e",
+    "loose": "timers/engine.lua",
+    "loose_normalized_sha256": "931ba4c46f9e9e3538d213bab95e2382f13da105e3d1661e88191826749eda6e",
+    "module": "engine",
+    "owner": "timers"
+  },
+  {
+    "bundle": "timers/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f8ddb02e349a70ccfba020552e4374da0ccf10911c631e6c8909d789fdc46089",
+    "loose": "timers/rows.lua",
+    "loose_normalized_sha256": "f8ddb02e349a70ccfba020552e4374da0ccf10911c631e6c8909d789fdc46089",
+    "module": "rows",
+    "owner": "timers"
+  },
+  {
+    "bundle": "xiv-aggro/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "852e94c1b96208ec20cdd8c454d9c6851870af5652866bd04b3fd11108299e6f",
+    "loose": "xiv-aggro/src/config_schema.lua",
+    "loose_normalized_sha256": "852e94c1b96208ec20cdd8c454d9c6851870af5652866bd04b3fd11108299e6f",
+    "module": "src.config_schema",
+    "owner": "xiv-aggro"
+  },
+  {
+    "bundle": "xiv-aggro/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-aggro/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-aggro"
+  },
+  {
+    "bundle": "xiv-aggro/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "xiv-aggro/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "xiv-aggro"
+  },
+  {
+    "bundle": "xiv-aggro/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5613981378c34de3a3459f197b88a47ab837cd77c3d59ef64f1c4f4445531015",
+    "loose": "xiv-aggro/src/observer.lua",
+    "loose_normalized_sha256": "5613981378c34de3a3459f197b88a47ab837cd77c3d59ef64f1c4f4445531015",
+    "module": "src.observer",
+    "owner": "xiv-aggro"
+  },
+  {
+    "bundle": "xiv-aggro/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "loose": "xiv-aggro/src/xiv.lua",
+    "loose_normalized_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "module": "src.xiv",
+    "owner": "xiv-aggro"
+  },
+  {
+    "bundle": "xiv-cast-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5c2b1ca8a973bf603e72525f31d22a64da5294bf015831843f0c491f362e1d15",
+    "loose": "xiv-cast-bar/src/config_schema.lua",
+    "loose_normalized_sha256": "5c2b1ca8a973bf603e72525f31d22a64da5294bf015831843f0c491f362e1d15",
+    "module": "src.config_schema",
+    "owner": "xiv-cast-bar"
+  },
+  {
+    "bundle": "xiv-cast-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-cast-bar/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-cast-bar"
+  },
+  {
+    "bundle": "xiv-cast-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "xiv-cast-bar/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "xiv-cast-bar"
+  },
+  {
+    "bundle": "xiv-cast-bar/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "loose": "xiv-cast-bar/src/xiv.lua",
+    "loose_normalized_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "module": "src.xiv",
+    "owner": "xiv-cast-bar"
+  },
+  {
+    "bundle": "xiv-config/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "9e716281351bc55f1aeb9638e1389cb6c92fe6775ce0386f2fc21b26659ee61c",
+    "loose": "xiv-config/src/catalog.lua",
+    "loose_normalized_sha256": "9e716281351bc55f1aeb9638e1389cb6c92fe6775ce0386f2fc21b26659ee61c",
+    "module": "src.catalog",
+    "owner": "xiv-config"
+  },
+  {
+    "bundle": "xiv-exp-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "c8824091dfa440ac26b6b691dad5d73618358f5bea6c1d10e65bb112c4fdb404",
+    "loose": "xiv-exp-bar/src/config_schema.lua",
+    "loose_normalized_sha256": "c8824091dfa440ac26b6b691dad5d73618358f5bea6c1d10e65bb112c4fdb404",
+    "module": "src.config_schema",
+    "owner": "xiv-exp-bar"
+  },
+  {
+    "bundle": "xiv-exp-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-exp-bar/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-exp-bar"
+  },
+  {
+    "bundle": "xiv-exp-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "xiv-exp-bar/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "xiv-exp-bar"
+  },
+  {
+    "bundle": "xiv-exp-bar/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "bb7b7036788c36fde42f7356e12c38c2b6dd5bbcf66a8408647cb692a07bc916",
+    "loose": "xiv-exp-bar/src/points.lua",
+    "loose_normalized_sha256": "bb7b7036788c36fde42f7356e12c38c2b6dd5bbcf66a8408647cb692a07bc916",
+    "module": "src.points",
+    "owner": "xiv-exp-bar"
+  },
+  {
+    "bundle": "xiv-exp-bar/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13",
+    "loose": "xiv-exp-bar/src/xiv.lua",
+    "loose_normalized_sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13",
+    "module": "src.xiv",
+    "owner": "xiv-exp-bar"
+  },
+  {
+    "bundle": "xiv-notify/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "c1b4ed6bd244d655565a142285c57175d95d7964f8144fa17ca69a74ab61508a",
+    "loose": "xiv-notify/src/config_schema.lua",
+    "loose_normalized_sha256": "c1b4ed6bd244d655565a142285c57175d95d7964f8144fa17ca69a74ab61508a",
+    "module": "src.config_schema",
+    "owner": "xiv-notify"
+  },
+  {
+    "bundle": "xiv-notify/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-notify/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-notify"
+  },
+  {
+    "bundle": "xiv-notify/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "7ac9bc73c2acf37fbf2cf1114f3e3812d63e9a8517a2bf2d6a54dc851449f9b0",
+    "loose": "xiv-notify/src/inventory.lua",
+    "loose_normalized_sha256": "7ac9bc73c2acf37fbf2cf1114f3e3812d63e9a8517a2bf2d6a54dc851449f9b0",
+    "module": "src.inventory",
+    "owner": "xiv-notify"
+  },
+  {
+    "bundle": "xiv-notify/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "loose": "xiv-notify/src/xiv.lua",
+    "loose_normalized_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+    "module": "src.xiv",
+    "owner": "xiv-notify"
+  },
+  {
+    "bundle": "xiv-notify/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "aaf5a14f94563dd292ed603e5f40283a148c2621c3402fec27cdf0b4b1be50e6",
+    "loose": "xiv-notify/src/requests.lua",
+    "loose_normalized_sha256": "aaf5a14f94563dd292ed603e5f40283a148c2621c3402fec27cdf0b4b1be50e6",
+    "module": "src.requests",
+    "owner": "xiv-notify"
+  },
+  {
+    "bundle": "xiv-parser/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "0b4818de0b3fd56b21dffccc32e6b0e84fb2629a928ec66ccbe2aadc344bbbe3",
+    "loose": "xiv-parser/src/config_schema.lua",
+    "loose_normalized_sha256": "0b4818de0b3fd56b21dffccc32e6b0e84fb2629a928ec66ccbe2aadc344bbbe3",
+    "module": "src.config_schema",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-parser/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "ae5ea2e94f04031068fde6673fb7504d5cde4d8f5c9d1b7558865f8487fc12f6",
+    "loose": "xiv-parser/src/context.lua",
+    "loose_normalized_sha256": "ae5ea2e94f04031068fde6673fb7504d5cde4d8f5c9d1b7558865f8487fc12f6",
+    "module": "src.context",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-parser/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-parser/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-parser/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "xiv-parser/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-parser/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "1f50fc32fc5b194b9929fe3a5f361780d908162156b77d3190169d022818c141",
+    "loose": "xiv-parser/src/messages.lua",
+    "loose_normalized_sha256": "1f50fc32fc5b194b9929fe3a5f361780d908162156b77d3190169d022818c141",
+    "module": "src.messages",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-parser/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f9c0c0f6eeff8511395878577fbdfbbaf03a92468843833209b62d770f44ea87",
+    "loose": "xiv-parser/src/parser.lua",
+    "loose_normalized_sha256": "f9c0c0f6eeff8511395878577fbdfbbaf03a92468843833209b62d770f44ea87",
+    "module": "src.parser",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-parser/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13",
+    "loose": "xiv-parser/src/xiv.lua",
+    "loose_normalized_sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13",
+    "module": "src.xiv",
+    "owner": "xiv-parser"
+  },
+  {
+    "bundle": "xiv-party-list/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "9905190e0a83b07d1309b2638e55d7dc80af930f1ecd852e2caeee8813686706",
+    "loose": "xiv-party-list/src/config_schema.lua",
+    "loose_normalized_sha256": "9905190e0a83b07d1309b2638e55d7dc80af930f1ecd852e2caeee8813686706",
+    "module": "src.config_schema",
+    "owner": "xiv-party-list"
+  },
+  {
+    "bundle": "xiv-party-list/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-party-list/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-party-list"
+  },
+  {
+    "bundle": "xiv-party-list/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "xiv-party-list/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "xiv-party-list"
+  },
+  {
+    "bundle": "xiv-party-list/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e5415b92b639a82eeb5aefb193db30005916dea3b61e9e0705c87029dc088b4f",
+    "loose": "xiv-party-list/src/trusts.lua",
+    "loose_normalized_sha256": "e5415b92b639a82eeb5aefb193db30005916dea3b61e9e0705c87029dc088b4f",
+    "module": "src.trusts",
+    "owner": "xiv-party-list"
+  },
+  {
+    "bundle": "xiv-party-list/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "79426ab6833911232613411a60ac81a1d0ad14e1977de9381fa58e9b9719dfff",
+    "loose": "xiv-party-list/src/xiv.lua",
+    "loose_normalized_sha256": "79426ab6833911232613411a60ac81a1d0ad14e1977de9381fa58e9b9719dfff",
+    "module": "src.xiv",
+    "owner": "xiv-party-list"
+  },
+  {
+    "bundle": "xiv-party-list/_m18_02.lua",
+    "comparison": "DIFFERENT",
+    "embedded_sha256": "d151410661b7310caf649e777b1137a9bb6c34ffae48dc236e959e9b6444dc01",
+    "loose": "xiv-party-list/src/status_png.lua",
+    "loose_normalized_sha256": "08e91a60ad4437d3b1e6b58aa294ce0cfc685b98e3057e2a662e3a42202f905d",
+    "module": "src.status_png",
+    "owner": "xiv-party-list"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "fb184e515d4eb725e88866b11dae1b38b7835b7da21316e011234cc6d59c8016",
+    "loose": "xiv-skillchain/src/budget_data/sc_000.lua",
+    "loose_normalized_sha256": "fb184e515d4eb725e88866b11dae1b38b7835b7da21316e011234cc6d59c8016",
+    "module": "src.budget_data.sc_000",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "866b86bcf1a7d90bf255a4beeb36ef6b9b6eb2befbdfe7de5186771721a62cd9",
+    "loose": "xiv-skillchain/src/budget_data/sc_001.lua",
+    "loose_normalized_sha256": "866b86bcf1a7d90bf255a4beeb36ef6b9b6eb2befbdfe7de5186771721a62cd9",
+    "module": "src.budget_data.sc_001",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "e77f2ee446841664286e802972d44a8411c6c54414e0a93b3c63adf5d979c3c2",
+    "loose": "xiv-skillchain/src/budget_data/sc_002.lua",
+    "loose_normalized_sha256": "e77f2ee446841664286e802972d44a8411c6c54414e0a93b3c63adf5d979c3c2",
+    "module": "src.budget_data.sc_002",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_00.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "09c64238df1dee2c9e29edb875b4de3f08e87aaacc1eb81db9ae0a5bb90bf8c2",
+    "loose": "xiv-skillchain/src/budget_data/sc_003.lua",
+    "loose_normalized_sha256": "09c64238df1dee2c9e29edb875b4de3f08e87aaacc1eb81db9ae0a5bb90bf8c2",
+    "module": "src.budget_data.sc_003",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "79111fbbf600b29442f5bbe3b9db75d5487ee07df044b634a026e9d1e9e2c677",
+    "loose": "xiv-skillchain/src/budget_data/sc_004.lua",
+    "loose_normalized_sha256": "79111fbbf600b29442f5bbe3b9db75d5487ee07df044b634a026e9d1e9e2c677",
+    "module": "src.budget_data.sc_004",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "4125389b927ac01cd1c1d0e22bc282335158182c000d5f1399b66dc27f004b5c",
+    "loose": "xiv-skillchain/src/budget_data/sc_005.lua",
+    "loose_normalized_sha256": "4125389b927ac01cd1c1d0e22bc282335158182c000d5f1399b66dc27f004b5c",
+    "module": "src.budget_data.sc_005",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "aeeca75080014df587dc72fc6d82ab4ca54f5f9997583d115cb291515f46a7cf",
+    "loose": "xiv-skillchain/src/budget_data/sc_006.lua",
+    "loose_normalized_sha256": "aeeca75080014df587dc72fc6d82ab4ca54f5f9997583d115cb291515f46a7cf",
+    "module": "src.budget_data.sc_006",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_01.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "8ab22952b1f9956f6ebf97e84bdd32e5e8355e73685f5ae1669ea5cd2dc9aba0",
+    "loose": "xiv-skillchain/src/budget_data/sc_007.lua",
+    "loose_normalized_sha256": "8ab22952b1f9956f6ebf97e84bdd32e5e8355e73685f5ae1669ea5cd2dc9aba0",
+    "module": "src.budget_data.sc_007",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "8ae0ec17121987c3718dba83b7703c67bb0c52eb15b9238c3b2dbe2579926056",
+    "loose": "xiv-skillchain/src/budget_data/sc_008.lua",
+    "loose_normalized_sha256": "8ae0ec17121987c3718dba83b7703c67bb0c52eb15b9238c3b2dbe2579926056",
+    "module": "src.budget_data.sc_008",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a02fd9f1c5825bd156d118eb92f6815c0b4331c90d67a2355dd3d9a83a887a2a",
+    "loose": "xiv-skillchain/src/budget_data/sc_009.lua",
+    "loose_normalized_sha256": "a02fd9f1c5825bd156d118eb92f6815c0b4331c90d67a2355dd3d9a83a887a2a",
+    "module": "src.budget_data.sc_009",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a5ecc05e576cfe3da205c6dffe4ef4f729585b519d0a58aff8d0afdd24f8ce24",
+    "loose": "xiv-skillchain/src/budget_data/sc_010.lua",
+    "loose_normalized_sha256": "a5ecc05e576cfe3da205c6dffe4ef4f729585b519d0a58aff8d0afdd24f8ce24",
+    "module": "src.budget_data.sc_010",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_02.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "f70c06c11955574464c9e90b27a3707ba278509f3c3ce5d8d7e81bfd0d509ff6",
+    "loose": "xiv-skillchain/src/budget_data/sc_011.lua",
+    "loose_normalized_sha256": "f70c06c11955574464c9e90b27a3707ba278509f3c3ce5d8d7e81bfd0d509ff6",
+    "module": "src.budget_data.sc_011",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "afbf5d9950576a0ebbcea5471f12d133edcbd08f17b56dbe6a0e36d32e23a991",
+    "loose": "xiv-skillchain/src/budget_data/sc_012.lua",
+    "loose_normalized_sha256": "afbf5d9950576a0ebbcea5471f12d133edcbd08f17b56dbe6a0e36d32e23a991",
+    "module": "src.budget_data.sc_012",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "640f6fc332356fe34e5f3f98ff59c6844e9bc2363d9078d93d9b2d14170913f8",
+    "loose": "xiv-skillchain/src/budget_data/sc_013.lua",
+    "loose_normalized_sha256": "640f6fc332356fe34e5f3f98ff59c6844e9bc2363d9078d93d9b2d14170913f8",
+    "module": "src.budget_data.sc_013",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "3802154364d3a99a73de38228831a9e843d64239ef9e8df43d83e82e8efc8485",
+    "loose": "xiv-skillchain/src/budget_data/sc_014.lua",
+    "loose_normalized_sha256": "3802154364d3a99a73de38228831a9e843d64239ef9e8df43d83e82e8efc8485",
+    "module": "src.budget_data.sc_014",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "0afc8ade2d9d0f8ccf80d683045fddf19619895290134f4813fcf7906bbdbcb1",
+    "loose": "xiv-skillchain/src/sc_data.lua",
+    "loose_normalized_sha256": "0afc8ade2d9d0f8ccf80d683045fddf19619895290134f4813fcf7906bbdbcb1",
+    "module": "src.sc_data",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "3c7edbcecf04e88cff1a9d5491503d523c0e7a8bad3ef901036c0e5f009d2909",
+    "loose": "xiv-skillchain/sc.lua",
+    "loose_normalized_sha256": "3c7edbcecf04e88cff1a9d5491503d523c0e7a8bad3ef901036c0e5f009d2909",
+    "module": "sc",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_03.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "3577652aa0feb5548b8d97596d497e1ab5ad6d299f45a90a49c0cdf4bb5e694f",
+    "loose": "xiv-skillchain/src/config_schema.lua",
+    "loose_normalized_sha256": "3577652aa0feb5548b8d97596d497e1ab5ad6d299f45a90a49c0cdf4bb5e694f",
+    "module": "src.config_schema",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "loose": "xiv-skillchain/src/hud_config.lua",
+    "loose_normalized_sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d",
+    "module": "src.hud_config",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_04.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "loose": "xiv-skillchain/src/hud_drag.lua",
+    "loose_normalized_sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373",
+    "module": "src.hud_drag",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_05.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13",
+    "loose": "xiv-skillchain/src/xiv.lua",
+    "loose_normalized_sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13",
+    "module": "src.xiv",
+    "owner": "xiv-skillchain"
+  },
+  {
+    "bundle": "xiv-skillchain/_m18_06.lua",
+    "comparison": "MATCH",
+    "embedded_sha256": "1b7165ce812008b79c2e8efe734a5d3c5bbc3e65822f8222898234c2d15f71a6",
+    "loose": "xiv-skillchain/tracker.lua",
+    "loose_normalized_sha256": "1b7165ce812008b79c2e8efe734a5d3c5bbc3e65822f8222898234c2d15f71a6",
+    "module": "tracker",
+    "owner": "xiv-skillchain"
+  }
+]

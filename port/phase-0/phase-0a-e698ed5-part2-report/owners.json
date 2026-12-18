@@ -1,0 +1,202 @@
+{
+  "(root)": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 50786,
+    "files": 2,
+    "lua": 0,
+    "png": 0
+  },
+  "focus-target-xiv": {
+    "asset_bytes": 851,
+    "assets": 3,
+    "bytes": 57747,
+    "files": 12,
+    "lua": 8,
+    "png": 3
+  },
+  "hotbars-xiv": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 267433,
+    "files": 24,
+    "lua": 23,
+    "png": 0
+  },
+  "pad-bars": {
+    "asset_bytes": 9747318,
+    "assets": 1446,
+    "bytes": 10031767,
+    "files": 1458,
+    "lua": 9,
+    "png": 1446
+  },
+  "pending-actions-xiv": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 11220,
+    "files": 2,
+    "lua": 1,
+    "png": 0
+  },
+  "player-bars-xiv": {
+    "asset_bytes": 356964,
+    "assets": 912,
+    "bytes": 419454,
+    "files": 923,
+    "lua": 10,
+    "png": 912
+  },
+  "suggestions": {
+    "asset_bytes": 44825,
+    "assets": 23,
+    "bytes": 487235,
+    "files": 29,
+    "lua": 4,
+    "png": 0
+  },
+  "target-bar-xiv": {
+    "asset_bytes": 541421,
+    "assets": 285,
+    "bytes": 957290,
+    "files": 345,
+    "lua": 59,
+    "png": 285
+  },
+  "target-cycle-xiv": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 13802,
+    "files": 3,
+    "lua": 1,
+    "png": 0
+  },
+  "timers": {
+    "asset_bytes": 115051,
+    "assets": 6,
+    "bytes": 234240,
+    "files": 14,
+    "lua": 7,
+    "png": 0
+  },
+  "xiv-aggro": {
+    "asset_bytes": 77036,
+    "assets": 10,
+    "bytes": 139365,
+    "files": 20,
+    "lua": 9,
+    "png": 10
+  },
+  "xiv-buff-bar": {
+    "asset_bytes": 495565,
+    "assets": 255,
+    "bytes": 522308,
+    "files": 259,
+    "lua": 3,
+    "png": 255
+  },
+  "xiv-cast-bar": {
+    "asset_bytes": 2753,
+    "assets": 8,
+    "bytes": 58795,
+    "files": 16,
+    "lua": 7,
+    "png": 8
+  },
+  "xiv-config": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 25892,
+    "files": 5,
+    "lua": 4,
+    "png": 0
+  },
+  "xiv-enemy-info": {
+    "asset_bytes": 7097665,
+    "assets": 279,
+    "bytes": 7146907,
+    "files": 286,
+    "lua": 6,
+    "png": 40
+  },
+  "xiv-exp-bar": {
+    "asset_bytes": 16415,
+    "assets": 5,
+    "bytes": 80262,
+    "files": 14,
+    "lua": 8,
+    "png": 5
+  },
+  "xiv-hud-toggles": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 14333,
+    "files": 2,
+    "lua": 1,
+    "png": 0
+  },
+  "xiv-notify": {
+    "asset_bytes": 12907,
+    "assets": 2,
+    "bytes": 80589,
+    "files": 12,
+    "lua": 9,
+    "png": 2
+  },
+  "xiv-parser": {
+    "asset_bytes": 167821,
+    "assets": 24,
+    "bytes": 265901,
+    "files": 37,
+    "lua": 11,
+    "png": 23
+  },
+  "xiv-party-list": {
+    "asset_bytes": 1394449,
+    "assets": 372,
+    "bytes": 1529546,
+    "files": 383,
+    "lua": 10,
+    "png": 372
+  },
+  "xiv-rdm-buffs": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 15205,
+    "files": 2,
+    "lua": 1,
+    "png": 0
+  },
+  "xiv-skillchain": {
+    "asset_bytes": 1071,
+    "assets": 1,
+    "bytes": 231525,
+    "files": 34,
+    "lua": 30,
+    "png": 0
+  },
+  "xiv-spell-groups": {
+    "asset_bytes": 0,
+    "assets": 0,
+    "bytes": 36657,
+    "files": 8,
+    "lua": 6,
+    "png": 0
+  },
+  "xiv-status-art": {
+    "asset_bytes": 1956718,
+    "assets": 266,
+    "bytes": 1961377,
+    "files": 269,
+    "lua": 2,
+    "png": 266
+  },
+  "xiv-ui-skin": {
+    "asset_bytes": 327762,
+    "assets": 40,
+    "bytes": 336999,
+    "files": 42,
+    "lua": 1,
+    "png": 40
+  }
+}

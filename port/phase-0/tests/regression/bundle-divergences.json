@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "project": "xihq-vana",
+  "phase": "0A",
+  "revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd",
+  "expected_embedded_candidates": 125,
+  "expected_differences": 5,
+  "automatic_reconciliation_allowed": false,
+  "baseline": "embedded",
+  "differences": [
+    {
+      "id": "B01",
+      "owner": "focus-target-xiv",
+      "bundle": "focus-target-xiv/_m18_01.lua",
+      "module": "src.xiv",
+      "loose": "focus-target-xiv/src/xiv.lua",
+      "embedded_sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db",
+      "classification": "native_fallback_timing",
+      "preserve_embedded": true
+    },
+    {
+      "id": "B02",
+      "owner": "target-bar-xiv",
+      "bundle": "target-bar-xiv/_m18_10.lua",
+      "module": "src.xiv",
+      "loose": "target-bar-xiv/src/xiv.lua",
+      "embedded_sha256": "1794b1afdbf2d22e4ba6aa9c9de03229783f041562eda58fb59aa68c6bd8ac1b",
+      "classification": "native_fallback_and_status_lookup",
+      "preserve_embedded": true
+    },
+    {
+      "id": "B03",
+      "owner": "target-bar-xiv",
+      "bundle": "target-bar-xiv/_m18_11.lua",
+      "module": "src.combat",
+      "loose": "target-bar-xiv/src/combat.lua",
+      "embedded_sha256": "8087330dd0f189ccc2d34e8d8015c52bc6b726a3fc21b39f8d523bb4c544136e",
+      "classification": "spell_provenance",
+      "preserve_embedded": true
+    },
+    {
+      "id": "B04",
+      "owner": "target-bar-xiv",
+      "bundle": "target-bar-xiv/_m18_12.lua",
+      "module": "src.status_png",
+      "loose": "target-bar-xiv/src/status_png.lua",
+      "embedded_sha256": "bed8d9962aba6c99dd132d04e8edaa2df35920a826218c3a9c468cfd84c30a2a",
+      "classification": "threnody_artwork",
+      "preserve_embedded": true,
+      "embedded_status_map": {
+        "217": 215431
+      }
+    },
+    {
+      "id": "B05",
+      "owner": "xiv-party-list",
+      "bundle": "xiv-party-list/_m18_02.lua",
+      "module": "src.status_png",
+      "loose": "xiv-party-list/src/status_png.lua",
+      "embedded_sha256": "d151410661b7310caf649e777b1137a9bb6c34ffae48dc236e959e9b6444dc01",
+      "classification": "party_status_artwork",
+      "preserve_embedded": true,
+      "embedded_status_map": {
+        "110": 215567,
+        "294": null
+      },
+      "loose_status_map": {
+        "110": 214833,
+        "294": 229047
+      }
+    }
+  ],
+  "protected_assets": [
+    "xiv-party-list/img/status/215567.png",
+    "xiv-party-list/img/status/214833.png",
+    "xiv-party-list/img/status/229047.png",
+    "target-bar-xiv/img/status/215431.png"
+  ],
+  "alternative_target_artwork": [
+    621,
+    1702,
+    685,
+    5025,
+    576,
+    431,
+    3135,
+    3136
+  ],
+  "runtime_confirmed": false,
+  "semantic_audit_complete": false
+}

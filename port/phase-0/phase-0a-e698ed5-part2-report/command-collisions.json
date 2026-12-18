@@ -1,0 +1,13 @@
+{
+  "buffs": {
+    "collision_candidate": true,
+    "manifest_owners": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ]
+  }
+}

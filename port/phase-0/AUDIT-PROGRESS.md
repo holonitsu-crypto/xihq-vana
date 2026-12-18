@@ -90,3 +90,72 @@ Do not advance beyond Phase 0 without Adam's authorization.
 - Note: collector counts ui.native permission in 11 manifests; Part 1 prose said 12. VERIFY in Part 2.
 - Chat-history listing verified 2026-12-18: only plan v1.0, response 001, and README
   were present before response 002 was added. No unseen response files.
+
+## Phase 0A Part 2 — 2026-12-18
+
+Status: IN PROGRESS
+
+### Completed
+
+- Reconciled initial collector execution with stale project-state prose.
+- Corrected ui.native requested-permission count from 12 to 11.
+- Recorded full XIV commit e698ed53f7feb0cad7ebc08cda7871ea42eb88fd.
+- Investigated all five reported bundle source differences.
+- Established effective embedded source as the compatibility baseline
+  for B01–B05.
+- Inspected Focus, Target Bar and Party List loader paths.
+- Inspected native fallback discrepancies.
+- Identified Target Bar spell provenance and Threnody artwork differences.
+- Identified Party List status artwork differences for 110 and 294.
+- Recorded additional findings A07–A15.
+- Prepared BUNDLE-DIVERGENCES.md.
+- Prepared initial ASSET-AUDIT.md.
+- Prepared initial PACKAGING-AUDIT.md.
+- Prepared initial HUD-CONFLICTS.md.
+- Prepared extended offline validator and regression tests.
+
+### Execution status
+
+Part 1 collector: PASS, previously executed.
+
+Part 2 validator: NOT YET EXECUTED.
+
+Lua 5.4 complete syntax pass: NOT YET EXECUTED.
+
+Android runtime validation: NOT PERFORMED.
+
+### Remaining
+
+- Execute Part 2 validation.
+- Review all generated result records.
+- Complete effective-module dependency resolution.
+- Complete manifest settings and saved-data schemas.
+- Complete controller, keyboard and pointer inventories.
+- Complete command and provider registries.
+- Complete native visibility and skin ownership.
+- Complete recurring timer and frame-work review.
+- Verify packaging against pinned Android installer implementation.
+- Finish all ten required Phase 0A audit documents.
+
+### Restrictions
+
+Do not automatically synchronize the five divergent bundles.
+
+Do not change the existing Android installation.
+
+Do not begin Phase 0B before Phase 0A is complete.
+
+Latest response:
+
+chat history/004-astra-response-2026-12-18-phase-0a-part-2.md
+
+### Part 2 validation executed 2026-12-18 (by Muse, per Adam)
+
+- py_compile verify_part2.py: OK. --self-test: PASS. Regression tests: 24 ran, OK.
+- Full validator run with Lua 5.4.7 luac against pinned clone: exit 0,
+  mechanical_checks_passed true, no errors/warnings.
+- Lua syntax: 355 checks, 0 failures. PNG structure checks: 3667.
+- Unresolved literal imports: 0. Unresolved literal asset candidates: 87 (review in Part 3).
+- Command collisions reported: buffs only. Bundle differences: 5 (B01-B05 protected).
+- Generated report (JSON only; source-containing diffs withheld pending review):
+  `port/phase-0/phase-0a-e698ed5-part2-report/`.

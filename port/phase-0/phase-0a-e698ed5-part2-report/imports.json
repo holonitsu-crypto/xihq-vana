@@ -1,0 +1,2426 @@
+[
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 21,
+    "loose": "focus-target-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 81,
+    "loose": "focus-target-xiv/src/target_palette.lua",
+    "module": "src.target_palette",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_01.lua",
+    "line": 82,
+    "loose": "focus-target-xiv/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 86,
+    "loose": "focus-target-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 86,
+    "loose": "focus-target-xiv/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 93,
+    "loose": "focus-target-xiv/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 93,
+    "loose": "focus-target-xiv/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 94,
+    "loose": "focus-target-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "focus-target-xiv/_m18_00.lua",
+    "line": 21,
+    "loose": "focus-target-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "focus-target-xiv/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 282,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/_m18_01.lua::src.data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/builder.lua",
+    "module": "src.builder",
+    "path": "hotbars-xiv/_m18_02.lua::src.actions"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/_m18_02.lua::src.actions"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/_m18_02.lua::src.chooser"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/_m18_02.lua::src.chooser"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 7,
+    "loose": "hotbars-xiv/src/runner.lua",
+    "module": "src.runner",
+    "path": "hotbars-xiv/_m18_02.lua::src.chooser"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 7,
+    "loose": "hotbars-xiv/src/ghost.lua",
+    "module": "src.ghost",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 11,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 12,
+    "loose": "hotbars-xiv/src/runner.lua",
+    "module": "src.runner",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 13,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 14,
+    "loose": "hotbars-xiv/src/keys.lua",
+    "module": "src.keys",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 15,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 16,
+    "loose": "hotbars-xiv/src/palette.lua",
+    "module": "src.palette",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 17,
+    "loose": "hotbars-xiv/src/chooser.lua",
+    "module": "src.chooser",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 18,
+    "loose": "hotbars-xiv/src/style.lua",
+    "module": "src.style",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 10,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 11,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 12,
+    "loose": "hotbars-xiv/src/keys.lua",
+    "module": "src.keys",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 13,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 14,
+    "loose": "hotbars-xiv/src/builder.lua",
+    "module": "src.builder",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 15,
+    "loose": "hotbars-xiv/src/palette.lua",
+    "module": "src.palette",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 16,
+    "loose": "hotbars-xiv/src/ghost.lua",
+    "module": "src.ghost",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 4,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/_m18_06.lua::src.menu"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/_m18_06.lua::src.menu"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/keys.lua",
+    "module": "src.keys",
+    "path": "hotbars-xiv/_m18_06.lua::src.menu"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 7,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/_m18_06.lua::src.menu"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 86,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_04.lua",
+    "line": 87,
+    "loose": "hotbars-xiv/src/bar.lua",
+    "module": "src.bar",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_05.lua",
+    "line": 88,
+    "loose": "hotbars-xiv/src/manager.lua",
+    "module": "src.manager",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_06.lua",
+    "line": 89,
+    "loose": "hotbars-xiv/src/stock.lua",
+    "module": "src.stock",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_06.lua",
+    "line": 90,
+    "loose": "hotbars-xiv/src/menu.lua",
+    "module": "src.menu",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 91,
+    "loose": "hotbars-xiv/src/palette.lua",
+    "module": "src.palette",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 92,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/builder.lua",
+    "module": "src.builder",
+    "path": "hotbars-xiv/src/actions.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/src/actions.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 11,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 12,
+    "loose": "hotbars-xiv/src/runner.lua",
+    "module": "src.runner",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 13,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 14,
+    "loose": "hotbars-xiv/src/keys.lua",
+    "module": "src.keys",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 15,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 16,
+    "loose": "hotbars-xiv/src/palette.lua",
+    "module": "src.palette",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 17,
+    "loose": "hotbars-xiv/src/chooser.lua",
+    "module": "src.chooser",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 18,
+    "loose": "hotbars-xiv/src/style.lua",
+    "module": "src.style",
+    "path": "hotbars-xiv/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/src/chooser.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/src/chooser.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 7,
+    "loose": "hotbars-xiv/src/runner.lua",
+    "module": "src.runner",
+    "path": "hotbars-xiv/src/chooser.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 282,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/src/data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 10,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 11,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 12,
+    "loose": "hotbars-xiv/src/keys.lua",
+    "module": "src.keys",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 13,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 14,
+    "loose": "hotbars-xiv/src/builder.lua",
+    "module": "src.builder",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 15,
+    "loose": "hotbars-xiv/src/palette.lua",
+    "module": "src.palette",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 16,
+    "loose": "hotbars-xiv/src/ghost.lua",
+    "module": "src.ghost",
+    "path": "hotbars-xiv/src/manager.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 4,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/src/menu.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_00.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/jobs.lua",
+    "module": "src.jobs",
+    "path": "hotbars-xiv/src/menu.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/keys.lua",
+    "module": "src.keys",
+    "path": "hotbars-xiv/src/menu.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 7,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/src/menu.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_01.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/data.lua",
+    "module": "src.data",
+    "path": "hotbars-xiv/src/palette.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_02.lua",
+    "line": 6,
+    "loose": "hotbars-xiv/src/actions.lua",
+    "module": "src.actions",
+    "path": "hotbars-xiv/src/palette.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 7,
+    "loose": "hotbars-xiv/src/ghost.lua",
+    "module": "src.ghost",
+    "path": "hotbars-xiv/src/palette.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "hotbars-xiv/_m18_03.lua",
+    "line": 5,
+    "loose": "hotbars-xiv/src/style.lua",
+    "module": "src.style",
+    "path": "hotbars-xiv/src/tooltip.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 4,
+    "loose": "pad-bars/src/actions.lua",
+    "module": "src.actions",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "pad-bars/src/runner.lua",
+    "module": "src.runner",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 6,
+    "loose": "pad-bars/src/art.lua",
+    "module": "src.art",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 497,
+    "loose": "pad-bars/src/builder.lua",
+    "module": "src.builder",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 669,
+    "loose": "pad-bars/src/icon_picker.lua",
+    "module": "src.icon_picker",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 690,
+    "loose": "pad-bars/src/profile_ui.lua",
+    "module": "src.profile_ui",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 17,
+    "loose": "pad-bars/src/icon_map.lua",
+    "module": "src.icon_map",
+    "path": "pad-bars/src/art.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 12,
+    "loose": "pad-bars/src/builder.lua",
+    "module": "src.builder",
+    "path": "pad-bars/src/icon_picker.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 13,
+    "loose": "pad-bars/src/icon_map.lua",
+    "module": "src.icon_map",
+    "path": "pad-bars/src/icon_picker.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "pad-bars/src/profiles.lua",
+    "module": "src.profiles",
+    "path": "pad-bars/src/profile_ui.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 6,
+    "loose": "pad-bars/src/builder.lua",
+    "module": "src.builder",
+    "path": "pad-bars/src/profile_ui.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 21,
+    "loose": "player-bars-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_01.lua",
+    "line": 81,
+    "loose": "player-bars-xiv/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 82,
+    "loose": "player-bars-xiv/src/vitals.lua",
+    "module": "src.vitals",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 85,
+    "loose": "player-bars-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 85,
+    "loose": "player-bars-xiv/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 92,
+    "loose": "player-bars-xiv/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 134,
+    "loose": "player-bars-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "player-bars-xiv/src/style.lua",
+    "module": "src.style",
+    "path": "player-bars-xiv/src/tooltip.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "player-bars-xiv/_m18_00.lua",
+    "line": 21,
+    "loose": "player-bars-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "player-bars-xiv/src/xiv.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 6,
+    "loose": "suggestions/rules.lua",
+    "module": "rules",
+    "path": "suggestions/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 7,
+    "loose": "suggestions/facts.lua",
+    "module": "facts",
+    "path": "suggestions/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 29,
+    "loose": "suggestions/rules.lua",
+    "module": "rules",
+    "path": "suggestions/tests/cases.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 30,
+    "loose": "suggestions/facts.lua",
+    "module": "facts",
+    "path": "suggestions/tests/cases.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 3,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_000.lua",
+    "module": "src.budget_data.src_status_map_000",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 4,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_001.lua",
+    "module": "src.budget_data.src_status_map_001",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 5,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_002.lua",
+    "module": "src.budget_data.src_status_map_002",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 6,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_003.lua",
+    "module": "src.budget_data.src_status_map_003",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 7,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_004.lua",
+    "module": "src.budget_data.src_status_map_004",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 8,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_005.lua",
+    "module": "src.budget_data.src_status_map_005",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 9,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_006.lua",
+    "module": "src.budget_data.src_status_map_006",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 10,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_007.lua",
+    "module": "src.budget_data.src_status_map_007",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 11,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_008.lua",
+    "module": "src.budget_data.src_status_map_008",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 12,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_009.lua",
+    "module": "src.budget_data.src_status_map_009",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 13,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_010.lua",
+    "module": "src.budget_data.src_status_map_010",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 14,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_011.lua",
+    "module": "src.budget_data.src_status_map_011",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 15,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_012.lua",
+    "module": "src.budget_data.src_status_map_012",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 16,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_013.lua",
+    "module": "src.budget_data.src_status_map_013",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 17,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_014.lua",
+    "module": "src.budget_data.src_status_map_014",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 18,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_015.lua",
+    "module": "src.budget_data.src_status_map_015",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 19,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_016.lua",
+    "module": "src.budget_data.src_status_map_016",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 20,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_017.lua",
+    "module": "src.budget_data.src_status_map_017",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 21,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_018.lua",
+    "module": "src.budget_data.src_status_map_018",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 22,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_019.lua",
+    "module": "src.budget_data.src_status_map_019",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 23,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_020.lua",
+    "module": "src.budget_data.src_status_map_020",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 24,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_021.lua",
+    "module": "src.budget_data.src_status_map_021",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 25,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_022.lua",
+    "module": "src.budget_data.src_status_map_022",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 26,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_023.lua",
+    "module": "src.budget_data.src_status_map_023",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 27,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_024.lua",
+    "module": "src.budget_data.src_status_map_024",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 28,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_025.lua",
+    "module": "src.budget_data.src_status_map_025",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 29,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_026.lua",
+    "module": "src.budget_data.src_status_map_026",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 30,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_027.lua",
+    "module": "src.budget_data.src_status_map_027",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 31,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_028.lua",
+    "module": "src.budget_data.src_status_map_028",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 32,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_029.lua",
+    "module": "src.budget_data.src_status_map_029",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 33,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_030.lua",
+    "module": "src.budget_data.src_status_map_030",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 34,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_031.lua",
+    "module": "src.budget_data.src_status_map_031",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_08.lua",
+    "line": 35,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_032.lua",
+    "module": "src.budget_data.src_status_map_032",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_08.lua",
+    "line": 36,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_033.lua",
+    "module": "src.budget_data.src_status_map_033",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_08.lua",
+    "line": 37,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_034.lua",
+    "module": "src.budget_data.src_status_map_034",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_map"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 2,
+    "loose": "target-bar-xiv/src/status_map.lua",
+    "module": "src.status_map",
+    "path": "target-bar-xiv/_m18_09.lua::src.status_observer"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_12.lua",
+    "line": 3,
+    "loose": "target-bar-xiv/src/status_png.lua",
+    "module": "src.status_png",
+    "path": "target-bar-xiv/_m18_10.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 22,
+    "loose": "target-bar-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "target-bar-xiv/_m18_10.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_10.lua",
+    "line": 2,
+    "loose": "target-bar-xiv/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "target-bar-xiv/_m18_11.lua::src.combat"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 3,
+    "loose": "target-bar-xiv/src/status_observer.lua",
+    "module": "src.status_observer",
+    "path": "target-bar-xiv/_m18_11.lua::src.combat"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_10.lua",
+    "line": 81,
+    "loose": "target-bar-xiv/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_11.lua",
+    "line": 82,
+    "loose": "target-bar-xiv/src/combat.lua",
+    "module": "src.combat",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_11.lua",
+    "line": 83,
+    "loose": "target-bar-xiv/src/target_palette.lua",
+    "module": "src.target_palette",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 86,
+    "loose": "target-bar-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_11.lua",
+    "line": 86,
+    "loose": "target-bar-xiv/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 292,
+    "loose": "target-bar-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_10.lua",
+    "line": 2,
+    "loose": "target-bar-xiv/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "target-bar-xiv/src/combat.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 3,
+    "loose": "target-bar-xiv/src/status_observer.lua",
+    "module": "src.status_observer",
+    "path": "target-bar-xiv/src/combat.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 3,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_000.lua",
+    "module": "src.budget_data.src_status_map_000",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 4,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_001.lua",
+    "module": "src.budget_data.src_status_map_001",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 5,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_002.lua",
+    "module": "src.budget_data.src_status_map_002",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_00.lua",
+    "line": 6,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_003.lua",
+    "module": "src.budget_data.src_status_map_003",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 7,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_004.lua",
+    "module": "src.budget_data.src_status_map_004",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 8,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_005.lua",
+    "module": "src.budget_data.src_status_map_005",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 9,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_006.lua",
+    "module": "src.budget_data.src_status_map_006",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_01.lua",
+    "line": 10,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_007.lua",
+    "module": "src.budget_data.src_status_map_007",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 11,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_008.lua",
+    "module": "src.budget_data.src_status_map_008",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 12,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_009.lua",
+    "module": "src.budget_data.src_status_map_009",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 13,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_010.lua",
+    "module": "src.budget_data.src_status_map_010",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_02.lua",
+    "line": 14,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_011.lua",
+    "module": "src.budget_data.src_status_map_011",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 15,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_012.lua",
+    "module": "src.budget_data.src_status_map_012",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 16,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_013.lua",
+    "module": "src.budget_data.src_status_map_013",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 17,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_014.lua",
+    "module": "src.budget_data.src_status_map_014",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_03.lua",
+    "line": 18,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_015.lua",
+    "module": "src.budget_data.src_status_map_015",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 19,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_016.lua",
+    "module": "src.budget_data.src_status_map_016",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 20,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_017.lua",
+    "module": "src.budget_data.src_status_map_017",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 21,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_018.lua",
+    "module": "src.budget_data.src_status_map_018",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_04.lua",
+    "line": 22,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_019.lua",
+    "module": "src.budget_data.src_status_map_019",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 23,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_020.lua",
+    "module": "src.budget_data.src_status_map_020",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 24,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_021.lua",
+    "module": "src.budget_data.src_status_map_021",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 25,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_022.lua",
+    "module": "src.budget_data.src_status_map_022",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_05.lua",
+    "line": 26,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_023.lua",
+    "module": "src.budget_data.src_status_map_023",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 27,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_024.lua",
+    "module": "src.budget_data.src_status_map_024",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 28,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_025.lua",
+    "module": "src.budget_data.src_status_map_025",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 29,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_026.lua",
+    "module": "src.budget_data.src_status_map_026",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_06.lua",
+    "line": 30,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_027.lua",
+    "module": "src.budget_data.src_status_map_027",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 31,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_028.lua",
+    "module": "src.budget_data.src_status_map_028",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 32,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_029.lua",
+    "module": "src.budget_data.src_status_map_029",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 33,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_030.lua",
+    "module": "src.budget_data.src_status_map_030",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_07.lua",
+    "line": 34,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_031.lua",
+    "module": "src.budget_data.src_status_map_031",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_08.lua",
+    "line": 35,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_032.lua",
+    "module": "src.budget_data.src_status_map_032",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_08.lua",
+    "line": 36,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_033.lua",
+    "module": "src.budget_data.src_status_map_033",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_08.lua",
+    "line": 37,
+    "loose": "target-bar-xiv/src/budget_data/src_status_map_034.lua",
+    "module": "src.budget_data.src_status_map_034",
+    "path": "target-bar-xiv/src/status_map.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 2,
+    "loose": "target-bar-xiv/src/status_map.lua",
+    "module": "src.status_map",
+    "path": "target-bar-xiv/src/status_observer.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "target-bar-xiv/src/style.lua",
+    "module": "src.style",
+    "path": "target-bar-xiv/src/tooltip.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_12.lua",
+    "line": 3,
+    "loose": "target-bar-xiv/src/status_png.lua",
+    "module": "src.status_png",
+    "path": "target-bar-xiv/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "target-bar-xiv/_m18_09.lua",
+    "line": 22,
+    "loose": "target-bar-xiv/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "target-bar-xiv/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_00.lua",
+    "line": 5,
+    "loose": "timers/durations.lua",
+    "module": "durations",
+    "path": "timers/_m18_01.lua::engine"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_01.lua",
+    "line": 4,
+    "loose": "timers/engine.lua",
+    "module": "engine",
+    "path": "timers/_m18_02.lua::rows"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_00.lua",
+    "line": 5,
+    "loose": "timers/durations.lua",
+    "module": "durations",
+    "path": "timers/engine.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_01.lua",
+    "line": 85,
+    "loose": "timers/engine.lua",
+    "module": "engine",
+    "path": "timers/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_02.lua",
+    "line": 86,
+    "loose": "timers/rows.lua",
+    "module": "rows",
+    "path": "timers/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_00.lua",
+    "line": 87,
+    "loose": "timers/durations.lua",
+    "module": "durations",
+    "path": "timers/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "timers/_m18_01.lua",
+    "line": 4,
+    "loose": "timers/engine.lua",
+    "module": "engine",
+    "path": "timers/rows.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-aggro/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-aggro/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_01.lua",
+    "line": 81,
+    "loose": "xiv-aggro/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 81,
+    "loose": "xiv-aggro/src/observer.lua",
+    "module": "src.observer",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 84,
+    "loose": "xiv-aggro/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 84,
+    "loose": "xiv-aggro/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 91,
+    "loose": "xiv-aggro/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 177,
+    "loose": "xiv-aggro/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-aggro/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-aggro/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-aggro/src/xiv.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 2,
+    "loose": "xiv-buff-bar/src/bar.lua",
+    "module": "src.bar",
+    "path": "xiv-buff-bar/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 11,
+    "loose": "xiv-buff-bar/src/status_png.lua",
+    "module": "src.status_png",
+    "path": "xiv-buff-bar/src/bar.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-cast-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_01.lua",
+    "line": 81,
+    "loose": "xiv-cast-bar/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-cast-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_00.lua",
+    "line": 84,
+    "loose": "xiv-cast-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-cast-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_00.lua",
+    "line": 84,
+    "loose": "xiv-cast-bar/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-cast-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_00.lua",
+    "line": 90,
+    "loose": "xiv-cast-bar/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "xiv-cast-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_00.lua",
+    "line": 91,
+    "loose": "xiv-cast-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-cast-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-cast-bar/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-cast-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-cast-bar/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-config/_m18_00.lua",
+    "line": 81,
+    "loose": "xiv-config/src/catalog.lua",
+    "module": "src.catalog",
+    "path": "xiv-config/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 4,
+    "loose": "xiv-enemy-info/src/hud_diff.lua",
+    "module": "src.hud_diff",
+    "path": "xiv-enemy-info/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "xiv-enemy-info/src/style.lua",
+    "module": "src.style",
+    "path": "xiv-enemy-info/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 6,
+    "loose": "xiv-enemy-info/src/tooltip.lua",
+    "module": "src.tooltip",
+    "path": "xiv-enemy-info/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 7,
+    "loose": "xiv-enemy-info/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-enemy-info/init.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "xiv-enemy-info/src/style.lua",
+    "module": "src.style",
+    "path": "xiv-enemy-info/src/tooltip.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-exp-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_01.lua",
+    "line": 81,
+    "loose": "xiv-exp-bar/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 82,
+    "loose": "xiv-exp-bar/src/points.lua",
+    "module": "src.points",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 87,
+    "loose": "xiv-exp-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 87,
+    "loose": "xiv-exp-bar/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 94,
+    "loose": "xiv-exp-bar/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 189,
+    "loose": "xiv-exp-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-exp-bar/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-exp-bar/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-exp-bar/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_01.lua",
+    "line": 3,
+    "loose": "xiv-notify/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-notify/_m18_01.lua::src.requests"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 5,
+    "loose": "xiv-notify/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-notify/_m18_01.lua::src.requests"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-notify/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-notify/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_01.lua",
+    "line": 81,
+    "loose": "xiv-notify/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-notify/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 82,
+    "loose": "xiv-notify/src/inventory.lua",
+    "module": "src.inventory",
+    "path": "xiv-notify/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_01.lua",
+    "line": 83,
+    "loose": "xiv-notify/src/requests.lua",
+    "module": "src.requests",
+    "path": "xiv-notify/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 87,
+    "loose": "xiv-notify/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-notify/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 87,
+    "loose": "xiv-notify/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-notify/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_01.lua",
+    "line": 3,
+    "loose": "xiv-notify/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-notify/src/requests.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 5,
+    "loose": "xiv-notify/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-notify/src/requests.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-notify/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-notify/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-notify/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-parser/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-parser/_m18_02.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_02.lua",
+    "line": 81,
+    "loose": "xiv-parser/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_01.lua",
+    "line": 81,
+    "loose": "xiv-parser/src/parser.lua",
+    "module": "src.parser",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 81,
+    "loose": "xiv-parser/src/context.lua",
+    "module": "src.context",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 82,
+    "loose": "xiv-parser/src/messages.lua",
+    "module": "src.messages",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 85,
+    "loose": "xiv-parser/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 85,
+    "loose": "xiv-parser/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 92,
+    "loose": "xiv-parser/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 297,
+    "loose": "xiv-parser/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-parser/_m18_00.lua",
+    "line": 21,
+    "loose": "xiv-parser/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-parser/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_02.lua",
+    "line": 3,
+    "loose": "xiv-party-list/src/status_png.lua",
+    "module": "src.status_png",
+    "path": "xiv-party-list/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 22,
+    "loose": "xiv-party-list/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-party-list/_m18_01.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_01.lua",
+    "line": 81,
+    "loose": "xiv-party-list/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 83,
+    "loose": "xiv-party-list/src/trusts.lua",
+    "module": "src.trusts",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 161,
+    "loose": "xiv-party-list/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 161,
+    "loose": "xiv-party-list/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 168,
+    "loose": "xiv-party-list/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 580,
+    "loose": "xiv-party-list/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 584,
+    "loose": "xiv-party-list/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_02.lua",
+    "line": 3,
+    "loose": "xiv-party-list/src/status_png.lua",
+    "module": "src.status_png",
+    "path": "xiv-party-list/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-party-list/_m18_00.lua",
+    "line": 22,
+    "loose": "xiv-party-list/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-party-list/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 94,
+    "loose": "xiv-skillchain/src/sc_data.lua",
+    "module": "src.sc_data",
+    "path": "xiv-skillchain/_m18_03.lua::sc"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 3,
+    "loose": "xiv-skillchain/src/budget_data/sc_000.lua",
+    "module": "src.budget_data.sc_000",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 4,
+    "loose": "xiv-skillchain/src/budget_data/sc_001.lua",
+    "module": "src.budget_data.sc_001",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 5,
+    "loose": "xiv-skillchain/src/budget_data/sc_002.lua",
+    "module": "src.budget_data.sc_002",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 6,
+    "loose": "xiv-skillchain/src/budget_data/sc_003.lua",
+    "module": "src.budget_data.sc_003",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 7,
+    "loose": "xiv-skillchain/src/budget_data/sc_004.lua",
+    "module": "src.budget_data.sc_004",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 8,
+    "loose": "xiv-skillchain/src/budget_data/sc_005.lua",
+    "module": "src.budget_data.sc_005",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 9,
+    "loose": "xiv-skillchain/src/budget_data/sc_006.lua",
+    "module": "src.budget_data.sc_006",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 10,
+    "loose": "xiv-skillchain/src/budget_data/sc_007.lua",
+    "module": "src.budget_data.sc_007",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 11,
+    "loose": "xiv-skillchain/src/budget_data/sc_008.lua",
+    "module": "src.budget_data.sc_008",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 12,
+    "loose": "xiv-skillchain/src/budget_data/sc_009.lua",
+    "module": "src.budget_data.sc_009",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 13,
+    "loose": "xiv-skillchain/src/budget_data/sc_010.lua",
+    "module": "src.budget_data.sc_010",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 14,
+    "loose": "xiv-skillchain/src/budget_data/sc_011.lua",
+    "module": "src.budget_data.sc_011",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 15,
+    "loose": "xiv-skillchain/src/budget_data/sc_012.lua",
+    "module": "src.budget_data.sc_012",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 16,
+    "loose": "xiv-skillchain/src/budget_data/sc_013.lua",
+    "module": "src.budget_data.sc_013",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 17,
+    "loose": "xiv-skillchain/src/budget_data/sc_014.lua",
+    "module": "src.budget_data.sc_014",
+    "path": "xiv-skillchain/_m18_03.lua::src.sc_data"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_04.lua",
+    "line": 21,
+    "loose": "xiv-skillchain/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 6,
+    "loose": "xiv-skillchain/sc.lua",
+    "module": "sc",
+    "path": "xiv-skillchain/_m18_06.lua::tracker"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_05.lua",
+    "line": 82,
+    "loose": "xiv-skillchain/src/xiv.lua",
+    "module": "src.xiv",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 82,
+    "loose": "xiv-skillchain/sc.lua",
+    "module": "sc",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_06.lua",
+    "line": 82,
+    "loose": "xiv-skillchain/tracker.lua",
+    "module": "tracker",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_04.lua",
+    "line": 85,
+    "loose": "xiv-skillchain/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 85,
+    "loose": "xiv-skillchain/src/config_schema.lua",
+    "module": "src.config_schema",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_04.lua",
+    "line": 92,
+    "loose": "xiv-skillchain/src/hud_drag.lua",
+    "module": "src.hud_drag",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_04.lua",
+    "line": 217,
+    "loose": "xiv-skillchain/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 94,
+    "loose": "xiv-skillchain/src/sc_data.lua",
+    "module": "src.sc_data",
+    "path": "xiv-skillchain/sc.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 3,
+    "loose": "xiv-skillchain/src/budget_data/sc_000.lua",
+    "module": "src.budget_data.sc_000",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 4,
+    "loose": "xiv-skillchain/src/budget_data/sc_001.lua",
+    "module": "src.budget_data.sc_001",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 5,
+    "loose": "xiv-skillchain/src/budget_data/sc_002.lua",
+    "module": "src.budget_data.sc_002",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_00.lua",
+    "line": 6,
+    "loose": "xiv-skillchain/src/budget_data/sc_003.lua",
+    "module": "src.budget_data.sc_003",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 7,
+    "loose": "xiv-skillchain/src/budget_data/sc_004.lua",
+    "module": "src.budget_data.sc_004",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 8,
+    "loose": "xiv-skillchain/src/budget_data/sc_005.lua",
+    "module": "src.budget_data.sc_005",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 9,
+    "loose": "xiv-skillchain/src/budget_data/sc_006.lua",
+    "module": "src.budget_data.sc_006",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_01.lua",
+    "line": 10,
+    "loose": "xiv-skillchain/src/budget_data/sc_007.lua",
+    "module": "src.budget_data.sc_007",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 11,
+    "loose": "xiv-skillchain/src/budget_data/sc_008.lua",
+    "module": "src.budget_data.sc_008",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 12,
+    "loose": "xiv-skillchain/src/budget_data/sc_009.lua",
+    "module": "src.budget_data.sc_009",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 13,
+    "loose": "xiv-skillchain/src/budget_data/sc_010.lua",
+    "module": "src.budget_data.sc_010",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_02.lua",
+    "line": 14,
+    "loose": "xiv-skillchain/src/budget_data/sc_011.lua",
+    "module": "src.budget_data.sc_011",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 15,
+    "loose": "xiv-skillchain/src/budget_data/sc_012.lua",
+    "module": "src.budget_data.sc_012",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 16,
+    "loose": "xiv-skillchain/src/budget_data/sc_013.lua",
+    "module": "src.budget_data.sc_013",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 17,
+    "loose": "xiv-skillchain/src/budget_data/sc_014.lua",
+    "module": "src.budget_data.sc_014",
+    "path": "xiv-skillchain/src/sc_data.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_04.lua",
+    "line": 21,
+    "loose": "xiv-skillchain/src/hud_config.lua",
+    "module": "src.hud_config",
+    "path": "xiv-skillchain/src/xiv.lua"
+  },
+  {
+    "classification": "EMBEDDED_CANDIDATE",
+    "embedded": "xiv-skillchain/_m18_03.lua",
+    "line": 6,
+    "loose": "xiv-skillchain/sc.lua",
+    "module": "sc",
+    "path": "xiv-skillchain/tracker.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 3,
+    "loose": "xiv-spell-groups/groups.lua",
+    "module": "groups",
+    "path": "xiv-spell-groups/main.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 4,
+    "loose": "xiv-spell-groups/window.lua",
+    "module": "window",
+    "path": "xiv-spell-groups/main.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "xiv-spell-groups/filter.lua",
+    "module": "filter",
+    "path": "xiv-spell-groups/window.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 6,
+    "loose": "xiv-spell-groups/sort.lua",
+    "module": "sort",
+    "path": "xiv-spell-groups/window.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 7,
+    "loose": "xiv-spell-groups/prune.lua",
+    "module": "prune",
+    "path": "xiv-spell-groups/window.lua"
+  },
+  {
+    "classification": "LOOSE_CANDIDATE",
+    "embedded": null,
+    "line": 5,
+    "loose": "xiv-status-art/src/art_map.lua",
+    "module": "src.art_map",
+    "path": "xiv-status-art/init.lua"
+  }
+]

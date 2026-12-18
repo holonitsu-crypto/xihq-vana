@@ -1,0 +1,72 @@
+[
+  {
+    "bytes": 49237,
+    "extension": ".md",
+    "git_oid": "aa1ca1bfdceead73751e33239bcc37e95ddb1270",
+    "path": "README-WIP.md",
+    "sha256": "ea23281070540df9ce9bc34d8f832247a35bd6ffbeb24d0560dc4f6891b645f4"
+  },
+  {
+    "bytes": 1549,
+    "extension": ".md",
+    "git_oid": "dabc1c2671d7ffcfae74e8e74ba2c994f61f756d",
+    "path": "README.md",
+    "sha256": "c13da4243f4554647a600ecccca371f9646bc25f1e2b1eaafad417077968738a"
+  },
+  {
+    "bytes": 821,
+    "extension": ".txt",
+    "git_oid": "0db95e9041c6080428ddaabfd4c622e8781ae01d",
+    "path": "pad-bars/ARTWORK-NOTICE.txt",
+    "sha256": "b2851de7adeeef660039360df0c9a1d4eebc36d4148d1cf19a0e54b2e8a1c579"
+  },
+  {
+    "bytes": 13735,
+    "extension": ".txt",
+    "git_oid": "d9f7a99f3339005e74bf6e40d8029b965c2890c5",
+    "path": "pad-bars/CHANGES.txt",
+    "sha256": "9f720dd0d476df8dbb84709dbb771903830ed4c0f3ed872a77480bdd9dd92a79"
+  },
+  {
+    "bytes": 391905,
+    "extension": ".txt",
+    "git_oid": "c3e1955f3ebf23586c79aa88b2b2659a2ff6af8e",
+    "path": "suggestions/data/resistances.txt",
+    "sha256": "70e92a1aaff03f84aaacb85652667f29d3950d7c8b8302a9225e1a9cb08166d2"
+  },
+  {
+    "bytes": 1883,
+    "extension": ".md",
+    "git_oid": "a217e0b548129a4d5223533ff98283b015841057",
+    "path": "target-cycle-xiv/README.md",
+    "sha256": "9f489afe48f6b395b00ad9ccae93f0ff298845148039b05762772abe86996452"
+  },
+  {
+    "bytes": 1758,
+    "extension": ".txt",
+    "git_oid": "626a18953c11f904c95c22966230f7906b19a9d8",
+    "path": "xiv-parser/NOTICE.txt",
+    "sha256": "332858b36dad54e4f48501b335042c4ff5028c22a6b521e649cf9d994f8c8483"
+  },
+  {
+    "bytes": 1621,
+    "extension": ".txt",
+    "git_oid": "aa7fb9858912d319d632de51197e63042115c508",
+    "path": "xiv-skillchain/NOTICE.txt",
+    "sha256": "97fbc75e0e3efa637685f8b8b31bbfb8c65637e5488abb19b74eab2a9ec1135d"
+  },
+  {
+    "bytes": 17381,
+    "extension": ".txt",
+    "git_oid": "26bdad6167df68fe544efe5a624643f08326284c",
+    "path": "xiv-skillchain/data/skillchains.txt",
+    "sha256": "a1d32b91f03f877c3933ed85850504fe45a6b1df468aad9ab0444d51332435c2"
+  },
+  {
+    "bytes": 2703,
+    "extension": ".md",
+    "git_oid": "e726d0c5a0a58c89f7996a96d0554e5b1647a009",
+    "path": "xiv-spell-groups/README.md",
+    "sha256": "7e1f2d98c18339537cdfad4c908ad846ca86c70b6154c535dae96f97db2f2b05"
+  }
+]

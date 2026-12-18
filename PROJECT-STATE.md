@@ -30,32 +30,40 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - `other mods/` — other mods
 
 ## Current status
-- Specification reviewed by GPT-6.3 Astra Thinking on 2026-12-18 (`chat history/001-astra-response-2026-12-18-preparation.md`)
-- Architecture and mod ownership established
-- Reference screenshots of current setup provided 2026-12-18 (`port/reference-screenshots/`)
-- Installed mods match the GitHub XIV collection (confirmed 2026-12-18)
-- 🔄 Phase 0A source audit in progress — Part 1 prepared 2026-12-18.
-- All 24 expected manifest headers located; version and permission regression baseline recorded.
+- 🔄 Phase 0A source audit in progress — Part 2 prepared 2026-12-18.
+- All 24 expected manifests located; version and permission regression baseline recorded.
 - Selected controller filters and provider dependencies reproduced against pinned source.
 - Pinned Vana command dispatch confirms first eligible loaded owner for duplicate mod commands.
 - Pad Bars historical identity discrepancy and Skillchain provider identity discrepancy reproduced statically.
-- Additional audit findings A01–A06 recorded.
-- Offline static inventory collector supplied in `port/phase-0/tools/audit.py`; not yet executed.
-- Exhaustive recursive tree, asset, embedded-module and remaining behavioral audit pending.
-- Latest response: `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md`.
+- Additional audit findings A01–A15 recorded.
+- Initial offline collector executed successfully on 2026-12-18.
+- Exact XIV revision: `e698ed53f7feb0cad7ebc08cda7871ea42eb88fd`.
+- Existing report: `port/phase-0/phase-0a-e698ed5-report/`.
+- Mechanical inventory: 4201 tracked objects, 24 manifests, 230 physical Lua files, 3937 asset candidates and 125 embedded module candidates.
+- Corrected requested `ui.native` count: 11.
+- Five M18 bundle differences B01–B05 investigated; preserve effective embedded behavior pending deliberate reconciliation.
+- Extended offline validator and regression tests supplied but not yet executed.
+- Exhaustive effective-source, asset, settings, dependency, controller, native ownership, migration and performance review remains incomplete.
+- Latest response: `chat history/004-astra-response-2026-12-18-phase-0a-part-2.md`.
 - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`.
-- Probe not yet built; first milestone `xihq-vana-0.1.0-probe1.zip`
-- No Android validation yet
+- Probe not yet built; first milestone `xihq-vana-0.1.0-probe1.zip`.
+- No Android validation yet.
 
 ## Still needed from Adam
 - Later: saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any
 
 ## Next task
-Continue Phase 0A Part 2: obtain and verify complete pinned source inventories, enumerate executable Lua and embedded modules, compare bundles with editable sources, parse settings schemas, inventory assets and validate packaging.
+Complete Phase 0A Part 2 validation using `port/phase-0/PART-2-VALIDATION.md`, `port/phase-0/tools/verify_part2.py` and `port/phase-0/tests/regression/test_verify_part2.py`.
 
-Complete the remaining dependency, command, controller, native ownership, migration and performance audit before starting Phase 0B.
+Review the generated results, including B01–B05, effective source hashes, loader lists, asset integrity, manifest comparisons and Lua 5.4 syntax.
 
-Do not mark offline validation complete without actual execution results.
+Continue Phase 0A with exhaustive effective-module, dependency, command, controller, pointer, keyboard, native ownership, storage, migration and recurring-work review.
+
+Do not automatically regenerate divergent M18 bundles from loose sources.
+
+Do not mark extended offline validation complete without executed results.
+
+Do not begin Phase 0B until Phase 0A is complete.
 
 ## Protected setup
 Do not disable or replace the existing working configuration

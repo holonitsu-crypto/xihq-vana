@@ -65,7 +65,7 @@ the installed directory name or loaded runtime identity.
 
 ## Permission summary
 
-- ui.native: 12
+- ui.native: 11
 - actions: 10
 - input.capture: 4
 - automation: 1
@@ -76,10 +76,22 @@ Permission requests are not evidence of grants.
 
 ## Outstanding verification
 
-- Confirm complete tracked file tree.
-- Parse all manifests in full offline.
-- Confirm all effective entry paths.
-- Identify loaded runtime IDs through passive diagnostics.
-- Enumerate every Lua source and embedded module.
-- Verify asset inventory and packaging consistency.
-- Verify settings schemas and persistent data.
+- Initial mechanical Git tree inventory completed; independent Part 2 reconciliation pending.
+- Initial manifest TOML inventory completed; full client-schema compatibility review pending.
+- Confirm effective entry and module-loading paths.
+- Identify loaded runtime IDs through later passive diagnostics.
+- Review all physical and embedded Lua source relationships.
+- Complete asset integrity and packaging validation.
+- Verify settings schemas and independent persistent-data ownership.
+
+## Part 2 correction
+
+The original prose reported 12 ui.native permission requests.
+
+The regression fixture and executed collector establish 11.
+
+The requesting packages are focus-target-xiv, hotbars-xiv, suggestions,
+target-bar-xiv, xiv-buff-bar, xiv-cast-bar, xiv-exp-bar,
+xiv-hud-toggles, xiv-party-list, xiv-status-art and xiv-ui-skin.
+
+Permission requests do not establish actual grants.

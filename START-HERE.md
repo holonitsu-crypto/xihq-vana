@@ -30,10 +30,16 @@ Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
    - ✅ Reference screenshots of current setup stored in `port/reference-screenshots/`
    - ✅ Confirmations recorded: newest Vana Client, installed mods match GitHub, CatsEyeXI permission obtained
 1. 🔄 **Phase 0A — Complete source and dependency audit** ← **CONTINUE HERE**
-   - Started 2026-12-18. Part 1: all 24 expected manifest headers located; versions and requested permissions recorded; selected controller filters, command dispatch, provider identities and M18 catalogue execution inspected against pinned source.
+   - Started 2026-12-18.
+   - Part 1: all 24 expected manifest headers located; versions and requested permissions recorded; selected controller filters, command dispatch, provider identities and M18 catalogue execution inspected against pinned source.
+   - Part 1 offline collector executed successfully on 2026-12-18. Exact XIV commit: `e698ed53f7feb0cad7ebc08cda7871ea42eb88fd`.
+   - Existing mechanical report: `port/phase-0/phase-0a-e698ed5-report/`.
+   - Existing inventory: 4201 tracked objects, 24 manifests, 230 physical Lua files, 3937 asset candidates, 125 embedded module candidates.
+   - Part 2: corrected `ui.native` request count to 11; investigated five M18 source differences B01–B05; documented native fallback, spell provenance and status artwork discrepancies; supplied extended offline validation material.
+   - Preserve the effective embedded behavior of divergent modules. Do not automatically regenerate the existing bundles from loose sources.
    - Audit material: `port/phase-0/`.
-   - Latest response: `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md`.
-   - Remaining: exhaustive tracked-file, Lua, embedded-module, asset, settings, dependency, pointer, keyboard, native ownership, recurring-work and packaging audit; offline collector execution and validation.
+   - Latest response: `chat history/004-astra-response-2026-12-18-phase-0a-part-2.md`.
+   - Remaining: execute and review Part 2 verification; finish effective module, asset, settings, dependency, pointer, keyboard, controller, native ownership, recurring-work and packaging audit.
    - Do not start Phase 0B until Phase 0A is complete.
 2. ⏳ **Phase 0B — Passive integration probe** (`xihq-vana-0.1.0-probe1.zip`, first milestone)
    - Passive diagnostics only: controller availability/transitions, native UI mode, installed/loaded mods and providers, known input conflicts, performance, Lua errors, memory. Must not take over gameplay, disable mods, change bindings/settings, or execute actions.
@@ -59,7 +65,7 @@ Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
 12. 🔒 **Phase 7 — Validation and release** (not authorized yet)
     - Full regression + extended combat tests, thermal/performance validation, CatsEyeXI compatibility, controller disconnect/reconnect, mod recovery, package upgrades, settings migration, production archive, rollback documentation.
 
-Phase 0A is in progress. Initial manifest and conflict audit material has been prepared. Complete recursive source verification and offline validation are pending. No probe package, runtime gameplay implementation or Android validation exists yet.
+Phase 0A is in progress. The initial collector has been executed successfully. Five loose-versus-embedded source discrepancies have been investigated and must be preserved as compatibility baselines until deliberately reconciled. Extended offline verification and the remaining semantic source audit are pending. No probe package, runtime gameplay implementation or Android validation exists yet.
 
 ## Read these next (in order)
 
@@ -77,7 +83,12 @@ Phase 0A is in progress. Initial manifest and conflict audit material has been p
    - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`
    - Read the existing audit documents and regression fixtures before continuing the audit.
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/002-astra-response-2026-12-18-phase-0a-part-1.md
-5. **Reference screenshots** of Adam's current setup (commands menu + chat views):
+5. **Phase 0A Part 2 response (2026-12-18)** — source inventory reconciliation, bundle discrepancies B01–B05, permission-count correction, HUD and asset findings, extended offline validator:
+   - Repo path: `chat history/004-astra-response-2026-12-18-phase-0a-part-2.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/004-astra-response-2026-12-18-phase-0a-part-2.md
+   - Read `port/phase-0/BUNDLE-DIVERGENCES.md`, `PACKAGING-AUDIT.md`, `ASSET-AUDIT.md`, `HUD-CONFLICTS.md`, `PART-2-VALIDATION.md`, the Part 2 validator and regression fixtures.
+   - Read the Part 2 generated results if present.
+6. **Reference screenshots** of Adam's current setup (commands menu + chat views):
    - Repo path: `port/reference-screenshots/` (read its `README.md` too)
    - https://github.com/holonitsu-crypto/xihq-vana/tree/main/port/reference-screenshots
 
@@ -90,6 +101,7 @@ Current `chat history/` contents (verified 2026-12-18; if directory enumeration 
 - `001-astra-response-2026-12-18-preparation.md`
 - `002-astra-response-2026-12-18-phase-0a-part-1.md`
 - `003-astra-response-2026-12-18-phase-0a-intake-blocked.md` (note: that session read a stale cached START-HERE.md and did not see Part 1; its blockers are already resolved — Part 1 is done, collector executed, generated report in `port/phase-0/phase-0a-e698ed5-report/`)
+- `004-astra-response-2026-12-18-phase-0a-part-2.md`
 
 Phase 0A audit material (read before continuing Part 2): `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
 
@@ -119,9 +131,9 @@ Phase 0A audit material (read before continuing Part 2): `port/phase-0/AUDIT-PRO
 
 ## Current status and next task
 
-Phase 0A is in progress. Preparation and architectural ownership decisions remain complete. The first audit installment records the expected 24-package inventory, selected source-confirmed conflicts, host command resolution, identity-dependent storage and initial scheduling findings.
+Phase 0A is in progress. Preparation, architectural ownership and the initial collector execution are complete. Part 2 identified five behaviorally significant M18 bundle discrepancies and corrected the requested `ui.native` permission count to 11.
 
-Next task: continue Phase 0A Part 2 with exhaustive source-tree, Lua module, M18 bundle, manifest schema, asset and packaging enumeration. Read `port/phase-0/AUDIT-PROGRESS.md` and `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md` before continuing.
+Next task: execute and review `port/phase-0/tools/verify_part2.py` and its regression tests using the pinned XIV Git repository. Review the generated asset, syntax, loader and divergence results. Continue the effective-source and semantic dependency audit without changing the existing Android installation. Do not begin Phase 0B until Phase 0A is complete.
 
 Still useful later (not blocking): saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any.
 

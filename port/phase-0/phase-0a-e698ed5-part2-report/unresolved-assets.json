@@ -1,0 +1,611 @@
+[
+  {
+    "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 216,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "focus-target-xiv/src/xiv.lua"
+  },
+  {
+    "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 217,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "focus-target-xiv/src/xiv.lua"
+  },
+  {
+    "candidate": "pad-bars/s_snack.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 65,
+    "literal": "s_snack.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paeon.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 84,
+    "literal": "s_paeon.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_tour.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 140,
+    "literal": "s_tour.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paeon.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 641,
+    "literal": "s_paeon.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/_thrust.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 661,
+    "literal": "_thrust.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_egress.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 664,
+    "literal": "s_egress.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_ingress.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 665,
+    "literal": "s_ingress.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Bite.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 697,
+    "literal": "s_Bite.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Coil.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 698,
+    "literal": "s_Coil.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Den.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 699,
+    "literal": "s_Den.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Sting.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 701,
+    "literal": "s_Sting.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_voice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 757,
+    "literal": "s_voice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_scythe.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 794,
+    "literal": "s_scythe.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_slice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 795,
+    "literal": "s_slice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_ballad.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 853,
+    "literal": "s_ballad.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_minne.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 921,
+    "literal": "s_minne.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Ire.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1200,
+    "literal": "s_Ire.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Tail.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1201,
+    "literal": "s_Tail.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Bite.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1352,
+    "literal": "s_Bite.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Coil.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1353,
+    "literal": "s_Coil.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Den.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1354,
+    "literal": "s_Den.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Sting.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1355,
+    "literal": "s_Sting.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_voice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1392,
+    "literal": "s_voice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_voice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1397,
+    "literal": "s_voice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_minuet.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1402,
+    "literal": "s_minuet.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paean.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1403,
+    "literal": "s_paean.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_tour.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1527,
+    "literal": "s_tour.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paeon.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1647,
+    "literal": "s_paeon.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_voice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1745,
+    "literal": "s_voice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_voice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1792,
+    "literal": "s_voice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_voice.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1797,
+    "literal": "s_voice.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_length.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1834,
+    "literal": "s_length.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/_thrust.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1854,
+    "literal": "_thrust.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paeon.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1903,
+    "literal": "s_paeon.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paeon.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1945,
+    "literal": "s_paeon.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_minuet.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1990,
+    "literal": "s_minuet.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_paeon.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 1998,
+    "literal": "s_paeon.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_minne.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2124,
+    "literal": "s_minne.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_ballad.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2169,
+    "literal": "s_ballad.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_snack.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2174,
+    "literal": "s_snack.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Sting.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2248,
+    "literal": "s_Sting.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Sting.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2249,
+    "literal": "s_Sting.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_Den.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2256,
+    "literal": "s_Den.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_tour.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2281,
+    "literal": "s_tour.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_path.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2419,
+    "literal": "s_path.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_ingress.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2427,
+    "literal": "s_ingress.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_egress.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2429,
+    "literal": "s_egress.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_tour.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2434,
+    "literal": "s_tour.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_minuet.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2475,
+    "literal": "s_minuet.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_eye.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2528,
+    "literal": "s_eye.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_eye.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2647,
+    "literal": "s_eye.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "pad-bars/s_path.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 2648,
+    "literal": "s_path.png",
+    "path": "pad-bars/src/icon_map.lua"
+  },
+  {
+    "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "player-bars-xiv/img/m5_fills/%s_%s_%03d.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 194,
+    "literal": "img/m5_fills/%s_%s_%03d.png",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "player-bars-xiv/src/xiv.lua"
+  },
+  {
+    "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "player-bars-xiv/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-aggro/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-aggro/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-aggro/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-aggro/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-cast-bar/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-cast-bar/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-enemy-info/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 143,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-enemy-info/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-enemy-info/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 144,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-enemy-info/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 198,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 199,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 198,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-exp-bar/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 199,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-exp-bar/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-notify/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-notify/_m18_01.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 206,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-notify/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 207,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-notify/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 198,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-parser/_m18_02.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 199,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-parser/_m18_02.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 198,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-parser/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 199,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-parser/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 198,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 199,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv"
+  },
+  {
+    "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 198,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-skillchain/src/xiv.lua"
+  },
+  {
+    "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+    "classification": "UNRESOLVED_VERIFY",
+    "line": 199,
+    "literal": "img/debuff_icons/icon_bg.png",
+    "path": "xiv-skillchain/src/xiv.lua"
+  }
+]
