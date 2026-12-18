@@ -151,7 +151,6 @@ Architectural constraints:
 - Performance goal: sustained 60 FPS wherever stock performance permits.
 - Stock client performance reported by user: approximately 60–70 FPS.
 - No Vana APK modification.
-- No XI on Anything APK modification.
 - No custom Rust client fork.
 - No native library injection.
 - No client memory patching.
@@ -274,35 +273,9 @@ Use the pinned source when implementing against this release.
 
 The user confirmed on 2026-12-18 that the installed Vana Client is the newest release. Do not ask for the exact installed version or controller model again.
 
-## 2.5 XIHQ reference
+## 2.5 Scope
 
-Primary implementation reference:
-
-https://github.com/erburnhot4-commits/xihq
-
-Reference branch:
-
-    android-xi-on-anything
-
-Original repository:
-
-https://github.com/NaturalGhast/xihq
-
-High-priority behavioral references:
-
-```text
-addon/xihq/modules/pad/xbar.lua
-addon/xihq/modules/pad/input.lua
-addon/xihq/modules/pad/init.lua
-addon/xihq/modules/pad/binds.lua
-addon/xihq/modules/pad/nav.lua
-addon/xihq/modules/pad/wire.lua
-addon/xihq/modules/pad/vcursor.lua
-addon/xihq/modules/ui/hotbars.lua
-addon/xihq/modules/ui/windows/crossbar/
-```
-
-Use the user's exact development archive if it differs from the public branch.
+Implementation target is Vana Client Android only. The XIHQ gameplay behavior to implement is specified in this plan.
 
 ---
 
@@ -5453,14 +5426,6 @@ Recursive tree:
 
 https://api.github.com/repos/erburnhot4-commits/vana-xiv-mods/git/trees/e698ed5?recursive=1
 
-### XIHQ Android fork
-
-https://github.com/erburnhot4-commits/xihq/tree/android-xi-on-anything
-
-### Original XIHQ
-
-https://github.com/NaturalGhast/xihq
-
 ### Vana Client
 
 https://github.com/arusiasotto/vana-client
@@ -5681,25 +5646,7 @@ https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-cl
 
 ---
 
-## 27.5 XIHQ behavioral references
-
-### Crossbar logic
-
-https://raw.githubusercontent.com/erburnhot4-commits/xihq/android-xi-on-anything/addon/xihq/modules/pad/xbar.lua
-
-### Input handling
-
-https://raw.githubusercontent.com/erburnhot4-commits/xihq/android-xi-on-anything/addon/xihq/modules/pad/input.lua
-
-### Controller initialization and contexts
-
-https://raw.githubusercontent.com/erburnhot4-commits/xihq/android-xi-on-anything/addon/xihq/modules/pad/init.lua
-
-Use the user's exact delivered archive if it differs from the public branch.
-
----
-
-## 27.6 Server permission
+## 27.5 Server permission
 
 CatsEyeXI permission has already been obtained. Do not ask for it again.
 

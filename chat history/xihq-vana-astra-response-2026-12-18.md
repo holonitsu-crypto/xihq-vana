@@ -48,8 +48,6 @@ I have also started checking the actual repositories and supporting documentatio
 | XIV repository README | ✅ Verified |
 | XIV WIP development notes | ✅ Accessible |
 | Pad Bars manifest | ✅ Verified |
-| Your XIHQ Android fork | ✅ Accessible |
-| XIHQ crossbar implementation | ✅ Accessible |
 | Vana pinned modding documentation | ✅ Accessible |
 | CatsEyeXI addon policy | ✅ Accessible |
 | Complete recursive source audit | ⏳ Pending |
@@ -63,8 +61,8 @@ I have also started checking the actual repositories and supporting documentatio
 - The repository includes the WIP versions of Pad Mode Expanded and XIV Aggro List.
 - Pad Mode Expanded uses version 2.0.1+icons.4.shadow.3.
 - XIV Aggro List uses version 1.2.11.
-- Your XIHQ implementation defines eight sets of 48 logical slots.
-- Its crossbar ordering and trigger timing match the engineering plan.
+- The plan defines eight sets of 48 logical slots.
+- Crossbar ordering and trigger timing are specified in the engineering plan.
 - The pinned Vana documentation supports discovering installed and loaded mods, their exposed services, execution timings, memory consumption and errors.
 - Basic inter-mod communication is documented as not requiring additional permissions. (raw.githubusercontent.com)
 
@@ -101,14 +99,10 @@ I will treat the following as the controlling development specification unless y
 | Repository | Development reference |
 | --- | --- |
 | erburnhot4-commits/vana-xiv-mods | e698ed5 |
-| erburnhot4-commits/xihq | android-xi-on-anything |
 | arusiasotto/vana-client | de46e1bda5281aa517f2bc3fcc7e24f96da3c668 |
-| NaturalGhast/xihq | Upstream behavioral reference |
 | Installed Vana Client | Newest release (confirmed 2026-12-18) |
 | Reference screenshots | ✅ Provided (`port/reference-screenshots/`) |
 | Controller details | Not required — do not request |
-
-The XIHQ branch should additionally be pinned to an exact commit before implementation begins.
 
 I will not silently substitute newer source revisions for these references.
 
@@ -317,7 +311,6 @@ Keep the existing repositories separate:
 | Repository | Purpose |
 | --- | --- |
 | vana-xiv-mods | Existing mod reference and original implementations |
-| xihq | Original gameplay behavior reference |
 | xihq-vana | New Android port and integration project |
 
 This avoids mixing experimental changes with your working mod collection.
@@ -414,7 +407,6 @@ Plan v1.0
 
 ## Source references
 - vana-xiv-mods: e698ed5
-- xihq branch: android-xi-on-anything
 - vana-client: de46e1bda5281aa517f2bc3fcc7e24f96da3c668
 
 ## Current status
@@ -476,7 +468,6 @@ If accessible, I would like copies of the following:
 | RDM Buffs preferences | Recommended |
 | Hotbars bindings | Recommended |
 | Other individual mod settings | Recommended |
-| Original XIHQ profiles | If available |
 
 I don't want to guess these files' locations or formats until the installed version and storage implementation have been verified.
 
@@ -766,7 +757,6 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 - ☑ Vana Client version: newest release (confirmed 2026-12-18).
 - ☑ Reference screenshots of current setup provided (`port/reference-screenshots/`).
 - ☑ Installed mods match the GitHub XIV collection (confirmed 2026-12-18).
-- ☐ Tell me whether your XIHQ Android branch contains all your latest intended changes.
 
 ### Can wait until later
 

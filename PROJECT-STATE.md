@@ -10,6 +10,7 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 (Old plan versions are outdated and not needed; do not ask for them.)
 
 ## Target
+- Scope: Vana Client only
 - Android
 - Motorola moto g57 power
 - Adreno 710
@@ -21,7 +22,6 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 
 ## Source references
 - vana-xiv-mods: e698ed5 (`erburnhot4-commits/vana-xiv-mods`)
-- xihq branch: android-xi-on-anything (`erburnhot4-commits/xihq`)
 - vana-client: de46e1bda5281aa517f2bc3fcc7e24f96da3c668 (`arusiasotto/vana-client`)
 
 ## Repository layout
@@ -39,7 +39,6 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - No Android validation yet
 
 ## Still needed from Adam
-- Confirm whether the XIHQ Android branch contains all latest intended changes
 - Later: saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any
 
 ## Next task
