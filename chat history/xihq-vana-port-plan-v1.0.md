@@ -11,7 +11,9 @@
 **Device:** Motorola moto g57 power  
 **GPU:** Adreno 710  
 **Server:** CatsEyeXI  
-**Input:** Physical gamepad only  
+**Input:** Physical gamepad only (exact controller model not required — do not request it)  
+**Vana Client:** Newest release (confirmed by user 2026-12-18)  
+**Reference screenshots:** `port/reference-screenshots/` in this repository  
 **Status:** Architecture recommended; Phase 0 initially authorized
 
 ---
@@ -270,7 +272,7 @@ https://github.com/arusiasotto/vana-client/tree/de46e1bda5281aa517f2bc3fcc7e24f9
 
 Use the pinned source when implementing against this release.
 
-Do not assume the current Android branch remains identical to the installed APK.
+The user confirmed on 2026-12-18 that the installed Vana Client is the newest release. Do not ask for the exact installed version or controller model again.
 
 ## 2.5 XIHQ reference
 

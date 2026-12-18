@@ -104,7 +104,9 @@ I will treat the following as the controlling development specification unless y
 | erburnhot4-commits/xihq | android-xi-on-anything |
 | arusiasotto/vana-client | de46e1bda5281aa517f2bc3fcc7e24f96da3c668 |
 | NaturalGhast/xihq | Upstream behavioral reference |
-| Vana release specified in plan | Android 1.0.17-rc17 |
+| Installed Vana Client | Newest release (confirmed 2026-12-18) |
+| Reference screenshots | ✅ Provided (`port/reference-screenshots/`) |
+| Controller details | Not required — do not request |
 
 The XIHQ branch should additionally be pinned to an exact commit before implementation begins.
 
@@ -434,59 +436,7 @@ until a verified rollback path exists.
 
 There are several things that would materially improve development readiness.
 
-### Priority 1 — Confirm your installed Vana version
-
-Please confirm whether you are actually using:
-
-```text
-Vana Android 1.0.17-rc17
-```
-
-Or a different release.
-
-A screenshot of the client version screen is sufficient.
-
-I also need:
-
-- Android OS version.
-- Whether you use Vana directly or launch it through another application.
-- Whether your current installation is an official release or a custom build.
-- Whether Modern UI is currently enabled.
-
-I do not need your APK at this stage.
-
-### Priority 2 — Your exact controller
-
-Please provide:
-
-| Information | Your answer |
-| --- | --- |
-| Controller manufacturer |  |
-| Controller model |  |
-| Connection: USB-C/Bluetooth/other |  |
-| Xbox/PlayStation/Nintendo-style layout |  |
-| Analog or digital triggers, if known |  |
-| Additional rear buttons |  |
-| Controller operating mode |  |
-| Current Confirm button |  |
-| Current Cancel button |  |
-| Any buttons intercepted by Android |  |
-
-This matters because controller delivery is the central technical risk of the entire port.
-
-In particular, I want to establish whether Android delivers:
-
-- Start independently.
-- Back/Select independently.
-- Start + Back simultaneously.
-- Both triggers simultaneously.
-- Analog trigger values.
-- Stick clicks.
-- Reliable button-release transitions.
-
-You do not need to manually test these yet. The diagnostic build should eventually handle most of that.
-
-### Priority 3 — Your currently installed mod versions
+### Priority 1 — Your currently installed mod versions
 
 I can access the 24-mod GitHub repository, so you do not need to upload those same mods again unless the versions on your phone differ.
 
@@ -508,7 +458,7 @@ The easiest way is probably screenshots of your installed mod manager, including
 
 Also tell me if you have any additional mods outside the GitHub collection, including bundled Vana mods that you use regularly.
 
-### Priority 4 — Saved configurations and bindings
+### Priority 2 — Saved configurations and bindings
 
 These are important for preserving your current setup and eventually designing reversible migration.
 
@@ -545,9 +495,9 @@ Remove or redact:
 
 I only need configuration and gameplay-related data.
 
-### Priority 5 — Screenshots of your preferred interface
+### Priority 3 — Screenshots of your preferred interface
 
-These are not blocking the initial source audit, but they will be essential before visual integration.
+Two reference screenshots of the current setup were provided on 2026-12-18 and are stored in `port/reference-screenshots/` in this repository (commands/suggestions menu open, and chat visible; character Nitsuwu, RDM 60 / NIN 10, West Sarutabaruta, target Tiny Mandragora, FPS 59 visible in one). Additional screenshots below are optional and can be captured naturally later; they are not blocking the initial source audit.
 
 #### Minimum useful screenshot collection
 
@@ -580,7 +530,7 @@ Original-resolution screenshots are preferable to compressed ones.
 
 You don't need to manufacture unusual gameplay situations just to collect these. Capture them naturally when convenient.
 
-### Priority 6 — Existing development utilities
+### Priority 4 — Existing development utilities
 
 Your WIP documentation mentions earlier testing scripts and source synchronization work.
 
@@ -811,10 +761,10 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 
 ### Please do now
 
-- ☐ Create erburnhot4-commits/xihq-vana on GitHub, if you're comfortable doing so.
-- ☐ Upload the v1.0 plan Markdown there.
-- ☐ Tell me your exact installed Vana version.
-- ☐ Tell me your controller manufacturer and model.
+- ☑ Create the xihq-vana repository on GitHub (`holonitsu-crypto/xihq-vana`).
+- ☑ Upload the v1.0 plan Markdown there.
+- ☑ Vana Client version: newest release (confirmed 2026-12-18).
+- ☑ Reference screenshots of current setup provided (`port/reference-screenshots/`).
 - ☐ Confirm whether the GitHub XIV collection matches your installed mods.
 - ☐ Tell me whether your XIHQ Android branch contains all your latest intended changes.
 
@@ -823,7 +773,7 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 - ☐ Saved Pad Bars bindings.
 - ☐ Saved XIV Config layouts.
 - ☐ Mod configuration backups.
-- ☐ Screenshots.
+- ☐ Additional screenshots beyond the two reference shots (optional).
 - ☐ Existing build and testing scripts.
 - ☐ Performance measurements.
 
