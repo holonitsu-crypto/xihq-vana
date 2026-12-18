@@ -18,6 +18,9 @@ One controller input should have one owner.
 
 Scope is **Vana Client only**. The XIHQ gameplay behavior to implement is specified in the plan; there is no other client or external XIHQ source involved.
 
+
+To hand this project to Astra (or another model) at any step, use the ready-made message in `ASTRA-MESSAGE-TEMPLATE.md` in this repo root: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/ASTRA-MESSAGE-TEMPLATE.md
+
 ## Plan summary — steps and status
 
 Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not started, 🔒 not authorized yet.
