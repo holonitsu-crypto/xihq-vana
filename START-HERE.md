@@ -1,0 +1,319 @@
+# START HERE — XIHQ Vana
+
+You are picking up an existing project. Read this file first, then read the other markdown files listed under "Read these next" in full before doing any work. Do not rely on summaries alone.
+
+## The goal
+
+Fork/port the XIHQ mod gameplay experience into **Vana Client Android** as a new mod (`xihq-vana`), preserving Adam's existing XIV mod collection and its visuals.
+
+In short:
+
+```text
+Existing XIV mods provide the presentation.
+XIHQ provides the gameplay interaction (cross-hotbar, controller navigation, targeting, HUD focus).
+Vana provides the native gameplay and protected windows.
+One integrated controller router coordinates everything.
+One controller input should have one owner.
+```
+
+Scope is **Vana Client only**. The XIHQ gameplay behavior to implement is specified in the plan; there is no other client or external XIHQ source involved.
+
+## Read these next (in order)
+
+1. **Project state** — current status, decisions, what is still needed, next task:
+   - Repo path: `PROJECT-STATE.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/PROJECT-STATE.md
+2. **The plan (controlling specification, v1.0)** — architecture, mod ownership for all 24 mods, conflicts, controller/crossbar spec, Phase 0 plan, source reference register:
+   - Repo path: `chat history/xihq-vana-port-plan-v1.0.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/xihq-vana-port-plan-v1.0.md
+3. **Astra response (2026-12-18)** — independent review/preparation of the plan, Phase 0 sequence, remaining questions:
+   - Repo path: `chat history/xihq-vana-astra-response-2026-12-18.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/xihq-vana-astra-response-2026-12-18.md
+4. **Reference screenshots** of Adam's current setup (commands menu + chat views):
+   - Repo path: `port/reference-screenshots/` (read its `README.md` too)
+   - https://github.com/holonitsu-crypto/xihq-vana/tree/main/port/reference-screenshots
+
+Also check `chat history/` for any newer AI response .md files added after 2026-12-18 — future response files are uploaded there:
+https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
+
+## This repository
+
+- Repo: https://github.com/holonitsu-crypto/xihq-vana
+- Recursive file tree (API): https://api.github.com/repos/holonitsu-crypto/xihq-vana/git/trees/main?recursive=1
+- `START-HERE.md` — this file
+- `PROJECT-STATE.md` — living project state; keep it updated
+- `chat history/` — plan + AI response markdown files
+- `port/` — port work, including `port/reference-screenshots/`
+- `other mods/` — other mods
+
+## Key facts and decisions (do not re-ask these)
+
+- Device: Motorola moto g57 power, Adreno 710. Server: CatsEyeXI. Modern UI primary, Classic Lite fallback. Physical gamepad only; Lua 5.4.
+- Vana Client installed is the **newest release** (confirmed 2026-12-18). Do not ask for the exact version.
+- Exact controller model is **not required**. Do not ask for it.
+- Adam already has **CatsEyeXI permission**. Do not ask staff for permission or gate work on approval.
+- Installed mods **match** the GitHub XIV collection (confirmed 2026-12-18).
+- Old plan versions are outdated and not needed. The current plan is **v1.0**; do not ask for older versions.
+- Currently authorized scope is **Phase 0 only**. Do not progress beyond Phase 0 without Adam's authorization.
+- First milestone: `xihq-vana-0.1.0-probe1.zip` (passive integration probe).
+- Protect the existing working setup: do not uninstall/disable mods, change Enemy Info/HUD Toggles shortcuts, reset controller settings, or replace the working APK.
+- No Vana APK modification, no custom client fork, no native injection/memory patching, no mandatory DAT pack.
+- Performance target: sustained ~60 FPS; stock reported 60-70 FPS.
+
+## Current status and next task
+
+Phase 0 preparation. Architecture and mod ownership are established; full source audit is pending; probe not yet built; no Android validation yet.
+
+Next task: **Phase 0A — complete source and dependency audit** of the 24 XIV mods (see plan section 21 and Astra response section 11).
+
+Still useful later (not blocking): saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any.
+
+## Important links
+
+All GitHub, raw-file, documentation/API and implementation links from the plan and Astra response are collected below. Pinned revisions: XIV mods at `e698ed5`, Vana Client at `de46e1bda5281aa517f2bc3fcc7e24f96da3c668`. When branch documentation differs from the pinned release implementation, the pinned implementation is authoritative.
+
+Additional API tree links:
+
+- This repo: https://api.github.com/repos/holonitsu-crypto/xihq-vana/git/trees/main?recursive=1
+- XIV mods (pinned): https://api.github.com/repos/erburnhot4-commits/vana-xiv-mods/git/trees/e698ed5?recursive=1
+- Vana Client (pinned): https://api.github.com/repos/arusiasotto/vana-client/git/trees/de46e1bda5281aa517f2bc3fcc7e24f96da3c668?recursive=1
+
+### Primary repositories
+
+### Existing XIV ecosystem
+
+Repository:
+
+https://github.com/erburnhot4-commits/vana-xiv-mods
+
+Pinned source:
+
+https://github.com/erburnhot4-commits/vana-xiv-mods/tree/e698ed5
+
+Pinned README:
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/README.md
+
+Recursive tree:
+
+https://api.github.com/repos/erburnhot4-commits/vana-xiv-mods/git/trees/e698ed5?recursive=1
+
+### Vana Client
+
+https://github.com/arusiasotto/vana-client
+
+https://github.com/arusiasotto/vana-client/releases
+
+https://github.com/arusiasotto/vana-client/tree/de46e1bda5281aa517f2bc3fcc7e24f96da3c668
+
+---
+
+### All 24 existing mod entry points
+
+### 1. Focus and Last Target
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/focus-target-xiv/init.lua
+
+### 2. XIV Hotbars
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/hotbars-xiv/init.lua
+
+### 3. Pad Bars
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pad-bars/init.lua
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pad-bars/mod.toml
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pad-bars/src/runner.lua
+
+### 4. Pending Actions
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/pending-actions-xiv/init.lua
+
+### 5. Player Bars
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/player-bars-xiv/init.lua
+
+### 6. Battle Suggestions
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/suggestions/init.lua
+
+### 7. Target Bar
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/target-bar-xiv/init.lua
+
+### 8. Target Cycle
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/target-cycle-xiv/init.lua
+
+### 9. Timers
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/timers/init.lua
+
+### 10. Aggro
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-aggro/init.lua
+
+### 11. Buff Bar
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-buff-bar/init.lua
+
+### 12. Cast Bar
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-cast-bar/init.lua
+
+### 13. XIV Config
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-config/init.lua
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-config/_m18_00.lua
+
+### 14. Enemy Info
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-enemy-info/init.lua
+
+### 15. Experience Bar
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-exp-bar/init.lua
+
+### 16. HUD Toggles
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-hud-toggles/init.lua
+
+### 17. Notify
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-notify/init.lua
+
+### 18. Parser
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-parser/init.lua
+
+### 19. Party List
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-party-list/init.lua
+
+### 20. RDM Buffs
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-rdm-buffs/init.lua
+
+### 21. Skillchain Observer
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-skillchain/init.lua
+
+### 22. Spell Groups
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-spell-groups/mod.toml
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-spell-groups/main.lua
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-spell-groups/window.lua
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-spell-groups/groups.lua
+
+### 23. Status Art
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-status-art/init.lua
+
+### 24. UI Skin
+
+https://raw.githubusercontent.com/erburnhot4-commits/vana-xiv-mods/e698ed5/xiv-ui-skin/init.lua
+
+---
+
+### Vana modding documentation (API reference)
+
+### General modding reference
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/README.md
+
+### Inter-mod communication
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1bda5281aa517f2bc3fcc7e24f96da3c668/docs/modding/reference/mods.md
+
+### Controller input
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/input.md
+
+### Actions
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/actions.md
+
+### Native UI
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/ui.native.md
+
+### Native skinning
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/ui.skin.md
+
+### Persistent HUD
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/hud.md
+
+### Game state
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/game.md
+
+### Events
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/android/docs/modding/reference/events.md
+
+When branch documentation differs from the pinned release implementation, the pinned implementation is authoritative for the target APK.
+
+---
+
+### Vana implementation references
+
+### Native UI registration
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/native.rs
+
+### UI mode detection
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/state.rs
+
+### Skin implementation
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/skin.rs
+
+### HUD implementation
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/hud.rs
+
+### Modern custom HUD rendering
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/modern/hudmods.rs
+
+### Modern combat
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/modern/combat.rs
+
+### Modern native rendering and focus
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/modern/mod.rs
+
+### Android controller backend
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/gamepad_android.rs
+
+### Shared controller implementation
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/gamepad.rs
+
+### Lua controller implementation
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/input.rs
+
+### Lua actions implementation
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/actions.rs
+
+### Mod host
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/mod.rs
+
+### Manifest implementation
+
+https://raw.githubusercontent.com/arusiasotto/vana-client/de46e1b/crates/vana-client/src/client/lua/manifest.rs
+
+---
