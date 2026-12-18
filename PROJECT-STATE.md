@@ -25,12 +25,12 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - vana-client: de46e1bda5281aa517f2bc3fcc7e24f96da3c668 (`arusiasotto/vana-client`)
 
 ## Repository layout
-- `chat history/` — plan and numbered AI response markdown files (001, 002, ... in chronological order); future response .md files go here too
+- `chat history/` — plan, `SUMMARY.md`, and the newest numbered AI response .md intact (001, 002, ... chronological; next is 006); older responses move to `chat history/archive/` and are summarized in `SUMMARY.md` (regenerated from the archived originals each time, never summary-of-summary). An LLM may fetch `chat history/archive/...` for exact detail if needed.
 - `port/` — port work, including `port/reference-screenshots/`
 - `other mods/` — other mods
 
 ## Current status
-- 🔄 Phase 0A source audit in progress — Part 2 prepared 2026-12-18.
+- 🔄 Phase 0A source audit in progress — Parts 1, 2 and 2A done 2026-12-18; Part 3 next.
 - All 24 expected manifests located; version and permission regression baseline recorded.
 - Selected controller filters and provider dependencies reproduced against pinned source.
 - Pinned Vana command dispatch confirms first eligible loaded owner for duplicate mod commands.
@@ -42,9 +42,9 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - Mechanical inventory: 4201 tracked objects, 24 manifests, 230 physical Lua files, 3937 asset candidates and 125 embedded module candidates.
 - Corrected requested `ui.native` count: 11.
 - Five M18 bundle differences B01–B05 investigated; preserve effective embedded behavior pending deliberate reconciliation.
-- Extended offline validator and regression tests supplied but not yet executed.
+- Extended offline validation executed PASS 2026-12-18: Part 2 validator (regression 24 tests OK, full run exit 0, Lua 5.4 syntax 355/355, 87 unresolved literal asset candidates for Part 3, only command collision `buffs`; report `port/phase-0/phase-0a-e698ed5-part2-report/`) and Part 2A supplementary verifier (exit 0, Lua syntax 355 passed, PNG failures 0, duplicate asset groups 612; report `port/phase-0/phase-0a-e698ed5-verification-01/`). Source-containing diffs withheld in both reports.
 - Exhaustive effective-source, asset, settings, dependency, controller, native ownership, migration and performance review remains incomplete.
-- Latest response: `chat history/004-astra-response-2026-12-18-phase-0a-part-2.md`.
+- Latest response (newest, intact): `chat history/005-astra-response-2026-12-18-phase-0a-part-2a.md`. Responses 001-004 archived in `chat history/archive/`, summarized in `chat history/SUMMARY.md`.
 - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`.
 - Probe not yet built; first milestone `xihq-vana-0.1.0-probe1.zip`.
 - No Android validation yet.
@@ -53,17 +53,9 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - Later: saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any
 
 ## Next task
-Complete Phase 0A Part 2 validation using `port/phase-0/PART-2-VALIDATION.md`, `port/phase-0/tools/verify_part2.py` and `port/phase-0/tests/regression/test_verify_part2.py`.
+**Phase 0A Part 3** — effective execution and semantic dependency audit: effective-module resolution, review of the 87 unresolved literal asset candidates, manifest settings/saved-data schemas, controller/keyboard/pointer inventories, command/provider registries, native visibility/skin ownership, timer/frame-work review, packaging vs the pinned Android installer, and migration schemas. Next AI response number: **006**.
 
-Review the generated results, including B01–B05, effective source hashes, loader lists, asset integrity, manifest comparisons and Lua 5.4 syntax.
-
-Continue Phase 0A with exhaustive effective-module, dependency, command, controller, pointer, keyboard, native ownership, storage, migration and recurring-work review.
-
-Do not automatically regenerate divergent M18 bundles from loose sources.
-
-Do not mark extended offline validation complete without executed results.
-
-Do not begin Phase 0B until Phase 0A is complete.
+Do not automatically regenerate divergent M18 bundles (B01-B05) from loose sources. Do not begin Phase 0B until Phase 0A is complete.
 
 ## Protected setup
 Do not disable or replace the existing working configuration
