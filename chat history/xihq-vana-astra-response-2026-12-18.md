@@ -765,7 +765,7 @@ To avoid overwhelming you with unnecessary preparation, these are the only thing
 - ☑ Upload the v1.0 plan Markdown there.
 - ☑ Vana Client version: newest release (confirmed 2026-12-18).
 - ☑ Reference screenshots of current setup provided (`port/reference-screenshots/`).
-- ☐ Confirm whether the GitHub XIV collection matches your installed mods.
+- ☑ Installed mods match the GitHub XIV collection (confirmed 2026-12-18).
 - ☐ Tell me whether your XIHQ Android branch contains all your latest intended changes.
 
 ### Can wait until later

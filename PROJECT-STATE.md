@@ -33,12 +33,12 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - Specification reviewed by GPT-6.3 Astra Thinking on 2026-12-18 (`chat history/xihq-vana-astra-response-2026-12-18.md`)
 - Architecture and mod ownership established
 - Reference screenshots of current setup provided 2026-12-18 (`port/reference-screenshots/`)
+- Installed mods match the GitHub XIV collection (confirmed 2026-12-18)
 - Full source audit pending
 - Probe not yet built; first milestone `xihq-vana-0.1.0-probe1.zip`
 - No Android validation yet
 
 ## Still needed from Adam
-- Confirm whether installed mods match the GitHub XIV collection (enabled mods + versions, e.g. mod-manager screenshots)
 - Confirm whether the XIHQ Android branch contains all latest intended changes
 - Later: saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any
 
