@@ -75,6 +75,9 @@ Phase 0A is in progress. The initial collector has been executed successfully. F
 2. **The plan (controlling specification, v1.0)** — architecture, mod ownership for all 24 mods, conflicts, controller/crossbar spec, Phase 0 plan, source reference register:
    - Repo path: `chat history/xihq-vana-port-plan-v1.0.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/xihq-vana-port-plan-v1.0.md
+3. **Response summary** — authoritative summary of archived responses 001-004 (decisions, conflicts C01-C18, findings, validation results). Read this instead of archived originals; fetch `chat history/archive/...` only for exact detail:
+   - Repo path: `chat history/SUMMARY.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/SUMMARY.md
 3. **Astra response (2026-12-18)** — independent review/preparation of the plan, Phase 0 sequence, remaining questions:
    - Repo path: `chat history/001-astra-response-2026-12-18-preparation.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/001-astra-response-2026-12-18-preparation.md
@@ -95,13 +98,14 @@ Phase 0A is in progress. The initial collector has been executed successfully. F
 Also check `chat history/` for any newer AI response .md files — response files are numbered (001, 002, ...) in chronological order; read them in numeric order:
 https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
 
-Current `chat history/` contents (verified 2026-12-18; if directory enumeration fails, trust this list and do not block on it):
+Current `chat history/` contents (verified 2026-12-18; if directory enumeration fails, trust this list and do not block on it). Older responses are archived under `chat history/archive/` and summarized in `chat history/SUMMARY.md` — read SUMMARY.md instead of the archived originals; fetch an archived file only for exact detail:
 - `README.md`
+- `SUMMARY.md` (summary of archived responses 001-004, regenerated from the archived files)
 - `xihq-vana-port-plan-v1.0.md`
-- `001-astra-response-2026-12-18-preparation.md`
-- `002-astra-response-2026-12-18-phase-0a-part-1.md`
-- `003-astra-response-2026-12-18-phase-0a-intake-blocked.md` (note: that session read a stale cached START-HERE.md and did not see Part 1; its blockers are already resolved — Part 1 is done, collector executed, generated report in `port/phase-0/phase-0a-e698ed5-report/`)
-- `004-astra-response-2026-12-18-phase-0a-part-2.md`
+- `archive/001-astra-response-2026-12-18-preparation.md`
+- `archive/002-astra-response-2026-12-18-phase-0a-part-1.md`
+- `archive/003-astra-response-2026-12-18-phase-0a-intake-blocked.md` (note: that session read a stale cached START-HERE.md and did not see Part 1; its blockers are already resolved — Part 1 is done, collector executed, generated report in `port/phase-0/phase-0a-e698ed5-report/`)
+- `archive/004-astra-response-2026-12-18-phase-0a-part-2.md`
 - `005-astra-response-2026-12-18-phase-0a-part-2a.md` (parallel Part 2 variant, findings A07-A12; supplementary verifier executed PASS, report in `port/phase-0/phase-0a-e698ed5-verification-01/`)
 
 Phase 0A audit material (read before continuing Part 2): `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
