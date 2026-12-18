@@ -1,0 +1,14 @@
+{
+  "assets.json": "d4b532ce794d00f0409550856359d98c54eaebc6c6f415ff3dbac74e5e898aaf",
+  "bundles.json": "1ab0d7d0e1065f02b190cbd7374eb830fb10c9aaa101f24ae75d7f982c46d5bb",
+  "command-registrations.json": "6cb5ba554d471c8b0baabf56ad215c5b5798605a20bc8ea17425ec5e820e0ebc",
+  "commands.json": "538aaa531e544a34f419c676773d388a24a9f6b9135d0cc53477e5002fa4bd89",
+  "consumers.json": "979693ccf39757a555de94c7fd726623d0a9b685313ee6a78baa51f02c5aed5a",
+  "imports.json": "abc40ef4441b9cfb2bd54fe6a54315b7d6b1dd89a2a29628f984fd13e00b28c0",
+  "lua-files.json": "2ceb2338e6fa57181edb33046e262faac1e4775e6fc506689fcfb8431eb230eb",
+  "manifests.json": "c89ecfbfeaeac661a92a573a438fa855f8ab5dce91cf5bdd8e955255d84b7e4f",
+  "providers.json": "8a323eb761014b22b0d7473f8f8f279708e989e200da3d407062f084c8742ca0",
+  "source-candidates.json": "e989aeceb92e5d3689ea2c32c205a619e45c7be23f538651e6f3b9f709740c3c",
+  "summary.json": "b789173499a8baf97109d86d5eb0fe8b78e46e1b3d097b9ce49c061daa7b64fc",
+  "tree.json": "3e419c4ef1892f5f8d4b6b029bb3ed5195198283d262aa36abe927f6928e218b"
+}

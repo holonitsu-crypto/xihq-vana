@@ -1,0 +1,46 @@
+[
+  {
+    "bundle": "target-bar-xiv/_m18_12.lua",
+    "differences": [
+      {
+        "embedded": 215567,
+        "loose": 214833,
+        "status": 110
+      },
+      {
+        "embedded": null,
+        "loose": 229047,
+        "status": 294
+      }
+    ],
+    "dynamic_lookup_audited": false,
+    "embedded_map_entries": 462,
+    "folder": "target-bar-xiv",
+    "loose": "target-bar-xiv/src/status_png.lua",
+    "loose_map_entries": 463,
+    "missing_embedded_assets": [],
+    "missing_loose_assets": []
+  },
+  {
+    "bundle": "xiv-party-list/_m18_02.lua",
+    "differences": [
+      {
+        "embedded": 215567,
+        "loose": 214833,
+        "status": 110
+      },
+      {
+        "embedded": null,
+        "loose": 229047,
+        "status": 294
+      }
+    ],
+    "dynamic_lookup_audited": false,
+    "embedded_map_entries": 406,
+    "folder": "xiv-party-list",
+    "loose": "xiv-party-list/src/status_png.lua",
+    "loose_map_entries": 407,
+    "missing_embedded_assets": [],
+    "missing_loose_assets": []
+  }
+]

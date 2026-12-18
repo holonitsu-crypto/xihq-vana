@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "project": "xihq-vana",
+  "phase": "0A",
+  "part": "2A",
+  "revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd",
+  "automatic_bundle_repair_allowed": false,
+  "automatic_asset_pruning_allowed": false,
+  "mechanical_baseline": {
+    "tracked_objects": 4201,
+    "manifests": 24,
+    "physical_lua_files": 230,
+    "asset_candidates": 3937,
+    "embedded_module_candidates": 125,
+    "bundle_difference_count": 5,
+    "ui_native_permission_count": 11
+  },
+  "differences": [
+    {
+      "package": "focus-target-xiv",
+      "bundle": "_m18_01.lua",
+      "module": "src.xiv",
+      "loose": "src/xiv.lua",
+      "resolution": "embedded",
+      "startup_path": "direct",
+      "semantic_difference": "VERIFY",
+      "automatic_repair": false
+    },
+    {
+      "package": "target-bar-xiv",
+      "bundle": "_m18_10.lua",
+      "module": "src.xiv",
+      "loose": "src/xiv.lua",
+      "resolution": "embedded",
+      "startup_path": "direct",
+      "semantic_difference": "status_lookup_arguments",
+      "automatic_repair": false
+    },
+    {
+      "package": "target-bar-xiv",
+      "bundle": "_m18_11.lua",
+      "module": "src.combat",
+      "loose": "src/combat.lua",
+      "resolution": "embedded",
+      "startup_path": "direct",
+      "semantic_difference": "applying_action_source_tracking",
+      "automatic_repair": false
+    },
+    {
+      "package": "target-bar-xiv",
+      "bundle": "_m18_12.lua",
+      "module": "src.status_png",
+      "loose": "src/status_png.lua",
+      "resolution": "embedded",
+      "startup_path": "src.xiv",
+      "semantic_difference": "spell_dependent_status_art",
+      "automatic_repair": false
+    },
+    {
+      "package": "xiv-party-list",
+      "bundle": "_m18_02.lua",
+      "module": "src.status_png",
+      "loose": "src/status_png.lua",
+      "resolution": "embedded",
+      "startup_path": "src.xiv",
+      "semantic_difference": "status_art_mapping",
+      "automatic_repair": false
+    }
+  ],
+  "status_regressions": [
+    {
+      "package": "target-bar-xiv",
+      "status": 217,
+      "embedded_icon": 215431,
+      "loose_spell_dependent": true,
+      "preserve_embedded_baseline": true
+    },
+    {
+      "package": "xiv-party-list",
+      "status": 110,
+      "embedded_icon": 215567,
+      "loose_icon": 214833,
+      "preserve_embedded_baseline": true
+    },
+    {
+      "package": "xiv-party-list",
+      "status": 294,
+      "embedded_icon": null,
+      "embedded_fallback": "native_status_icon",
+      "loose_icon": 229047,
+      "preserve_embedded_baseline": true
+    }
+  ],
+  "validation": {
+    "original_collector_executed": true,
+    "supplementary_verifier_executed": false,
+    "lua_runtime_verified": false,
+    "android_verified": false,
+    "semantic_audit_complete": false
+  }
+}

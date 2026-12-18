@@ -102,6 +102,7 @@ Current `chat history/` contents (verified 2026-12-18; if directory enumeration 
 - `002-astra-response-2026-12-18-phase-0a-part-1.md`
 - `003-astra-response-2026-12-18-phase-0a-intake-blocked.md` (note: that session read a stale cached START-HERE.md and did not see Part 1; its blockers are already resolved — Part 1 is done, collector executed, generated report in `port/phase-0/phase-0a-e698ed5-report/`)
 - `004-astra-response-2026-12-18-phase-0a-part-2.md`
+- `005-astra-response-2026-12-18-phase-0a-part-2a.md` (parallel Part 2 variant, findings A07-A12; supplementary verifier executed PASS, report in `port/phase-0/phase-0a-e698ed5-verification-01/`)
 
 Phase 0A audit material (read before continuing Part 2): `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
 

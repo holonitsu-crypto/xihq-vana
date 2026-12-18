@@ -1,0 +1,432 @@
+{
+  "focus-target-xiv": {
+    "asset_bytes": 851,
+    "asset_candidates": 3,
+    "bundle_containers": 2,
+    "declared_commands": 1,
+    "declared_settings": 9,
+    "embedded_bodies": 5,
+    "entry": "focus-target-xiv/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "focus-target-xiv",
+    "permission_requests": [
+      "ui.native",
+      "actions"
+    ],
+    "physical_lua": 8,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 5,
+    "version": "1.2.8"
+  },
+  "hotbars-xiv": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 7,
+    "declared_commands": 1,
+    "declared_settings": 8,
+    "embedded_bodies": 14,
+    "entry": "hotbars-xiv/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "hotbars-xiv",
+    "permission_requests": [
+      "actions",
+      "ui.native"
+    ],
+    "physical_lua": 23,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 14,
+    "version": "1.0.5"
+  },
+  "pad-bars": {
+    "asset_bytes": 9747318,
+    "asset_candidates": 1446,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 11,
+    "embedded_bodies": 0,
+    "entry": "pad-bars/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "pad-bars",
+    "permission_requests": [
+      "automation",
+      "input.capture"
+    ],
+    "physical_lua": 9,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "2.0.1+icons.4.shadow.3"
+  },
+  "pending-actions-xiv": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 0,
+    "declared_commands": 0,
+    "declared_settings": 1,
+    "embedded_bodies": 0,
+    "entry": "pending-actions-xiv/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "pending-actions-xiv",
+    "permission_requests": [
+      "packets.read"
+    ],
+    "physical_lua": 1,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "0.1.0"
+  },
+  "player-bars-xiv": {
+    "asset_bytes": 356964,
+    "asset_candidates": 912,
+    "bundle_containers": 2,
+    "declared_commands": 1,
+    "declared_settings": 6,
+    "embedded_bodies": 5,
+    "entry": "player-bars-xiv/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "player-bars-xiv",
+    "permission_requests": [],
+    "physical_lua": 10,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 5,
+    "version": "1.2.8"
+  },
+  "suggestions": {
+    "asset_bytes": 44825,
+    "asset_candidates": 23,
+    "bundle_containers": 0,
+    "declared_commands": 0,
+    "declared_settings": 1,
+    "embedded_bodies": 0,
+    "entry": "suggestions/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "suggestions",
+    "permission_requests": [
+      "ui.native"
+    ],
+    "physical_lua": 4,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "2.0.2"
+  },
+  "target-bar-xiv": {
+    "asset_bytes": 541421,
+    "asset_candidates": 285,
+    "bundle_containers": 13,
+    "declared_commands": 1,
+    "declared_settings": 6,
+    "embedded_bodies": 43,
+    "entry": "target-bar-xiv/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "target-bar-xiv",
+    "permission_requests": [
+      "ui.native",
+      "actions"
+    ],
+    "physical_lua": 59,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 43,
+    "version": "1.2.16"
+  },
+  "target-cycle-xiv": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 2,
+    "embedded_bodies": 0,
+    "entry": "target-cycle-xiv/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "target-cycle-xiv",
+    "permission_requests": [
+      "actions",
+      "input.capture"
+    ],
+    "physical_lua": 1,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "0.1.0"
+  },
+  "timers": {
+    "asset_bytes": 115051,
+    "asset_candidates": 6,
+    "bundle_containers": 3,
+    "declared_commands": 0,
+    "declared_settings": 4,
+    "embedded_bodies": 3,
+    "entry": "timers/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "timers",
+    "permission_requests": [],
+    "physical_lua": 7,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 3,
+    "version": "2.0.7"
+  },
+  "xiv-aggro": {
+    "asset_bytes": 77036,
+    "asset_candidates": 10,
+    "bundle_containers": 2,
+    "declared_commands": 1,
+    "declared_settings": 6,
+    "embedded_bodies": 5,
+    "entry": "xiv-aggro/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-aggro",
+    "permission_requests": [
+      "actions"
+    ],
+    "physical_lua": 9,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 5,
+    "version": "1.2.11"
+  },
+  "xiv-buff-bar": {
+    "asset_bytes": 495565,
+    "asset_candidates": 255,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 9,
+    "embedded_bodies": 0,
+    "entry": "xiv-buff-bar/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-buff-bar",
+    "permission_requests": [
+      "ui.native",
+      "actions"
+    ],
+    "physical_lua": 3,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "0.1.9"
+  },
+  "xiv-cast-bar": {
+    "asset_bytes": 2753,
+    "asset_candidates": 8,
+    "bundle_containers": 2,
+    "declared_commands": 1,
+    "declared_settings": 8,
+    "embedded_bodies": 4,
+    "entry": "xiv-cast-bar/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-cast-bar",
+    "permission_requests": [
+      "ui.native"
+    ],
+    "physical_lua": 7,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 4,
+    "version": "1.2.8"
+  },
+  "xiv-config": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 1,
+    "declared_commands": 1,
+    "declared_settings": 0,
+    "embedded_bodies": 1,
+    "entry": "xiv-config/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-config",
+    "permission_requests": [],
+    "physical_lua": 4,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 1,
+    "version": "1.0.3"
+  },
+  "xiv-enemy-info": {
+    "asset_bytes": 7097665,
+    "asset_candidates": 279,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 4,
+    "embedded_bodies": 0,
+    "entry": "xiv-enemy-info/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-enemy-info",
+    "permission_requests": [
+      "input.capture"
+    ],
+    "physical_lua": 6,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "1.0.8"
+  },
+  "xiv-exp-bar": {
+    "asset_bytes": 16415,
+    "asset_candidates": 5,
+    "bundle_containers": 2,
+    "declared_commands": 1,
+    "declared_settings": 9,
+    "embedded_bodies": 5,
+    "entry": "xiv-exp-bar/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-exp-bar",
+    "permission_requests": [
+      "ui.native"
+    ],
+    "physical_lua": 8,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 5,
+    "version": "1.1.9"
+  },
+  "xiv-hud-toggles": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 10,
+    "embedded_bodies": 0,
+    "entry": "xiv-hud-toggles/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-hud-toggles",
+    "permission_requests": [
+      "ui.native",
+      "input.capture"
+    ],
+    "physical_lua": 1,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "0.1.8"
+  },
+  "xiv-notify": {
+    "asset_bytes": 12907,
+    "asset_candidates": 2,
+    "bundle_containers": 2,
+    "declared_commands": 1,
+    "declared_settings": 9,
+    "embedded_bodies": 5,
+    "entry": "xiv-notify/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-notify",
+    "permission_requests": [
+      "actions"
+    ],
+    "physical_lua": 9,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 5,
+    "version": "1.2.8"
+  },
+  "xiv-parser": {
+    "asset_bytes": 167821,
+    "asset_candidates": 24,
+    "bundle_containers": 3,
+    "declared_commands": 1,
+    "declared_settings": 15,
+    "embedded_bodies": 7,
+    "entry": "xiv-parser/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-parser",
+    "permission_requests": [],
+    "physical_lua": 11,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 7,
+    "version": "1.1.10"
+  },
+  "xiv-party-list": {
+    "asset_bytes": 1394449,
+    "asset_candidates": 372,
+    "bundle_containers": 3,
+    "declared_commands": 1,
+    "declared_settings": 13,
+    "embedded_bodies": 6,
+    "entry": "xiv-party-list/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-party-list",
+    "permission_requests": [
+      "ui.native",
+      "actions"
+    ],
+    "physical_lua": 10,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 6,
+    "version": "1.2.19"
+  },
+  "xiv-rdm-buffs": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 18,
+    "embedded_bodies": 0,
+    "entry": "xiv-rdm-buffs/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-rdm-buffs",
+    "permission_requests": [
+      "actions"
+    ],
+    "physical_lua": 1,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "1.2.0"
+  },
+  "xiv-skillchain": {
+    "asset_bytes": 1071,
+    "asset_candidates": 1,
+    "bundle_containers": 7,
+    "declared_commands": 1,
+    "declared_settings": 5,
+    "embedded_bodies": 22,
+    "entry": "xiv-skillchain/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-skillchain",
+    "permission_requests": [],
+    "physical_lua": 30,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 22,
+    "version": "1.1.8"
+  },
+  "xiv-spell-groups": {
+    "asset_bytes": 0,
+    "asset_candidates": 0,
+    "bundle_containers": 0,
+    "declared_commands": 23,
+    "declared_settings": 1,
+    "embedded_bodies": 0,
+    "entry": "xiv-spell-groups/main.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-spell-groups",
+    "permission_requests": [
+      "actions"
+    ],
+    "physical_lua": 6,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "0.4.3"
+  },
+  "xiv-status-art": {
+    "asset_bytes": 1956718,
+    "asset_candidates": 266,
+    "bundle_containers": 0,
+    "declared_commands": 0,
+    "declared_settings": 2,
+    "embedded_bodies": 0,
+    "entry": "xiv-status-art/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-status-art",
+    "permission_requests": [
+      "ui.native"
+    ],
+    "physical_lua": 2,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "0.1.0"
+  },
+  "xiv-ui-skin": {
+    "asset_bytes": 327762,
+    "asset_candidates": 40,
+    "bundle_containers": 0,
+    "declared_commands": 1,
+    "declared_settings": 1,
+    "embedded_bodies": 0,
+    "entry": "xiv-ui-skin/init.lua",
+    "explicit_id": false,
+    "id_from_repository": "xiv-ui-skin",
+    "permission_requests": [
+      "ui.native"
+    ],
+    "physical_lua": 1,
+    "runtime_identity_verified": false,
+    "shadowed_loose_candidates": 0,
+    "version": "1.1.7"
+  }
+}

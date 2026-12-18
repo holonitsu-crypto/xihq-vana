@@ -1,0 +1,126 @@
+{
+  "bar": [
+    "xiv-spell-groups"
+  ],
+  "barra": [
+    "xiv-spell-groups"
+  ],
+  "barstatus": [
+    "xiv-spell-groups"
+  ],
+  "boost": [
+    "xiv-spell-groups"
+  ],
+  "buffs": [
+    "xiv-rdm-buffs",
+    "xiv-spell-groups"
+  ],
+  "carol": [
+    "xiv-spell-groups"
+  ],
+  "custom1": [
+    "xiv-spell-groups"
+  ],
+  "custom2": [
+    "xiv-spell-groups"
+  ],
+  "custom3": [
+    "xiv-spell-groups"
+  ],
+  "debuffs": [
+    "xiv-spell-groups"
+  ],
+  "ei": [
+    "xiv-enemy-info"
+  ],
+  "en": [
+    "xiv-spell-groups"
+  ],
+  "etude": [
+    "xiv-spell-groups"
+  ],
+  "gain": [
+    "xiv-spell-groups"
+  ],
+  "hbx": [
+    "hotbars-xiv"
+  ],
+  "indi": [
+    "xiv-spell-groups"
+  ],
+  "mazurka": [
+    "xiv-spell-groups"
+  ],
+  "ninbuff": [
+    "xiv-spell-groups"
+  ],
+  "padbars": [
+    "pad-bars"
+  ],
+  "roll": [
+    "xiv-spell-groups"
+  ],
+  "rune": [
+    "xiv-spell-groups"
+  ],
+  "spikes": [
+    "xiv-spell-groups"
+  ],
+  "storm": [
+    "xiv-spell-groups"
+  ],
+  "summon": [
+    "xiv-spell-groups"
+  ],
+  "tcx": [
+    "target-cycle-xiv"
+  ],
+  "tele": [
+    "xiv-spell-groups"
+  ],
+  "trust": [
+    "xiv-spell-groups"
+  ],
+  "xa": [
+    "xiv-aggro"
+  ],
+  "xbb": [
+    "xiv-buff-bar"
+  ],
+  "xcb": [
+    "xiv-cast-bar"
+  ],
+  "xdp": [
+    "xiv-parser"
+  ],
+  "xft": [
+    "focus-target-xiv"
+  ],
+  "xht": [
+    "xiv-hud-toggles"
+  ],
+  "xn": [
+    "xiv-notify"
+  ],
+  "xpb": [
+    "player-bars-xiv"
+  ],
+  "xpl": [
+    "xiv-party-list"
+  ],
+  "xsc": [
+    "xiv-skillchain"
+  ],
+  "xskin": [
+    "xiv-ui-skin"
+  ],
+  "xtb": [
+    "target-bar-xiv"
+  ],
+  "xui": [
+    "xiv-config"
+  ],
+  "xxp": [
+    "xiv-exp-bar"
+  ]
+}

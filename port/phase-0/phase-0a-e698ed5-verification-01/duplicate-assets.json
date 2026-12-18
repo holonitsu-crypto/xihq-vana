@@ -1,0 +1,5880 @@
+[
+  {
+    "bytes_per_copy": 227,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_031.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_025.png"
+    ],
+    "sha256": "0102afae275fe6faa0a72a3ae2318b68877dd11d91731022aa173e810810bc15"
+  },
+  {
+    "bytes_per_copy": 219,
+    "copies": 2,
+    "paths": [
+      "xiv-ui-skin/sprites/list_row_disabled.png",
+      "xiv-ui-skin/sprites/list_row_normal.png"
+    ],
+    "sha256": "01b8d4ebb2c46d74568920ffa2750021a0984905e04047fbe2a5fe8dda957696"
+  },
+  {
+    "bytes_per_copy": 221,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_029.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_024.png"
+    ],
+    "sha256": "02785efd3697fbb7d65f1583ebeb8e0813cacb2fa000f63602c301c26df192d7"
+  },
+  {
+    "bytes_per_copy": 840,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_096.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_096.png"
+    ],
+    "sha256": "02d6a9ceefda0e3b2b27c970370aa61b57c46253cf347e3b25e6290a01b0cd21"
+  },
+  {
+    "bytes_per_copy": 2032,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213107.png",
+      "xiv-buff-bar/img/status/213107.png",
+      "xiv-party-list/img/status/213107.png"
+    ],
+    "sha256": "03a429deea1dab35e76a6dc03b32764eca6ee51096ee794de7ebc9b1d919ef0d"
+  },
+  {
+    "bytes_per_copy": 1809,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210407.png",
+      "xiv-buff-bar/img/status/210407.png",
+      "xiv-party-list/img/status/210407.png"
+    ],
+    "sha256": "03ba1be33c868b233d69ff9a9df52a1da90432eaccaa5f5289ef25e169461959"
+  },
+  {
+    "bytes_per_copy": 782,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_089.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_089.png"
+    ],
+    "sha256": "058ac44e0fcc6e7b23bc54e1579ccf0ab7a17abe0259018eff1b81a8db6e4c6f"
+  },
+  {
+    "bytes_per_copy": 305,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_032.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_039.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_032.png"
+    ],
+    "sha256": "05ba1ca423913ac498fbff17e99dfe74022dc8ab522616fa9810233e9a0ac6c2"
+  },
+  {
+    "bytes_per_copy": 378,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_070.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_085.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_070.png"
+    ],
+    "sha256": "063307fff7f831a5c56dd1987c5c2594a2571a2128fc2ed8166501583525ef84"
+  },
+  {
+    "bytes_per_copy": 1567,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215502.png",
+      "xiv-buff-bar/img/status/215502.png",
+      "xiv-party-list/img/status/215502.png"
+    ],
+    "sha256": "06e36accd8438996cbba03ef2e7efae9e99e44428cc7ee578016c9db245b5c5c"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_011.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_013.png"
+    ],
+    "sha256": "075c0374fa9f9f94b5e996335c5876dde1b6a62a4d45c2c68aa6683f6bd99130"
+  },
+  {
+    "bytes_per_copy": 1413,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215007.png",
+      "xiv-buff-bar/img/status/215007.png",
+      "xiv-enemy-info/img/xiv/18.png",
+      "xiv-party-list/img/status/215007.png"
+    ],
+    "sha256": "07bff50a1fc43c55eeaa1ccbba452ef6170bbc451878d297f1e9b05603405ed4"
+  },
+  {
+    "bytes_per_copy": 1604,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213503.png",
+      "xiv-buff-bar/img/status/213503.png",
+      "xiv-party-list/img/status/213503.png"
+    ],
+    "sha256": "07c1f7d780f46a1c8ad1c5a86b98397e8fbc0c8c01bd5a24cd9b60e3d7937c0d"
+  },
+  {
+    "bytes_per_copy": 8287,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/pup.png",
+      "xiv-party-list/img/jxiv/pup.png"
+    ],
+    "sha256": "080a4e8a7a6ea7449471fac5e7a574b807fcbfcf21e7e3abb067bd8111b612c5"
+  },
+  {
+    "bytes_per_copy": 819,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_093.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_093.png"
+    ],
+    "sha256": "08e43a20257b724384f4aef1210532db5f7ada10243d0d85f897a0e01e70b5dd"
+  },
+  {
+    "bytes_per_copy": 586,
+    "copies": 2,
+    "paths": [
+      "target-bar-xiv/img/cast_frame.png",
+      "xiv-cast-bar/img/frame.png"
+    ],
+    "sha256": "08f876420865ab3523d5d0a192d33b87120394e86d1401d8bec82ca51ec467f9"
+  },
+  {
+    "bytes_per_copy": 361,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_066.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_080.png"
+    ],
+    "sha256": "096382e79c94c2c1aac0fad6c798fbe871a9a0b9d53778708fdbadd5d4c989b0"
+  },
+  {
+    "bytes_per_copy": 1516,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215051.png",
+      "xiv-buff-bar/img/status/215051.png",
+      "xiv-party-list/img/status/215051.png"
+    ],
+    "sha256": "09955a0c0e4568e89b0108996e3b15c642c53094d3774a28d3538f0ce9ee24e2"
+  },
+  {
+    "bytes_per_copy": 163,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_015.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_012.png"
+    ],
+    "sha256": "09e9327ccd202f8ec749da2c8f87b603b8665b9314cef919ad530cf6a019a125"
+  },
+  {
+    "bytes_per_copy": 391,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_090.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_073.png"
+    ],
+    "sha256": "0a6758bd76ca890e02c90491d7ceaac596333ac3f9e1ffe8b6b4145d170de8e0"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_010.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_012.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_010.png"
+    ],
+    "sha256": "0a8941833d91ff845bbed5a8efa88b40715d83ce903df9cda9915c5b1d3c947f"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_013.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_013.png"
+    ],
+    "sha256": "0b57d2aac670ee8c707ee9c3d1170560b9b91afe712137a6c42d27772d88129c"
+  },
+  {
+    "bytes_per_copy": 554,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_100.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_100.png"
+    ],
+    "sha256": "0be74cc7c6636159340754dafed3a1be105615fd0528c7eb94480389c0336184"
+  },
+  {
+    "bytes_per_copy": 207,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_037.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_045.png"
+    ],
+    "sha256": "0ca16d652ae83bc8e02ed6d2382cb5db29a917cb12af975dadf057ea3e7d8c63"
+  },
+  {
+    "bytes_per_copy": 1687,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210151.png",
+      "xiv-buff-bar/img/status/210151.png",
+      "xiv-party-list/img/status/210151.png"
+    ],
+    "sha256": "0d024202f6a8699a6bb715c1664e3e1842990d61bd575fac6ddb56fd53d12ef3"
+  },
+  {
+    "bytes_per_copy": 1759,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213266.png",
+      "xiv-buff-bar/img/status/213266.png",
+      "xiv-party-list/img/status/213266.png"
+    ],
+    "sha256": "0d75955a1034a45702b152cb4df8fc830db13d4e69c2282c808b47d20661147b"
+  },
+  {
+    "bytes_per_copy": 4150,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/3451.png",
+      "xiv-buff-bar/img/status/3451.png",
+      "xiv-party-list/img/status/3451.png"
+    ],
+    "sha256": "0e0742434798881b609103e3da41652320b3ac07d822083e7b82823599c9165d"
+  },
+  {
+    "bytes_per_copy": 385,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_058.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_047.png"
+    ],
+    "sha256": "0e758e05efbef2bf07dafddbac47b73023901173094f34f6088a9f797655d16b"
+  },
+  {
+    "bytes_per_copy": 147,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_005.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_004.png"
+    ],
+    "sha256": "0f2a00471a8c533e7f306e7b68f953551400ec513463ec3587057b011feaa62f"
+  },
+  {
+    "bytes_per_copy": 1825,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212697.png",
+      "xiv-buff-bar/img/status/212697.png",
+      "xiv-party-list/img/status/212697.png"
+    ],
+    "sha256": "0f3494cdf627d0c82790ac06892cf6b552d9308e2440fd423d8e1dcac995064e"
+  },
+  {
+    "bytes_per_copy": 138,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_003.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_002.png"
+    ],
+    "sha256": "10135cfc95db96e7286fb08eef0f76a0fb6c4ef9d17cc9b7b0c6d1881d1fc3f4"
+  },
+  {
+    "bytes_per_copy": 1676,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/229047.png",
+      "xiv-buff-bar/img/status/229047.png",
+      "xiv-enemy-info/img/xiv/4959.png",
+      "xiv-party-list/img/status/229047.png"
+    ],
+    "sha256": "109542059294194fc4608e825741c429112f970f180234ab8b018eba464d5972"
+  },
+  {
+    "bytes_per_copy": 1547,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215504.png",
+      "xiv-buff-bar/img/status/215504.png",
+      "xiv-party-list/img/status/215504.png"
+    ],
+    "sha256": "11175325264b68f352b89b854eea0963c326b8a5375a05ea33bd35c940cce439"
+  },
+  {
+    "bytes_per_copy": 561,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_079.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_065.png"
+    ],
+    "sha256": "11567fedf124bcbbeb6a35a38443e65e2f46bb83d5b8f73c8b3cadc3a4d5a69e"
+  },
+  {
+    "bytes_per_copy": 253,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_055.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_045.png"
+    ],
+    "sha256": "1182346d09b6b7bebc323ccc9201c9fba5a8cd14506f175d24402e982fe1bdc9"
+  },
+  {
+    "bytes_per_copy": 1813,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215821.png",
+      "xiv-buff-bar/img/status/215821.png",
+      "xiv-party-list/img/status/215821.png"
+    ],
+    "sha256": "11a07021b7b5d3c3507b303d88b6acdb2f64351780ac2a748dfa887add6b16b7"
+  },
+  {
+    "bytes_per_copy": 187,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_010.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_012.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_010.png"
+    ],
+    "sha256": "11d9ca4f0511ec5662771ef145b841cda0c7ac92d094109ed17803e656c19137"
+  },
+  {
+    "bytes_per_copy": 638,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_087.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_071.png"
+    ],
+    "sha256": "12d64f5912ea9252ca54120f55d470c37ad1ea6cde5a435bac482799d8fda51e"
+  },
+  {
+    "bytes_per_copy": 1596,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215030.png",
+      "xiv-buff-bar/img/status/215030.png",
+      "xiv-enemy-info/img/xiv/522.png",
+      "xiv-party-list/img/status/215030.png"
+    ],
+    "sha256": "12eab10485a093e44785c9566df0bb32c60c82af6c58e3cde2a3d8c7a9a4fc43"
+  },
+  {
+    "bytes_per_copy": 287,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_052.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_063.png"
+    ],
+    "sha256": "130021a59bcef83773ba145b2339cfc790bc7e99610f0ad7838ce4c41f5c0c62"
+  },
+  {
+    "bytes_per_copy": 614,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_084.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_068.png"
+    ],
+    "sha256": "13465f9cc6eb80d44f8fb62f8d5808ef559abeec01dd0de62ac42ea126f66dff"
+  },
+  {
+    "bytes_per_copy": 1300,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215514.png",
+      "xiv-buff-bar/img/status/215514.png",
+      "xiv-party-list/img/status/215514.png"
+    ],
+    "sha256": "13cba805e70386a4eb14302bd73f9bb88160acdd176e3c4ba931e332ab3ca6b7"
+  },
+  {
+    "bytes_per_copy": 1820,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215566.png",
+      "xiv-buff-bar/img/status/215566.png",
+      "xiv-party-list/img/status/215566.png"
+    ],
+    "sha256": "13d5a9bbb438cbbd32d326064d3a83ddbe93a1d966ebefecce35bbfc7b6e98b4"
+  },
+  {
+    "bytes_per_copy": 1803,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212551.png",
+      "xiv-buff-bar/img/status/212551.png",
+      "xiv-party-list/img/status/212551.png"
+    ],
+    "sha256": "13e2794e0ef9f72da121d9479e144c51a5d11839efd62fb649a71ca5ac29f79f"
+  },
+  {
+    "bytes_per_copy": 729,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_081.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_099.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_081.png"
+    ],
+    "sha256": "14851e66b7cfed890de36efce15328c1b49c9a67d8db2f51f1827728090f558c"
+  },
+  {
+    "bytes_per_copy": 226,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_019.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_022.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_018.png"
+    ],
+    "sha256": "14a16587edb987a5ec19147fee5027d795d624787d181c83f758e4827233e57e"
+  },
+  {
+    "bytes_per_copy": 291,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_064.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_052.png"
+    ],
+    "sha256": "156eb9c45b2586c206418104c416f7cdba982222417adaa9c881e3f93b58f432"
+  },
+  {
+    "bytes_per_copy": 584,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_081.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_066.png"
+    ],
+    "sha256": "158685a201b5aa7ee4803938d1e733c498fc9bb0cca0536eb0293b8a2c638853"
+  },
+  {
+    "bytes_per_copy": 19873,
+    "copies": 2,
+    "paths": [
+      "xiv-party-list/img/row_46.png",
+      "xiv-party-list/img/row_bg.png"
+    ],
+    "sha256": "1590f5ea2afc253813fc1ba989af261ba871d18e7cca3e31b1768660b4e17119"
+  },
+  {
+    "bytes_per_copy": 1786,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214759.png",
+      "xiv-buff-bar/img/status/214759.png",
+      "xiv-party-list/img/status/214759.png"
+    ],
+    "sha256": "15c0eb010d10ecc9b407bfca9cb3d5f53ce37f2bddc2ce199af6307c187c66b9"
+  },
+  {
+    "bytes_per_copy": 291,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_029.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_035.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_029.png"
+    ],
+    "sha256": "170862d1f9550921170bb72e5589626bb0532ea67a54128f19e782caf7399f7b"
+  },
+  {
+    "bytes_per_copy": 1764,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215008.png",
+      "xiv-buff-bar/img/status/215008.png",
+      "xiv-party-list/img/status/215008.png"
+    ],
+    "sha256": "177f0c681fe2e4dadf67e4f9dc1405e13c069d2a064b29e430cab020acc8dac4"
+  },
+  {
+    "bytes_per_copy": 162,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_024.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_029.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_024.png"
+    ],
+    "sha256": "18160f27d72381795312a017583004a9aead2136715de09435491fb02229002a"
+  },
+  {
+    "bytes_per_copy": 326,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_036.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_044.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_036.png"
+    ],
+    "sha256": "18c3331d826af3ab49efff4829df5655e24494a2ad09e36a12c5b036e9811b3a"
+  },
+  {
+    "bytes_per_copy": 1967,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212501.png",
+      "xiv-buff-bar/img/status/212501.png",
+      "xiv-party-list/img/status/212501.png"
+    ],
+    "sha256": "18f9451adb95e392cd8576df7c273533bb58bedbad8942fa06ed857a5b89b35f"
+  },
+  {
+    "bytes_per_copy": 1785,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/229906.png",
+      "xiv-buff-bar/img/status/229906.png",
+      "xiv-party-list/img/status/229906.png"
+    ],
+    "sha256": "19743e9377fc384818235dc1e37250e554c45eff503ca4c32bb6bd4df6795d25"
+  },
+  {
+    "bytes_per_copy": 1816,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212622.png",
+      "xiv-buff-bar/img/status/212622.png",
+      "xiv-party-list/img/status/212622.png"
+    ],
+    "sha256": "1993a3a193c57b8ff21ae269ca5b0dcd350e4bb3eae35e265d3542329d1b1d2d"
+  },
+  {
+    "bytes_per_copy": 1822,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213403.png",
+      "xiv-buff-bar/img/status/213403.png",
+      "xiv-party-list/img/status/213403.png"
+    ],
+    "sha256": "1a3bff0c51009d6ea62d0d5fff7659c1e86d599621207f78fa4249fd4f0ad165"
+  },
+  {
+    "bytes_per_copy": 1583,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/229029.png",
+      "xiv-buff-bar/img/status/229029.png",
+      "xiv-party-list/img/status/229029.png"
+    ],
+    "sha256": "1aa91e1e6dd3eb5a70c4d126e47ff1867fed80f02479168545e0ba03b59a660b"
+  },
+  {
+    "bytes_per_copy": 271,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_032.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_026.png"
+    ],
+    "sha256": "1ad6463d883b240658cf304ca2bd5c0cf029293b9ca6eba17e7f14820e6e4159"
+  },
+  {
+    "bytes_per_copy": 672,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_098.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_080.png"
+    ],
+    "sha256": "1b542055e3d7952f3515d365a0808dfc1ce8315445feed264cbe4c4e575b35ed"
+  },
+  {
+    "bytes_per_copy": 8057,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/run.png",
+      "xiv-party-list/img/jxiv/run.png"
+    ],
+    "sha256": "1d373cbf937b1407e210ffc7905d234f7bdd9bed2cca3684f4283b10008c7b96"
+  },
+  {
+    "bytes_per_copy": 1798,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212619.png",
+      "xiv-buff-bar/img/status/212619.png",
+      "xiv-party-list/img/status/212619.png"
+    ],
+    "sha256": "1d90cb0907c5686fede1db5a8d9f51958739504347023b307b621ed549fabfe2"
+  },
+  {
+    "bytes_per_copy": 280,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_060.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_049.png"
+    ],
+    "sha256": "1edef1240ab22264473e7109c7f43e626e236f595602dd639fa37acde57fb281"
+  },
+  {
+    "bytes_per_copy": 1715,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215014.png",
+      "xiv-buff-bar/img/status/215014.png",
+      "xiv-party-list/img/status/215014.png"
+    ],
+    "sha256": "1efe538c38aca23db1661e8c9d5b993ecf6df3c65e8d733b9e229f22f0c62f8b"
+  },
+  {
+    "bytes_per_copy": 1898,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212635.png",
+      "xiv-buff-bar/img/status/212635.png",
+      "xiv-party-list/img/status/212635.png"
+    ],
+    "sha256": "20e3cc008aeff4b42aaa435814e4a853d9350ffa34b2a2c689e863ee97d24807"
+  },
+  {
+    "bytes_per_copy": 1862,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216639.png",
+      "xiv-buff-bar/img/status/216639.png",
+      "xiv-party-list/img/status/216639.png"
+    ],
+    "sha256": "21044cdce3050b4eddb036a06b39fb3e283528c0471f4e0a8d429ad74d5a781f"
+  },
+  {
+    "bytes_per_copy": 202,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_013.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_013.png"
+    ],
+    "sha256": "21cd7ebfbeb24d709d9a963bd51e9feec813fdd75d3cb58d54850e13a3030b26"
+  },
+  {
+    "bytes_per_copy": 1744,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215608.png",
+      "xiv-buff-bar/img/status/215608.png",
+      "xiv-enemy-info/img/xiv/450.png",
+      "xiv-party-list/img/status/215608.png"
+    ],
+    "sha256": "233f18538d93630d7363ce1c56acd20c22c077ff4987edd11c56cfea929f394b"
+  },
+  {
+    "bytes_per_copy": 586,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_064.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_078.png"
+    ],
+    "sha256": "238ed028edf19c244b084b8fc066258fe05655f0c6764121c280acc6c7557538"
+  },
+  {
+    "bytes_per_copy": 1857,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210456.png",
+      "xiv-buff-bar/img/status/210456.png",
+      "xiv-party-list/img/status/210456.png"
+    ],
+    "sha256": "24522839f698387ba89306e80edd1314dbbbe4ae77242cf38c8638a1f5c27050"
+  },
+  {
+    "bytes_per_copy": 452,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_089.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_089.png"
+    ],
+    "sha256": "246a63a7c6c8b4bda60d020e2bac0f942c35dc0ac72e7546621fd7637f106d12"
+  },
+  {
+    "bytes_per_copy": 1806,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212577.png",
+      "xiv-buff-bar/img/status/212577.png",
+      "xiv-party-list/img/status/212577.png"
+    ],
+    "sha256": "249cc0eb6a4e3674f18bb707fd0c53e00f717004203fcc308d844433a245bc5d"
+  },
+  {
+    "bytes_per_copy": 229,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_049.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_040.png"
+    ],
+    "sha256": "2657ee049850b4cb8a14da1bd1f6337365c9cc42d837cc3a3ac61f5788bedd39"
+  },
+  {
+    "bytes_per_copy": 4769,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/803.png",
+      "xiv-buff-bar/img/status/803.png",
+      "xiv-party-list/img/status/803.png"
+    ],
+    "sha256": "26658cc7625691ae1bd6ba0115de0a22ef50d9dad2f1170d7403e7c08f626a4e"
+  },
+  {
+    "bytes_per_copy": 500,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_056.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_068.png"
+    ],
+    "sha256": "2689efb90beed480263864807cb2637cc2f9f90bd028bd8dbcc3402250d498b4"
+  },
+  {
+    "bytes_per_copy": 1707,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210101.png",
+      "xiv-buff-bar/img/status/210101.png",
+      "xiv-party-list/img/status/210101.png"
+    ],
+    "sha256": "26d33d9e28a7c5fce02988701952bbff887f88ccc178c9d4b8ed59a3279b44e3"
+  },
+  {
+    "bytes_per_copy": 1663,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213104.png",
+      "xiv-buff-bar/img/status/213104.png",
+      "xiv-party-list/img/status/213104.png"
+    ],
+    "sha256": "2708de60224e5cbe67a61959f087dd2c48320c6596fb1c38afc6959e27005e48"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_007.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_008.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_006.png"
+    ],
+    "sha256": "270c37861dadb3a261251474f8cc5ba8cba875a2d330ca8db556bc3414c1d87c"
+  },
+  {
+    "bytes_per_copy": 392,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_053.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_043.png"
+    ],
+    "sha256": "27357738d7ef63bd8f594e38c082c9fc193d6be275378aed69b222421820a9b0"
+  },
+  {
+    "bytes_per_copy": 1422,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212698.png",
+      "xiv-buff-bar/img/status/212698.png",
+      "xiv-party-list/img/status/212698.png"
+    ],
+    "sha256": "277a28d2d52c063427fae2ad924b334e3cbceb4d232fd3f3709601903f98e278"
+  },
+  {
+    "bytes_per_copy": 729,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_082.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_100.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_082.png"
+    ],
+    "sha256": "27ac3cf85cafd462be0a0fb2c34a9a580918f2fd275b3154486b382cf3e044a2"
+  },
+  {
+    "bytes_per_copy": 1680,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215525.png",
+      "xiv-buff-bar/img/status/215525.png",
+      "xiv-party-list/img/status/215525.png"
+    ],
+    "sha256": "27d6ed228c5d366d77592f935e23646c689bbe35ba54ed08759ce4ee6274ba29"
+  },
+  {
+    "bytes_per_copy": 4475,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/3176.png",
+      "xiv-buff-bar/img/status/3176.png",
+      "xiv-party-list/img/status/3176.png"
+    ],
+    "sha256": "282288b97993b38a02ee70b8bc937d4f9fa26bf4d2af07a14d3510c31e5b2d47"
+  },
+  {
+    "bytes_per_copy": 9577,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/61273.png",
+      "xiv-status-art/img/fit/61273.png"
+    ],
+    "sha256": "285077378b25624f12b8b0169a4502ec803719ed7625b278ae79b9f3170c48f7"
+  },
+  {
+    "bytes_per_copy": 363,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_044.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_044.png"
+    ],
+    "sha256": "287513df1c2888926920ca579c427f7ed8a1ae1f06ea0a835ea49e88c02a459d"
+  },
+  {
+    "bytes_per_copy": 1710,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215554.png",
+      "xiv-buff-bar/img/status/215554.png",
+      "xiv-party-list/img/status/215554.png"
+    ],
+    "sha256": "288cef883c63f38a2bd72454576997e88f1a55b0218f6a4ae57bccd1e1d4ade8"
+  },
+  {
+    "bytes_per_copy": 182,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_021.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_017.png"
+    ],
+    "sha256": "28e1a43d70cc73d6335dd14d29e1dd26e56ca8846ad12c14473da4d03e64ed5c"
+  },
+  {
+    "bytes_per_copy": 8882,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/war.png",
+      "xiv-party-list/img/jxiv/war.png"
+    ],
+    "sha256": "29200b19e7607a67240b4e940b10900edcd16d892083239af34ec409c15efbe5"
+  },
+  {
+    "bytes_per_copy": 747,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_084.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_084.png"
+    ],
+    "sha256": "2a0bf420a49938caaaaec22b9c747821748ddfdfd196999f80a33fae6a42788b"
+  },
+  {
+    "bytes_per_copy": 1684,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215052.png",
+      "xiv-buff-bar/img/status/215052.png",
+      "xiv-party-list/img/status/215052.png"
+    ],
+    "sha256": "2a4f1eadab696303322094a4282f8803ac8542f3f1c0037f7fc5d885927c608c"
+  },
+  {
+    "bytes_per_copy": 3293,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/3095.png",
+      "xiv-buff-bar/img/status/3095.png",
+      "xiv-party-list/img/status/3095.png"
+    ],
+    "sha256": "2b0fbbfed04f900245bbd83cbca8d35206236891d5a6dad290c9661319dbf941"
+  },
+  {
+    "bytes_per_copy": 1870,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213307.png",
+      "xiv-buff-bar/img/status/213307.png",
+      "xiv-party-list/img/status/213307.png"
+    ],
+    "sha256": "2b18ea386402e4a893b1dc01c837c85d70f49ecd523d5321be4d9724012cd66b"
+  },
+  {
+    "bytes_per_copy": 658,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_094.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_077.png"
+    ],
+    "sha256": "2b819951b007eb702d0c78e59bbfc928acb2cc9e1d17e60ae4b8b028fe83ae7e"
+  },
+  {
+    "bytes_per_copy": 4657,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/3063.png",
+      "xiv-buff-bar/img/status/3063.png",
+      "xiv-party-list/img/status/3063.png"
+    ],
+    "sha256": "2ba74a9a0e0e8c4c2b299ce78dc175956c5bb8586539b6e2f89b83efded71805"
+  },
+  {
+    "bytes_per_copy": 1693,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215567.png",
+      "xiv-buff-bar/img/status/215567.png",
+      "xiv-party-list/img/status/215567.png"
+    ],
+    "sha256": "2be04ea08f1718551df9743ce6f8fe7c5683c7b55ce9a53540f19ebd1b4d58a6"
+  },
+  {
+    "bytes_per_copy": 463,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_053.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_065.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_053.png"
+    ],
+    "sha256": "2c735648de96e2dd4e53c66bb49484c565833c27d6135210dc88d820be7c957c"
+  },
+  {
+    "bytes_per_copy": 1631,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212601.png",
+      "xiv-buff-bar/img/status/212601.png",
+      "xiv-party-list/img/status/212601.png"
+    ],
+    "sha256": "2d53b0d01462bc69cc23c36df5b5445e0d6f7c4927a596f4adc766ec4d3bf4b7"
+  },
+  {
+    "bytes_per_copy": 1647,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213521.png",
+      "xiv-buff-bar/img/status/213521.png",
+      "xiv-party-list/img/status/213521.png"
+    ],
+    "sha256": "2e1515fc3e319e91bd9d327368e1edc9284fa04d981a704befe38709a0f4eab9"
+  },
+  {
+    "bytes_per_copy": 398,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_075.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_091.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_075.png"
+    ],
+    "sha256": "2e2b615b77b254fae58144586779bc94ef2e1aa88922188c4aff138647867b6e"
+  },
+  {
+    "bytes_per_copy": 157,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_006.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_007.png"
+    ],
+    "sha256": "2e2bfa20b125637f66761fde8fa625e3271bbab2464bf8ce71534066c3c50875"
+  },
+  {
+    "bytes_per_copy": 339,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_040.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_048.png"
+    ],
+    "sha256": "2e60d6750177ff3262cba133b5f7480c6a9789429f7267a70654b8bab4f673f0"
+  },
+  {
+    "bytes_per_copy": 1888,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/218669.png",
+      "xiv-buff-bar/img/status/218669.png",
+      "xiv-party-list/img/status/218669.png"
+    ],
+    "sha256": "2f0fc3514760d6f1c4ab44a8d2a75c0eb43d6b457cfefe4bd5bfbf78056d03d0"
+  },
+  {
+    "bytes_per_copy": 1834,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210609.png",
+      "xiv-buff-bar/img/status/210609.png",
+      "xiv-party-list/img/status/210609.png"
+    ],
+    "sha256": "2ff04f934cc21babf65e88eeaa029b7025254d4da85686f3cc7a35d3f9e8c72f"
+  },
+  {
+    "bytes_per_copy": 4906,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2545.png",
+      "xiv-buff-bar/img/status/2545.png",
+      "xiv-party-list/img/status/2545.png"
+    ],
+    "sha256": "301acecd4438c0bb8357b0ff1288dfbea2e14a30bcc360af016625a4835de28f"
+  },
+  {
+    "bytes_per_copy": 1702,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210515.png",
+      "xiv-buff-bar/img/status/210515.png",
+      "xiv-party-list/img/status/210515.png"
+    ],
+    "sha256": "31487283a6bed281dd1afe736684c4476371fca37e039da5e9c43b4ac865d6c6"
+  },
+  {
+    "bytes_per_copy": 1831,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215056.png",
+      "xiv-buff-bar/img/status/215056.png",
+      "xiv-party-list/img/status/215056.png"
+    ],
+    "sha256": "3154c2dad39c948e9a0fec07920db468ef416a09f2ab8f29bcd3c0e81f4f949e"
+  },
+  {
+    "bytes_per_copy": 328,
+    "copies": 2,
+    "paths": [
+      "focus-target-xiv/img/bar_track.png",
+      "target-bar-xiv/img/bar_track.png"
+    ],
+    "sha256": "31b830fd7c590d3012a52659f3f5cb588c6c74048ff9978d8c128ef2dc4a9c83"
+  },
+  {
+    "bytes_per_copy": 401,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_077.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_094.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_077.png"
+    ],
+    "sha256": "31c4ebce116be6823b15649da7166c85b716a51a1adcce76e3f9faf21d29aa48"
+  },
+  {
+    "bytes_per_copy": 1557,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215015.png",
+      "xiv-buff-bar/img/status/215015.png",
+      "xiv-party-list/img/status/215015.png"
+    ],
+    "sha256": "32ae3ab5ff79d223f2e37ecc95c4ab915929a08e107b1ae917e08f290590fd7c"
+  },
+  {
+    "bytes_per_copy": 1864,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212624.png",
+      "xiv-buff-bar/img/status/212624.png",
+      "xiv-party-list/img/status/212624.png"
+    ],
+    "sha256": "33b9976e27e44466f314cb479baef60d55344588dba3eab1fb5f59be65271742"
+  },
+  {
+    "bytes_per_copy": 427,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_051.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_062.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_051.png"
+    ],
+    "sha256": "33c013bc1d32872865378cf0660b4038da347f19d5aef197591238b71838e555"
+  },
+  {
+    "bytes_per_copy": 198,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_034.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_041.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_034.png"
+    ],
+    "sha256": "33c3d95020995b851c1c2fbcc46d823bf3575d6f42b5fd279abeb67eb614cbea"
+  },
+  {
+    "bytes_per_copy": 319,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_035.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_042.png"
+    ],
+    "sha256": "35a67bca79c6fa9768d79b720c227461a8bb3b873221f14427e5f53b1af04b5b"
+  },
+  {
+    "bytes_per_copy": 1712,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210301.png",
+      "xiv-buff-bar/img/status/210301.png",
+      "xiv-party-list/img/status/210301.png"
+    ],
+    "sha256": "35c3e7c941643230f3f69ae69bb8a00de96d82cea57891845921cbb93895e743"
+  },
+  {
+    "bytes_per_copy": 694,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_077.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_094.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_077.png"
+    ],
+    "sha256": "35fcc5c87ec3e6906998c76d77b1b7b99176c3fa4bdbb7331c2c80db77e60895"
+  },
+  {
+    "bytes_per_copy": 1762,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/220101.png",
+      "xiv-buff-bar/img/status/220101.png",
+      "xiv-party-list/img/status/220101.png"
+    ],
+    "sha256": "36660bec0c492f80432f35429fad0004a94347ce8b2caa63b384bc7cbeb7b24a"
+  },
+  {
+    "bytes_per_copy": 145,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_005.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_006.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_005.png"
+    ],
+    "sha256": "37f62d99dc5191b82058e038f2c5575e40b546c9b211d5184fa5a2e62196456e"
+  },
+  {
+    "bytes_per_copy": 476,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_071.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_058.png"
+    ],
+    "sha256": "3847bb2042b71f9766d99ee14a9c7a6089805ade41e04151fb11a830af84072f"
+  },
+  {
+    "bytes_per_copy": 611,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_068.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_083.png"
+    ],
+    "sha256": "38bdaadee6d805bb81f346cfc760c6ed71ba1c55ca53a6b2e5375467b86aaff8"
+  },
+  {
+    "bytes_per_copy": 1380,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215055.png",
+      "xiv-buff-bar/img/status/215055.png",
+      "xiv-party-list/img/status/215055.png"
+    ],
+    "sha256": "391e1435dd93e6ecf2d30d432fc64fe73bf404b46191d4baa6d532279a892c51"
+  },
+  {
+    "bytes_per_copy": 1275,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215005.png",
+      "xiv-buff-bar/img/status/215005.png",
+      "xiv-enemy-info/img/xiv/7.png",
+      "xiv-party-list/img/status/215005.png"
+    ],
+    "sha256": "395342ec4f8df3c18a8d7dbfec02d5c21336ce726ddd3082bd917134991b02e2"
+  },
+  {
+    "bytes_per_copy": 2021,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213722.png",
+      "xiv-buff-bar/img/status/213722.png",
+      "xiv-party-list/img/status/213722.png"
+    ],
+    "sha256": "3956c4fca150d38d8f9cd4bc390ba2bd759613929e75c0d3af7d12f9fd51f3ea"
+  },
+  {
+    "bytes_per_copy": 620,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_069.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_084.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_068.png"
+    ],
+    "sha256": "3a1b3b1e8df7796a35eda31e1f8ca44e94e91293177fe23ce82f586f498e9197"
+  },
+  {
+    "bytes_per_copy": 200,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_022.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_018.png"
+    ],
+    "sha256": "3a959e4898963033f4beeff4a836df0b43e4b62eebb41802b46bd121d4fe5edd"
+  },
+  {
+    "bytes_per_copy": 1561,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215509.png",
+      "xiv-buff-bar/img/status/215509.png",
+      "xiv-party-list/img/status/215509.png"
+    ],
+    "sha256": "3ad29f9babdc443786ffd79e19fe460651f8035ab592c8f1791480a7d5c0eb7c"
+  },
+  {
+    "bytes_per_copy": 1627,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215053.png",
+      "xiv-buff-bar/img/status/215053.png",
+      "xiv-party-list/img/status/215053.png"
+    ],
+    "sha256": "3ad2abb8b27746b75c8c6597e8cab151fd783f74f12db6675150cd6a28125a1f"
+  },
+  {
+    "bytes_per_copy": 1867,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215527.png",
+      "xiv-buff-bar/img/status/215527.png",
+      "xiv-party-list/img/status/215527.png"
+    ],
+    "sha256": "3af0550d61cea6a0d1f0967bd42b9730e2dcde3414408cec2e3a8fdc6fca7e57"
+  },
+  {
+    "bytes_per_copy": 1863,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214258.png",
+      "xiv-buff-bar/img/status/214258.png",
+      "xiv-party-list/img/status/214258.png"
+    ],
+    "sha256": "3be098a9e7c7be5ac1d148f9a40a78c1ed8933239f85f21f287c2988f4d7f78c"
+  },
+  {
+    "bytes_per_copy": 7725,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/dnc.png",
+      "xiv-party-list/img/jxiv/dnc.png"
+    ],
+    "sha256": "3c00626f5d21d65a5944dc5aeafc818b830e38aa2128ce91733e7d8611b56801"
+  },
+  {
+    "bytes_per_copy": 232,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_020.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_024.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_020.png"
+    ],
+    "sha256": "3c317384514e994202de90e530caa3e882cbd7a5241b4240ff3eda994a4a48fc"
+  },
+  {
+    "bytes_per_copy": 1762,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212846.png",
+      "xiv-buff-bar/img/status/212846.png",
+      "xiv-party-list/img/status/212846.png"
+    ],
+    "sha256": "3c55c6c21a468a4fc3af6e778534214267b88fc64f57c7b57fdd1450cddefce7"
+  },
+  {
+    "bytes_per_copy": 10557,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/2644.png",
+      "xiv-status-art/img/fit/2644.png"
+    ],
+    "sha256": "3d83893453553b920325ac73cac0edcd2c20abaa04bbd480dc0a1da420d58b48"
+  },
+  {
+    "bytes_per_copy": 1776,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212914.png",
+      "xiv-buff-bar/img/status/212914.png",
+      "xiv-party-list/img/status/212914.png"
+    ],
+    "sha256": "3d88ed6a542e4f372c4feeca1322744cd4f6ef47959d257e96a259378b6db78d"
+  },
+  {
+    "bytes_per_copy": 1886,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210454.png",
+      "xiv-buff-bar/img/status/210454.png",
+      "xiv-party-list/img/status/210454.png"
+    ],
+    "sha256": "3da7a1337b831d19e081595dca35983397adeab778e461abdfa5667a0b9319a0"
+  },
+  {
+    "bytes_per_copy": 705,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_096.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_078.png"
+    ],
+    "sha256": "3dc3547333ac7da1c2ac3357fbfe8fb5f250bfa65d007941fc11fdad78007d7f"
+  },
+  {
+    "bytes_per_copy": 1086,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215075.png",
+      "xiv-buff-bar/img/status/215075.png",
+      "xiv-party-list/img/status/215075.png"
+    ],
+    "sha256": "3f4e3551c08afe7fd6dc203c085ec93f37f7c47da56196324c4e609af6670865"
+  },
+  {
+    "bytes_per_copy": 1629,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215526.png",
+      "xiv-buff-bar/img/status/215526.png",
+      "xiv-party-list/img/status/215526.png"
+    ],
+    "sha256": "3f68815e5a8bd4fb41f6bf577d147d6ad6423b1833ef36d33ced7d0c94cb5a92"
+  },
+  {
+    "bytes_per_copy": 311,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_055.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_067.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_055.png"
+    ],
+    "sha256": "3fd996c23d89e906e8431140c99ef5b246f6e5d849a40a2d356b9f398ec16217"
+  },
+  {
+    "bytes_per_copy": 645,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_088.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_072.png"
+    ],
+    "sha256": "3fda558965b7455b6bba9e61b8af35390277f40f8897e79f8a794649bdb8efa1"
+  },
+  {
+    "bytes_per_copy": 667,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_096.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_078.png"
+    ],
+    "sha256": "400c9cd9981f40efb100b57da994eabe760a68b62a6e7333db3cf5010926e62e"
+  },
+  {
+    "bytes_per_copy": 1267,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215063.png",
+      "xiv-buff-bar/img/status/215063.png",
+      "xiv-party-list/img/status/215063.png"
+    ],
+    "sha256": "40477797cb67e3fe0f31462a316d0ab9add643edcf5ee0ebccf76169503baec0"
+  },
+  {
+    "bytes_per_copy": 1823,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215032.png",
+      "xiv-buff-bar/img/status/215032.png",
+      "xiv-enemy-info/img/xiv/523.png",
+      "xiv-party-list/img/status/215032.png"
+    ],
+    "sha256": "40b9890665739ec6202d476a76df50bedce9b3d5457be74d3ec272bcb7a89588"
+  },
+  {
+    "bytes_per_copy": 1779,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215318.png",
+      "xiv-buff-bar/img/status/215318.png",
+      "xiv-party-list/img/status/215318.png"
+    ],
+    "sha256": "40dbc46faacd799a3f7bfa83a5d67568d0af6e9f7d0c32fbc685f0de75f04567"
+  },
+  {
+    "bytes_per_copy": 4445,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/618.png",
+      "xiv-buff-bar/img/status/618.png",
+      "xiv-party-list/img/status/618.png"
+    ],
+    "sha256": "4186c243b546b37d2b20a9a0f5178f55b3569cb762a4ff21e6df9ae7c074da7e"
+  },
+  {
+    "bytes_per_copy": 5204,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2882.png",
+      "xiv-buff-bar/img/status/2882.png",
+      "xiv-party-list/img/status/2882.png"
+    ],
+    "sha256": "4214ebb31ff1c2878e5c50d1650132c40a0bb4f156eb64aa6e37225ade95acac"
+  },
+  {
+    "bytes_per_copy": 201,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_027.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_022.png"
+    ],
+    "sha256": "42a1e0247be9e285ad79ac02f2d84c24a4d2ce93596b025e6e8106a21ca12a15"
+  },
+  {
+    "bytes_per_copy": 144,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_003.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_003.png"
+    ],
+    "sha256": "42dd8d6579d6f112d90648e51443f376afc7930e2d00f73162fc92dd4b418496"
+  },
+  {
+    "bytes_per_copy": 7299,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/blu.png",
+      "xiv-party-list/img/jxiv/blu.png"
+    ],
+    "sha256": "4322a5b9e87e7081eb52143860f4c19d049c08a04ac36c1fa73d972247289316"
+  },
+  {
+    "bytes_per_copy": 151,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_003.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_003.png"
+    ],
+    "sha256": "442ec99a6e7a8149e0885b3dd9940ffc25814c6d403fe614c38758b09b6dfd0e"
+  },
+  {
+    "bytes_per_copy": 3817,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/806.png",
+      "xiv-buff-bar/img/status/806.png",
+      "xiv-party-list/img/status/806.png"
+    ],
+    "sha256": "44489e9abe66ce96f8a9d7fbbfa958efd75637c76e9217a8b40d745a149a14ac"
+  },
+  {
+    "bytes_per_copy": 178,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_018.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_015.png"
+    ],
+    "sha256": "4466a74238a9be8daf4942ae79c8478c0197a91f67de94a4d873bed36bc18452"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_016.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_019.png"
+    ],
+    "sha256": "45e869c7321d226248d25a11aa8dba65984a02c0ff010da4433b035825a5af9c"
+  },
+  {
+    "bytes_per_copy": 1614,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215024.png",
+      "xiv-buff-bar/img/status/215024.png",
+      "xiv-party-list/img/status/215024.png"
+    ],
+    "sha256": "468fcdc1d64118b10a04ec5abf88d37643039ce73906a23952615dab077de72d"
+  },
+  {
+    "bytes_per_copy": 1670,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213305.png",
+      "xiv-buff-bar/img/status/213305.png",
+      "xiv-party-list/img/status/213305.png"
+    ],
+    "sha256": "488eff65c1acfaa6955f9dec152c6fe18edae6e3423381909158bcf5f8053bdb"
+  },
+  {
+    "bytes_per_copy": 862,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_098.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_098.png"
+    ],
+    "sha256": "48dcf0c53332a6f45fe387f67594c2060d78ca3f365b0b6956d4bdcee76e19a4"
+  },
+  {
+    "bytes_per_copy": 193,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_014.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_011.png"
+    ],
+    "sha256": "491570f8728098a9db50a8b829ea1496fcb71b8c5f20f88f606c7ed92605372a"
+  },
+  {
+    "bytes_per_copy": 367,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_067.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_082.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_067.png"
+    ],
+    "sha256": "49d92147f23ea7e40daf9e5da14013b463de7c7095edcbf93e224303b6b3652a"
+  },
+  {
+    "bytes_per_copy": 1706,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215058.png",
+      "xiv-buff-bar/img/status/215058.png",
+      "xiv-party-list/img/status/215058.png"
+    ],
+    "sha256": "49fe092587dbea23c1ed3647bd9e16db0252cae4ebf8195fc7cb6b6796d0fab7"
+  },
+  {
+    "bytes_per_copy": 1518,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215513.png",
+      "xiv-buff-bar/img/status/215513.png",
+      "xiv-party-list/img/status/215513.png"
+    ],
+    "sha256": "4ab7e1c1a6843ec614c6251ca3a5fa5db253e425574115092215269a459d78d8"
+  },
+  {
+    "bytes_per_copy": 1928,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214727.png",
+      "xiv-buff-bar/img/status/214727.png",
+      "xiv-party-list/img/status/214727.png"
+    ],
+    "sha256": "4afff330f90424dbbc041e881aceeed46639b7f4ea89e00b18e8116af69df85a"
+  },
+  {
+    "bytes_per_copy": 568,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_075.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_061.png"
+    ],
+    "sha256": "4b047875750ed812bd906674a2ad6c0e933e60d7550a01e0a64716e6d7353c2e"
+  },
+  {
+    "bytes_per_copy": 159,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_023.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_019.png"
+    ],
+    "sha256": "4b62f65a775cdc5f799056e1c60ba1681328811b165a8d0f37dcad3bbc17f56f"
+  },
+  {
+    "bytes_per_copy": 315,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_043.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_035.png"
+    ],
+    "sha256": "4ba127246565d024e8a801f9b362ab3207dffe87c3827ef84c41b7e26f6f17b2"
+  },
+  {
+    "bytes_per_copy": 1656,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210504.png",
+      "xiv-buff-bar/img/status/210504.png",
+      "xiv-party-list/img/status/210504.png"
+    ],
+    "sha256": "4c793e0ba14c34c5f4caef13547bd6885bdb9ff67a561c8c89d6089f76b4be56"
+  },
+  {
+    "bytes_per_copy": 1019,
+    "copies": 2,
+    "paths": [
+      "xiv-ui-skin/sprites/button_danger.png",
+      "xiv-ui-skin/sprites/button_normal.png"
+    ],
+    "sha256": "4caca6bcf3b65982d9aa5df7af0df7be5ede3c36626eb7a2a6307c05f8f5c69a"
+  },
+  {
+    "bytes_per_copy": 1769,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212805.png",
+      "xiv-buff-bar/img/status/212805.png",
+      "xiv-party-list/img/status/212805.png"
+    ],
+    "sha256": "4d4f4cf4c1d194ee73fdab3efa006e0f2f9d8f603420041d4b077d333f1e612f"
+  },
+  {
+    "bytes_per_copy": 715,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_080.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_097.png"
+    ],
+    "sha256": "4d758509182c982823b863aa42be5c438b1191de39de3df248a7ee2e4d3fe58f"
+  },
+  {
+    "bytes_per_copy": 197,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_023.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_019.png"
+    ],
+    "sha256": "4d8b47a01d8368e3edb57bddf03e519a21e586bcf531d1c04ec7059a547859a1"
+  },
+  {
+    "bytes_per_copy": 1693,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215512.png",
+      "xiv-buff-bar/img/status/215512.png",
+      "xiv-party-list/img/status/215512.png"
+    ],
+    "sha256": "4e0dfb478f2f1f8491e3a0bd6db717f17aebbeda7cf51fdcd3d5acfad14b79bb"
+  },
+  {
+    "bytes_per_copy": 264,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_037.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_030.png"
+    ],
+    "sha256": "4e2c2c80c8a34f532ff5f398bbe9354e45455bd7f3051db73fc003546034a994"
+  },
+  {
+    "bytes_per_copy": 1089,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215077.png",
+      "xiv-buff-bar/img/status/215077.png",
+      "xiv-party-list/img/status/215077.png"
+    ],
+    "sha256": "4e70a66a511895604a051ea56127e957641f54a7e7547b25c8f34e7bf4e782fe"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_014.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_011.png"
+    ],
+    "sha256": "4ea1e26ee6ef01cad7c9005bd140bbd33630dfe144dda52490c36de324641870"
+  },
+  {
+    "bytes_per_copy": 1768,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214720.png",
+      "xiv-buff-bar/img/status/214720.png",
+      "xiv-party-list/img/status/214720.png"
+    ],
+    "sha256": "4efba632e1535c0fae597de6d737ea71395429e0b1e7b41e850feed5d6eca38f"
+  },
+  {
+    "bytes_per_copy": 333,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_038.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_046.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_037.png"
+    ],
+    "sha256": "4f137cce73aefa24469437e65ff3094aa41da870ef0137b5a64572fafb2a3ea3"
+  },
+  {
+    "bytes_per_copy": 1939,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214914.png",
+      "xiv-buff-bar/img/status/214914.png",
+      "xiv-party-list/img/status/214914.png"
+    ],
+    "sha256": "4f36a03b249712f5ef7cc84ab5213fdc55f98a225917732ba301ceb7db6e84f4"
+  },
+  {
+    "bytes_per_copy": 539,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_077.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_063.png"
+    ],
+    "sha256": "4f6d19a9a6b217e4c4a0aff3d0a75e71fb4275c8d6e661acea4234f7bf8b315a"
+  },
+  {
+    "bytes_per_copy": 373,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_069.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_084.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_068.png"
+    ],
+    "sha256": "4fd879fc379967402bc85e60ff99c6f33be9c14b6b3085fd078f7d90bda72d8e"
+  },
+  {
+    "bytes_per_copy": 1966,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210266.png",
+      "xiv-buff-bar/img/status/210266.png",
+      "xiv-party-list/img/status/210266.png"
+    ],
+    "sha256": "5029389761dbd49e12ce793c54bfc69136c6326bb748344888daf725d82b1fe4"
+  },
+  {
+    "bytes_per_copy": 1798,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216015.png",
+      "xiv-buff-bar/img/status/216015.png",
+      "xiv-party-list/img/status/216015.png"
+    ],
+    "sha256": "503551fe0f561e488ce66fbb855db771e69dbcdfc23ed94a7b0d295f704f789e"
+  },
+  {
+    "bytes_per_copy": 445,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_088.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_087.png"
+    ],
+    "sha256": "50671d9afec68f90c9d06a8f92edfdff42dbdf7cdade4c7e85dbfd7e8f2c2a03"
+  },
+  {
+    "bytes_per_copy": 167,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_009.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_007.png"
+    ],
+    "sha256": "506fae39cf9359b29893902839222929030ce9c08d7dcaa246189c92b496b6ef"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_009.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_007.png"
+    ],
+    "sha256": "508b75a115d15c522c61efee2e0f57d1012b998ddec5fa6ce4f2febedd1396d7"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_008.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_008.png"
+    ],
+    "sha256": "50dc20f2cfc680ce997e359af4d9560d80398db375f1243f1fe0d672bc167c0c"
+  },
+  {
+    "bytes_per_copy": 197,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_024.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_020.png"
+    ],
+    "sha256": "519bce51753d6d9b3eed9986dbb9e53604a5507f6b851f1b36224ee689fe7909"
+  },
+  {
+    "bytes_per_copy": 205,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_036.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_044.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_036.png"
+    ],
+    "sha256": "51f8704e88f7d6dc0c6b275e8ec906931fd68f3551d491a1e35498eb435fc6b3"
+  },
+  {
+    "bytes_per_copy": 594,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_065.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_079.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_065.png"
+    ],
+    "sha256": "525469afdd26a4bde3f19a34833eb6726f22401b3bcd5a49ad489c568cb65818"
+  },
+  {
+    "bytes_per_copy": 1531,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215002.png",
+      "xiv-buff-bar/img/status/215002.png",
+      "xiv-enemy-info/img/xiv/14.png",
+      "xiv-party-list/img/status/215002.png"
+    ],
+    "sha256": "525ebee47de85cd6d7f4eccd06657b9db9ff317c6962c42e662eeb9b7f628d43"
+  },
+  {
+    "bytes_per_copy": 1758,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213539.png",
+      "xiv-buff-bar/img/status/213539.png",
+      "xiv-party-list/img/status/213539.png"
+    ],
+    "sha256": "52e17e87aef83a7622074970bd861e887c2c20ebd924821942a76c80f79e39aa"
+  },
+  {
+    "bytes_per_copy": 658,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_073.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_089.png"
+    ],
+    "sha256": "5368953e460a019c010b2c18d7a4e8cebb3142a75fc0cd072beac8cc07b71189"
+  },
+  {
+    "bytes_per_copy": 1624,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215047.png",
+      "xiv-buff-bar/img/status/215047.png",
+      "xiv-party-list/img/status/215047.png"
+    ],
+    "sha256": "5422ec555298434b7c8604f0ae0ad6be79acbbebc790a7ed650c4199c58a30ce"
+  },
+  {
+    "bytes_per_copy": 1894,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212528.png",
+      "xiv-buff-bar/img/status/212528.png",
+      "xiv-party-list/img/status/212528.png"
+    ],
+    "sha256": "5476a6d026da734f7d4a07d018bb2bebb79cefb5e8ad6fd766611d5686be27cc"
+  },
+  {
+    "bytes_per_copy": 405,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_080.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_097.png"
+    ],
+    "sha256": "548389721697de1f5449e245c0f92168f0358e22fd8d79effe36261efd0b80e1"
+  },
+  {
+    "bytes_per_copy": 252,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_045.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_054.png"
+    ],
+    "sha256": "54df9a0ad2a3a4f3ded63194add14a13702375ec9d7a2c5c4792413114f380fd"
+  },
+  {
+    "bytes_per_copy": 374,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_047.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_057.png"
+    ],
+    "sha256": "55c16e6f1972873514f11ef37be2ff27fb58f0aa995262f7954db63ae1f11011"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_012.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_015.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_012.png"
+    ],
+    "sha256": "55c642656f10735673bdbb264e48470e2ce21f456c7fb465ea2c373bac0d6461"
+  },
+  {
+    "bytes_per_copy": 403,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_055.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_045.png"
+    ],
+    "sha256": "55ebb2ec9836165d67b879a544be37a0910d35a881fae8532896785b1bf636af"
+  },
+  {
+    "bytes_per_copy": 6768,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/cor.png",
+      "xiv-party-list/img/jxiv/cor.png"
+    ],
+    "sha256": "55fb5d01d01189c03bf346cba9ce3af0fbceaa0ca49c942765b7d5b2b9f27e8b"
+  },
+  {
+    "bytes_per_copy": 1883,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215060.png",
+      "xiv-buff-bar/img/status/215060.png",
+      "xiv-party-list/img/status/215060.png"
+    ],
+    "sha256": "56f5cfe7be955fb1b24b15f4f24d123a11a967637abc94b2b770ed4da51081bc"
+  },
+  {
+    "bytes_per_copy": 240,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_021.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_025.png"
+    ],
+    "sha256": "57dec95fde42df71fb7eaaa1acfe4d6c54bf58a7c1044fa649d907b2e19e6cda"
+  },
+  {
+    "bytes_per_copy": 1783,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212691.png",
+      "xiv-buff-bar/img/status/212691.png",
+      "xiv-party-list/img/status/212691.png"
+    ],
+    "sha256": "59aab21d1fb12eaed840157f26731fcb97ceca0d937ae7495d3887b950817bad"
+  },
+  {
+    "bytes_per_copy": 1684,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213221.png",
+      "xiv-buff-bar/img/status/213221.png",
+      "xiv-party-list/img/status/213221.png"
+    ],
+    "sha256": "59c295d19f683cdff5f41d468727137323194dd96655502eb77e62d20f7086e1"
+  },
+  {
+    "bytes_per_copy": 358,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_043.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_053.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_043.png"
+    ],
+    "sha256": "59cb44d5dbadf05e544f0761d9cf0b656eebd33a668b561a03ae00a7015d00e0"
+  },
+  {
+    "bytes_per_copy": 1772,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213709.png",
+      "xiv-buff-bar/img/status/213709.png",
+      "xiv-party-list/img/status/213709.png"
+    ],
+    "sha256": "59d57c445f44bc08598e9d8856e309f1f820d7dea2d90011d91797c842186b43"
+  },
+  {
+    "bytes_per_copy": 350,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_063.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_077.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_063.png"
+    ],
+    "sha256": "59efb214cb44c4465b916296fbd8ded88dcf846157d8dc2672d925e2eb28d15f"
+  },
+  {
+    "bytes_per_copy": 1848,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214940.png",
+      "xiv-buff-bar/img/status/214940.png",
+      "xiv-party-list/img/status/214940.png"
+    ],
+    "sha256": "5a9fee2b03148f25f629f2b92ace10c945a553e29af7cc1715b2c72e896833b9"
+  },
+  {
+    "bytes_per_copy": 495,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_055.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_067.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_055.png"
+    ],
+    "sha256": "5ab4ed911e93f2b658db8d6bfe2e45dab9a453b8f4694dd6c55b8ec52a912f5c"
+  },
+  {
+    "bytes_per_copy": 468,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_069.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_056.png"
+    ],
+    "sha256": "5b030952660eba28eec9348ad93a316eb4e33aa7b37881ddba30f873c500d6b8"
+  },
+  {
+    "bytes_per_copy": 182,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_030.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_036.png"
+    ],
+    "sha256": "5b691c85ab693baa9d76523774f5e664e7845a30ffa9e0bbe1d9af91bc4fbb7d"
+  },
+  {
+    "bytes_per_copy": 1861,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/217926.png",
+      "xiv-buff-bar/img/status/217926.png",
+      "xiv-party-list/img/status/217926.png"
+    ],
+    "sha256": "5ba1b77b7dbe2ecca1471e2665f06c56ae5259d67677bdac914a1bd6eb791e58"
+  },
+  {
+    "bytes_per_copy": 663,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_074.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_074.png"
+    ],
+    "sha256": "5c00493fb2e1ed14107509d29c5605090302f1353bd2cb04af881cf25096d4ca"
+  },
+  {
+    "bytes_per_copy": 4292,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2706.png",
+      "xiv-buff-bar/img/status/2706.png",
+      "xiv-party-list/img/status/2706.png"
+    ],
+    "sha256": "5d576f9f58ddad57941bea18dac886b6cba3ba96989ffecb48cb63a93885bc1a"
+  },
+  {
+    "bytes_per_copy": 263,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_046.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_056.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_046.png"
+    ],
+    "sha256": "5d70784fb4b3363a068a9b9be97bc7de0025719745a67e412469733ba878ba39"
+  },
+  {
+    "bytes_per_copy": 189,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_032.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_039.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_032.png"
+    ],
+    "sha256": "5dbc7a8f5f8a1fbaad6082d3ec41cd22297294232fcba864ffe7814ea53a00e4"
+  },
+  {
+    "bytes_per_copy": 1517,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/214834.png",
+      "xiv-buff-bar/img/status/214834.png",
+      "xiv-enemy-info/img/xiv/4957.png",
+      "xiv-party-list/img/status/214834.png"
+    ],
+    "sha256": "5e092f7a075323a6a3bb9b77b890d04b3a16e5743d49c127a304afe4f224d590"
+  },
+  {
+    "bytes_per_copy": 339,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_039.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_047.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_039.png"
+    ],
+    "sha256": "5f262395f557a23c3b1720ef66ac146747755bbe45dc63eb0c5a63d0c0ce0d38"
+  },
+  {
+    "bytes_per_copy": 2049,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210256.png",
+      "xiv-buff-bar/img/status/210256.png",
+      "xiv-party-list/img/status/210256.png"
+    ],
+    "sha256": "5fa2375c3f7c94e9949f06019a65ca87b2a513ec7c77ead8724326ece5e8e40a"
+  },
+  {
+    "bytes_per_copy": 267,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_058.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_047.png"
+    ],
+    "sha256": "5fb6a5e786789c6dfb7e11283cf9c3f2cdcf8101b70f48b0b54ed30b6ec92b55"
+  },
+  {
+    "bytes_per_copy": 1787,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/219641.png",
+      "xiv-buff-bar/img/status/219641.png",
+      "xiv-party-list/img/status/219641.png"
+    ],
+    "sha256": "6019bb899e3f8a616916a340f1657ea08231c6402258cfa3e6691a41675cdd7b"
+  },
+  {
+    "bytes_per_copy": 1981,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214820.png",
+      "xiv-buff-bar/img/status/214820.png",
+      "xiv-party-list/img/status/214820.png"
+    ],
+    "sha256": "602619c9ae2434955a9c43ccafcb3cbf050a87e54fe010568f800aa14cf99dc5"
+  },
+  {
+    "bytes_per_copy": 420,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_059.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_048.png"
+    ],
+    "sha256": "61afa0db695eb522741e9eb8d53861fd01865944ab9784fbcf3fe700e8c2b83c"
+  },
+  {
+    "bytes_per_copy": 1742,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210401.png",
+      "xiv-buff-bar/img/status/210401.png",
+      "xiv-party-list/img/status/210401.png"
+    ],
+    "sha256": "61da64a3bc0700d057801df13eea84d23318c06037525a5e60150ec5e2498ded"
+  },
+  {
+    "bytes_per_copy": 287,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_051.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_062.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_051.png"
+    ],
+    "sha256": "623a902eb7e9e12cec7401fd9f6914ced4ddbe3d33ee443b3e25bc7f22650955"
+  },
+  {
+    "bytes_per_copy": 1376,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215510.png",
+      "xiv-buff-bar/img/status/215510.png",
+      "xiv-party-list/img/status/215510.png"
+    ],
+    "sha256": "6255bf85ff5f6c7d77c16376286b85d533fc922ea36ace53a0e6c08070d86e40"
+  },
+  {
+    "bytes_per_copy": 165,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_025.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_030.png"
+    ],
+    "sha256": "62abee364191d6dbc1f1e1f29941b49a25862b6272e9ec10e64f7e1cc950965c"
+  },
+  {
+    "bytes_per_copy": 173,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_011.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_009.png"
+    ],
+    "sha256": "62ba860dec41b04fdc9cc31f4bc11fb47fed77afb39efaf4a68ab6189fdd553e"
+  },
+  {
+    "bytes_per_copy": 438,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_086.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_086.png"
+    ],
+    "sha256": "62e8cef4bea7b7e63422c3789a0c3b6e48b1dd3088fc22b065c9df11dd333b4a"
+  },
+  {
+    "bytes_per_copy": 1856,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215888.png",
+      "xiv-buff-bar/img/status/215888.png",
+      "xiv-party-list/img/status/215888.png"
+    ],
+    "sha256": "637346a196ecee99e5d477a21eed183b623f62be9acfb96575743eb497045a17"
+  },
+  {
+    "bytes_per_copy": 217,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_016.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_019.png"
+    ],
+    "sha256": "63b0b850136f2af5b5e6ee0ffe95c980d18c32a9bb65a1a9a8c386636187d6cb"
+  },
+  {
+    "bytes_per_copy": 219,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_017.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_021.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_017.png"
+    ],
+    "sha256": "64bd0201cc455d1577e189174dabebc349644db24e07a0bedd56153491a694b8"
+  },
+  {
+    "bytes_per_copy": 129,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_002.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_002.png"
+    ],
+    "sha256": "650a3a99ccd73fd1b149166099b4c9ef71e8c835ee1853e49da41812c10cbce6"
+  },
+  {
+    "bytes_per_copy": 183,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_020.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_016.png"
+    ],
+    "sha256": "651e0b9322c3f081cff1af4285f26724d2efed6467eb2afa6d5c6d6288f27d7e"
+  },
+  {
+    "bytes_per_copy": 33900,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/Hover.png",
+      "xiv-party-list/img/Hover.png"
+    ],
+    "sha256": "65e19f46a50e9eb0935cbcc0fa467e71d234a036fbaa9748fd6e55c02e3025b3"
+  },
+  {
+    "bytes_per_copy": 1765,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213911.png",
+      "xiv-buff-bar/img/status/213911.png",
+      "xiv-party-list/img/status/213911.png"
+    ],
+    "sha256": "67052c48daa45a65e6295505fdceace38dd593ee783cfe2bb4bfb8a48488526b"
+  },
+  {
+    "bytes_per_copy": 373,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_055.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_045.png"
+    ],
+    "sha256": "670bcae669efc895175e101c888a2d909daa8de1c8d6f01541bbadb9158cb09e"
+  },
+  {
+    "bytes_per_copy": 8700,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/bst.png",
+      "xiv-party-list/img/jxiv/bst.png"
+    ],
+    "sha256": "67edfacd6553bf107ba8e80ece8f775a338b5f8fd1a694882e132e046fbfe43e"
+  },
+  {
+    "bytes_per_copy": 4937,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2644.png",
+      "xiv-buff-bar/img/status/2644.png",
+      "xiv-party-list/img/status/2644.png"
+    ],
+    "sha256": "67feee7a3f1d031a19610002606f548b721863d2f77e87db6162be55b1a3241c"
+  },
+  {
+    "bytes_per_copy": 1552,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215503.png",
+      "xiv-buff-bar/img/status/215503.png",
+      "xiv-party-list/img/status/215503.png"
+    ],
+    "sha256": "68064b65a0b295fb4a0b944fed41bbe241ec02f90d532f7eeaef3147a0c1c31b"
+  },
+  {
+    "bytes_per_copy": 425,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_060.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_049.png"
+    ],
+    "sha256": "6813d6313f861c4866c671b9119e868fb61d30c6d8ed365d4a4ad54caa17202d"
+  },
+  {
+    "bytes_per_copy": 1877,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215061.png",
+      "xiv-buff-bar/img/status/215061.png",
+      "xiv-party-list/img/status/215061.png"
+    ],
+    "sha256": "682b5d959a05799818aee9e6395786a8380742d0a264a5e584a53a2298423d72"
+  },
+  {
+    "bytes_per_copy": 1321,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215040.png",
+      "xiv-buff-bar/img/status/215040.png",
+      "xiv-party-list/img/status/215040.png"
+    ],
+    "sha256": "682d79c8ae7af4068e919305345d73bd472a42d1b4eefd13f6af911b71b9c5c5"
+  },
+  {
+    "bytes_per_copy": 6814,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/brd.png",
+      "xiv-party-list/img/jxiv/brd.png"
+    ],
+    "sha256": "68364eb3fb77521f5d5feaeddc57a5df29a7180e8ab3f73902177c42a11fe71e"
+  },
+  {
+    "bytes_per_copy": 1759,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213253.png",
+      "xiv-buff-bar/img/status/213253.png",
+      "xiv-party-list/img/status/213253.png"
+    ],
+    "sha256": "6840b9db6b9dfa7366f4b6d5290a69d757d8d1ba40f48660ba0cdccb83c45ff3"
+  },
+  {
+    "bytes_per_copy": 1091,
+    "copies": 2,
+    "paths": [
+      "xiv-ui-skin/sprites/button_confirm.png",
+      "xiv-ui-skin/sprites/button_selected.png"
+    ],
+    "sha256": "6867925f7c45e089c30755131e94affd3cf8b9aa2ae9bd860f228097124f3eb0"
+  },
+  {
+    "bytes_per_copy": 201,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_035.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_042.png"
+    ],
+    "sha256": "6902acd6f14e79a3e85bae9baccdcddc82ed4e683c1c8af51b7c243c45db9573"
+  },
+  {
+    "bytes_per_copy": 248,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_022.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_027.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_022.png"
+    ],
+    "sha256": "692a6061939ed1c2a4fbf11c5e84d76a9d6f4267622d7ea7cc0af7a023cd08ee"
+  },
+  {
+    "bytes_per_copy": 105,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/tp_000.png",
+      "player-bars-xiv/img/fills/tp_001.png"
+    ],
+    "sha256": "69b7b85c0281d7629798bb4d43d8f8e22ca71f520dd46abecc95a6fd19daa736"
+  },
+  {
+    "bytes_per_copy": 431,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_062.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_051.png"
+    ],
+    "sha256": "6a1bb21d94c2e929a5762fd928c9eeb5d776db3ddcbcb816d0c4e5da0a8332c8"
+  },
+  {
+    "bytes_per_copy": 397,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_076.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_092.png"
+    ],
+    "sha256": "6a376ac2433eb92f9b8af3310fa6ebe264c864cdbc16025cba4dc02335a1cd05"
+  },
+  {
+    "bytes_per_copy": 1515,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216005.png",
+      "xiv-buff-bar/img/status/216005.png",
+      "xiv-party-list/img/status/216005.png"
+    ],
+    "sha256": "6a5cb002a2200a2ee42f7bc6fb83415d74767edd149f92d5fbc720b4ca92c68b"
+  },
+  {
+    "bytes_per_copy": 893,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_100.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_100.png"
+    ],
+    "sha256": "6a728346e98ebaec3ae6afb34d7192c269a67ae64e7937c7810d3890ae2a1a53"
+  },
+  {
+    "bytes_per_copy": 265,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_026.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_031.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_025.png"
+    ],
+    "sha256": "6afd30172ca0c9392df189af3b85dd00f13fcfdcb144c34fc1312ee7a4130901"
+  },
+  {
+    "bytes_per_copy": 1547,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/217217.png",
+      "xiv-buff-bar/img/status/217217.png",
+      "xiv-party-list/img/status/217217.png"
+    ],
+    "sha256": "6b0d0081277a7882dde38d49c84ddc39007da7906a1fd07c4552a5187e93812e"
+  },
+  {
+    "bytes_per_copy": 1817,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212954.png",
+      "xiv-buff-bar/img/status/212954.png",
+      "xiv-party-list/img/status/212954.png"
+    ],
+    "sha256": "6b353acfe5a54ec868e2ad24b3e2eae03ac563253e1bbbd4eb0065414e538fc3"
+  },
+  {
+    "bytes_per_copy": 409,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_056.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_046.png"
+    ],
+    "sha256": "6c6fd81eb0bb4e3468a91cd6eff1eee2fe3dcf9229c0761b03754da06ca487c1"
+  },
+  {
+    "bytes_per_copy": 1854,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212615.png",
+      "xiv-buff-bar/img/status/212615.png",
+      "xiv-party-list/img/status/212615.png"
+    ],
+    "sha256": "6d02bee91cadd12763a56c5e49ce4393ffebc343da9ebd94216c624ad8fd86ec"
+  },
+  {
+    "bytes_per_copy": 1505,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216215.png",
+      "xiv-buff-bar/img/status/216215.png",
+      "xiv-party-list/img/status/216215.png"
+    ],
+    "sha256": "6d134029e7bdbc29ab0380140a11a885224b34698ee483ea04241182775079a7"
+  },
+  {
+    "bytes_per_copy": 1539,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215080.png",
+      "xiv-buff-bar/img/status/215080.png",
+      "xiv-party-list/img/status/215080.png"
+    ],
+    "sha256": "6de3266393165650c10d6a950ce47278039f87a26f9be902fb7251e68aa8105a"
+  },
+  {
+    "bytes_per_copy": 242,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_052.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_042.png"
+    ],
+    "sha256": "6df0c564734f7979ce4ea1597b838f26e0fbbc04614dcead0c1d9ec79b309c2e"
+  },
+  {
+    "bytes_per_copy": 1956,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210356.png",
+      "xiv-buff-bar/img/status/210356.png",
+      "xiv-party-list/img/status/210356.png"
+    ],
+    "sha256": "6e7788450a6c1c36e4a0c7610f93cc5179fc7d3832b3aaa8deb9dd44a2f67c5d"
+  },
+  {
+    "bytes_per_copy": 4468,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/3055.png",
+      "xiv-buff-bar/img/status/3055.png",
+      "xiv-party-list/img/status/3055.png"
+    ],
+    "sha256": "6f1df094821647624eedaae33651d0b03e386e48aa5151908347441df9620c23"
+  },
+  {
+    "bytes_per_copy": 151,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_011.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_009.png"
+    ],
+    "sha256": "6f1e81fe8e334f1146cb1ce48ff9bdf92545ed07f2a36ae49bcd956bec960e92"
+  },
+  {
+    "bytes_per_copy": 1337,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215505.png",
+      "xiv-buff-bar/img/status/215505.png",
+      "xiv-party-list/img/status/215505.png"
+    ],
+    "sha256": "6f4aa2d432dd0a021dccd2222320e702af66aa5e32da6ccdea89b14e9f524969"
+  },
+  {
+    "bytes_per_copy": 401,
+    "copies": 2,
+    "paths": [
+      "focus-target-xiv/img/bar_border.png",
+      "target-bar-xiv/img/bar_border.png"
+    ],
+    "sha256": "70ab928e9a08a283adad273736f9d555a9530448a77bbd7929f76cfda0d524c6"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_007.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_008.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_006.png"
+    ],
+    "sha256": "70bdc9072f868c09185d068d5fe47886ecbb154673f72e3c4ece1e494432236f"
+  },
+  {
+    "bytes_per_copy": 161,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_014.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_011.png"
+    ],
+    "sha256": "70e3a7d95d22f1342dbeb336a16b3d7dad97f0995aa4d047a47c4c272c72ffa4"
+  },
+  {
+    "bytes_per_copy": 122,
+    "copies": 3,
+    "paths": [
+      "focus-target-xiv/img/fill_white.png",
+      "target-bar-xiv/img/fill_white.png",
+      "xiv-parser/img/fill_white.png"
+    ],
+    "sha256": "710e50334b6604cbbb9c00953b4ab2610b506a419e65429fa3c0946ceac8d9f2"
+  },
+  {
+    "bytes_per_copy": 1553,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215050.png",
+      "xiv-buff-bar/img/status/215050.png",
+      "xiv-party-list/img/status/215050.png"
+    ],
+    "sha256": "71146f1a38e85dc5015c3b392a8880660c7ac1dd6115abcd985e1dfe1d2d976e"
+  },
+  {
+    "bytes_per_copy": 210,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_014.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_016.png"
+    ],
+    "sha256": "715503b0ef3a2520111299e96c27367d90907f2a70864ef7b5bf72a641559e33"
+  },
+  {
+    "bytes_per_copy": 247,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_023.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_028.png"
+    ],
+    "sha256": "7213989dedbc3f2e73f6d29e629022158bfb6e559cc05aa8e1eb6850e99a7c87"
+  },
+  {
+    "bytes_per_copy": 1970,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210501.png",
+      "xiv-buff-bar/img/status/210501.png",
+      "xiv-party-list/img/status/210501.png"
+    ],
+    "sha256": "72180a2509673ce1bb6258aebac18316a582247c296ae5400e34a5be4a9e982f"
+  },
+  {
+    "bytes_per_copy": 402,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_096.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_078.png"
+    ],
+    "sha256": "7324a7536ac7495df7bc3757fac687e34474d20f59155aae56ecfda1746b2a63"
+  },
+  {
+    "bytes_per_copy": 126,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_002.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_002.png"
+    ],
+    "sha256": "73b175a574b0ef7345d5af44f62a15c94b57b6ec8e7ce9c0c50880872ed2cdfe"
+  },
+  {
+    "bytes_per_copy": 1731,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215528.png",
+      "xiv-buff-bar/img/status/215528.png",
+      "xiv-party-list/img/status/215528.png"
+    ],
+    "sha256": "74d30254c37f0d297301771294e8c1e69505fd026bbdbb4df4d2abd62f15690a"
+  },
+  {
+    "bytes_per_copy": 132,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/cast_fill.png",
+      "xiv-cast-bar/img/cast_fill.png",
+      "xiv-cast-bar/img/cast_strip_fill.png",
+      "xiv-party-list/img/cast_fill.png"
+    ],
+    "sha256": "7515339b5043fb904c85fa1ba5b51841dcd9ce9bae2ad73ece4f3c9a341b2e1c"
+  },
+  {
+    "bytes_per_copy": 105,
+    "copies": 4,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_000.png",
+      "player-bars-xiv/img/fills/mp_001.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_001.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_001.png"
+    ],
+    "sha256": "75ca42895684edf989c7f0ba33b7b21eaaca9685c1bb6ff978e03fa36c30f968"
+  },
+  {
+    "bytes_per_copy": 722,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_098.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_080.png"
+    ],
+    "sha256": "763ac7fc1b4f7abd9c6f5d70b69d04ad7816950cc59ec6659ffcdd00db8fc7cf"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_017.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_021.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_017.png"
+    ],
+    "sha256": "764543250643989302ebf99159a97eafc64d3c6263be94137e1409d37e0635b0"
+  },
+  {
+    "bytes_per_copy": 1960,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213106.png",
+      "xiv-buff-bar/img/status/213106.png",
+      "xiv-party-list/img/status/213106.png"
+    ],
+    "sha256": "767b99af61aea5148a847ad4eb0808b387f9cfbe4f5646d17ed2447e3e78b15d"
+  },
+  {
+    "bytes_per_copy": 512,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_075.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_061.png"
+    ],
+    "sha256": "769f3f368c01a5205fbf7e8c8a801c82cae7c2132261c9eb41b433cae4279a17"
+  },
+  {
+    "bytes_per_copy": 2253,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/BarFG.png",
+      "xiv-party-list/img/hp_frame_src.png"
+    ],
+    "sha256": "7719a51f4159d0fdb74a76ac097e1aeedfdaabb629c1bd2a031dbeb3a4594a40"
+  },
+  {
+    "bytes_per_copy": 1587,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210156.png",
+      "xiv-buff-bar/img/status/210156.png",
+      "xiv-party-list/img/status/210156.png"
+    ],
+    "sha256": "7728cda8b20a2fae743f425a8b85ac30fb4c426d4108ff2adb2de6adde9161a2"
+  },
+  {
+    "bytes_per_copy": 641,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_087.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_071.png"
+    ],
+    "sha256": "77a64527e09fb2d6e12e77a346483e84f7511b4bd10c2f11e220194fa62707c8"
+  },
+  {
+    "bytes_per_copy": 229,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_033.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_027.png"
+    ],
+    "sha256": "781791793a9832350b7dff7497b8952df72c00d88cf979f7027f6ce55bf7474a"
+  },
+  {
+    "bytes_per_copy": 273,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_038.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_031.png"
+    ],
+    "sha256": "7829342e2ed6a490c20528b5b650ef850a764a0c71c37a8610fae591c0074aa6"
+  },
+  {
+    "bytes_per_copy": 3850,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/61273.png",
+      "xiv-buff-bar/img/status/61273.png",
+      "xiv-party-list/img/status/61273.png"
+    ],
+    "sha256": "78da9d3c519e74267e6a5ee8fa68ff320ecb7b3d400f0718dcad92a5f29a3316"
+  },
+  {
+    "bytes_per_copy": 370,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_068.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_083.png"
+    ],
+    "sha256": "78f331243a0690c60cfaafe9cf0d1feb6cf6e9607bfa2a8c2997e8becef50578"
+  },
+  {
+    "bytes_per_copy": 1403,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215012.png",
+      "xiv-buff-bar/img/status/215012.png",
+      "xiv-enemy-info/img/xiv/15.png",
+      "xiv-party-list/img/status/215012.png"
+    ],
+    "sha256": "79247a789edd308487c7c9b5f5c261532d2f23aa1f1a537b8aa8c2a44807b1d1"
+  },
+  {
+    "bytes_per_copy": 1521,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215529.png",
+      "xiv-buff-bar/img/status/215529.png",
+      "xiv-party-list/img/status/215529.png"
+    ],
+    "sha256": "7a31ed46eaa1358c8f1e54e2c37f8152e31ffa2291d37bf9dfe6e1c83fd280e4"
+  },
+  {
+    "bytes_per_copy": 2030,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212621.png",
+      "xiv-buff-bar/img/status/212621.png",
+      "xiv-party-list/img/status/212621.png"
+    ],
+    "sha256": "7a3b0c14a4fa46e0e1ccfd4fd74c7501f43d7a7b5cebdbc30dff0f644b13e293"
+  },
+  {
+    "bytes_per_copy": 414,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_082.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_100.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_082.png"
+    ],
+    "sha256": "7b87f118b52afa514f5e6e3b3b137755c0378c541050a9383f548db6649d76af"
+  },
+  {
+    "bytes_per_copy": 1787,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216695.png",
+      "xiv-buff-bar/img/status/216695.png",
+      "xiv-party-list/img/status/216695.png"
+    ],
+    "sha256": "7bc6f31f66bac9c28dd14f498c8b0a9c1cf8af3716101415a2b25fbd5212468b"
+  },
+  {
+    "bytes_per_copy": 1397,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213711.png",
+      "xiv-buff-bar/img/status/213711.png",
+      "xiv-party-list/img/status/213711.png"
+    ],
+    "sha256": "7cffddb7e2aa244274393025bf0c2968ee288d27fa09e3496c6b9d037cb88bcb"
+  },
+  {
+    "bytes_per_copy": 1765,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215001.png",
+      "xiv-buff-bar/img/status/215001.png",
+      "xiv-enemy-info/img/xiv/1.png",
+      "xiv-party-list/img/status/215001.png"
+    ],
+    "sha256": "7d69113f526cc819a8f11bcbfd3c3477a907ca607b54870ae1909263ff70921b"
+  },
+  {
+    "bytes_per_copy": 1316,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215003.png",
+      "xiv-buff-bar/img/status/215003.png",
+      "xiv-enemy-info/img/xiv/13.png",
+      "xiv-party-list/img/status/215003.png"
+    ],
+    "sha256": "7d6e88a5d18b49b928ea2b011aa5f40836f62b0642ad06d24af6444086dd4e16"
+  },
+  {
+    "bytes_per_copy": 1774,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213226.png",
+      "xiv-buff-bar/img/status/213226.png",
+      "xiv-party-list/img/status/213226.png"
+    ],
+    "sha256": "7d7ef95ca030ea8c4b77e49ecfb45699963701d6e3df67735e05ee8336fb7160"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_021.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_025.png"
+    ],
+    "sha256": "7de2321905a6e7c312df03e53b0cc802012b31b62c5b13f5c1b02d8a09d44e04"
+  },
+  {
+    "bytes_per_copy": 1239,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/214833.png",
+      "xiv-buff-bar/img/status/214833.png",
+      "xiv-enemy-info/img/xiv/1353.png",
+      "xiv-party-list/img/status/214833.png"
+    ],
+    "sha256": "7dea319fcbcc1ced6e1e71d5eaa8edc7d75cb61495e44d10075fa685d48e50f4"
+  },
+  {
+    "bytes_per_copy": 1826,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213909.png",
+      "xiv-buff-bar/img/status/213909.png",
+      "xiv-party-list/img/status/213909.png"
+    ],
+    "sha256": "7e1a0265ca00bd7e60e5f1b59e6994cf75a7d093e4d989cf09df26b3c9851f99"
+  },
+  {
+    "bytes_per_copy": 1277,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215006.png",
+      "xiv-buff-bar/img/status/215006.png",
+      "xiv-enemy-info/img/xiv/17.png",
+      "xiv-party-list/img/status/215006.png"
+    ],
+    "sha256": "7e8fd2f61fd42a45aa1d456ed67ccf72aa882ad0372a2d89cb7102ba9a69f569"
+  },
+  {
+    "bytes_per_copy": 207,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_017.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_014.png"
+    ],
+    "sha256": "7f699f64d996d299a340599405aeb7c6617ad6ea741a064a1591b2e207a0b350"
+  },
+  {
+    "bytes_per_copy": 297,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_053.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_065.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_053.png"
+    ],
+    "sha256": "7f7a55eb8080b11eeb3ac144c2e689c85ea453c31d030b9144c78cb9f1c28ab1"
+  },
+  {
+    "bytes_per_copy": 179,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_029.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_035.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_029.png"
+    ],
+    "sha256": "7fddcd992d8aca6d86b818eb454ca1c42285951db8ebbb3f723b63ab0e6ff125"
+  },
+  {
+    "bytes_per_copy": 2084,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213076.png",
+      "xiv-buff-bar/img/status/213076.png",
+      "xiv-party-list/img/status/213076.png"
+    ],
+    "sha256": "7feac08f515440edcb92ee99fff2f9662e678ec58e4db8ebec12ff4d6c25e946"
+  },
+  {
+    "bytes_per_copy": 357,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_052.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_042.png"
+    ],
+    "sha256": "800a7f8da4ff839f7308fb53a65ebb233d18ee04d92c5cd28b1f4b04720dbe94"
+  },
+  {
+    "bytes_per_copy": 197,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_012.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_015.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_012.png"
+    ],
+    "sha256": "802c457adae4d274b6afc5c0f2dd8bd0e04f9e9c797bba464a5b364483f5ca67"
+  },
+  {
+    "bytes_per_copy": 550,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_060.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_073.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_060.png"
+    ],
+    "sha256": "80525824e30d17333cfc1b26b27d1af5ed48e782b5a7ffe57c5cab92638d5978"
+  },
+  {
+    "bytes_per_copy": 762,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_086.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_086.png"
+    ],
+    "sha256": "80ba07edc7a430a3b0d50352fb2e6330a623aa773930fc44b15b389a65c89778"
+  },
+  {
+    "bytes_per_copy": 1916,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210203.png",
+      "xiv-buff-bar/img/status/210203.png",
+      "xiv-party-list/img/status/210203.png"
+    ],
+    "sha256": "825d8b41bed8776c2ab8591260f4265155d8118d38f34b472f910279bd3078ca"
+  },
+  {
+    "bytes_per_copy": 1895,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213604.png",
+      "xiv-buff-bar/img/status/213604.png",
+      "xiv-party-list/img/status/213604.png"
+    ],
+    "sha256": "829397fd7df984e2743e04cd2a1bce99ada143595b9bacd12a5fc1a218e0f7e7"
+  },
+  {
+    "bytes_per_copy": 645,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_072.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_088.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_072.png"
+    ],
+    "sha256": "82b24aa1c71bb31c62c6ebf96ecddd9fa1621e6e86a1060675dd33e3dde6a6fd"
+  },
+  {
+    "bytes_per_copy": 480,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_066.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_054.png"
+    ],
+    "sha256": "83084e05d23a07ea3a2acb65f602c66c2bc461ff2b6a3ac6924d07c4304e3920"
+  },
+  {
+    "bytes_per_copy": 1850,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212641.png",
+      "xiv-buff-bar/img/status/212641.png",
+      "xiv-party-list/img/status/212641.png"
+    ],
+    "sha256": "83512e7991045a18465e304f8c3ee8468d749340f27269cc05fce2a020fdd5a0"
+  },
+  {
+    "bytes_per_copy": 159,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_020.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_016.png"
+    ],
+    "sha256": "83a411b2923128971fb519e373a25b6a2a0d908422c42acc0054f4fb894c80db"
+  },
+  {
+    "bytes_per_copy": 1436,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213710.png",
+      "xiv-buff-bar/img/status/213710.png",
+      "xiv-party-list/img/status/213710.png"
+    ],
+    "sha256": "83ab57c14752184067e7f806e33222520c139fec898a871bb07b856ff435d614"
+  },
+  {
+    "bytes_per_copy": 401,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_060.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_049.png"
+    ],
+    "sha256": "83dd11ac67975a92aa53aa096c4c4675d38b9eb522163721855bcccd3f1d0f69"
+  },
+  {
+    "bytes_per_copy": 1904,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213053.png",
+      "xiv-buff-bar/img/status/213053.png",
+      "xiv-party-list/img/status/213053.png"
+    ],
+    "sha256": "84056b7c1967a6c112b5a3f922502766890921e7baf28f821f9ea75f3c6602b4"
+  },
+  {
+    "bytes_per_copy": 1235,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215648.png",
+      "xiv-buff-bar/img/status/215648.png",
+      "xiv-enemy-info/img/xiv/640.png",
+      "xiv-party-list/img/status/215648.png"
+    ],
+    "sha256": "84a310303589d53ccd83c5cae421f584c047eadf8977f3686aa646af9e12953e"
+  },
+  {
+    "bytes_per_copy": 437,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_052.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_063.png"
+    ],
+    "sha256": "84eaddef959ae62fe0c96e3c33f61f579d90c530c66f1ddb09c2eba30b02e230"
+  },
+  {
+    "bytes_per_copy": 171,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_009.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_010.png"
+    ],
+    "sha256": "8526e168e94463dd9b38bb7ddec82aef876f7bb2f03439c85a9b24dbadb99931"
+  },
+  {
+    "bytes_per_copy": 1603,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212626.png",
+      "xiv-buff-bar/img/status/212626.png",
+      "xiv-party-list/img/status/212626.png"
+    ],
+    "sha256": "85405d63f18e2a1f44521fbdca983d987e33dd380b23e3691a8c52a14e39d5a3"
+  },
+  {
+    "bytes_per_copy": 1708,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215028.png",
+      "xiv-buff-bar/img/status/215028.png",
+      "xiv-enemy-info/img/xiv/520.png",
+      "xiv-party-list/img/status/215028.png"
+    ],
+    "sha256": "855353ae7ef44b0c3bb010fff3d9bf88bc202f8ea8ca016f344d3ef76e7cb771"
+  },
+  {
+    "bytes_per_copy": 9728,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/2651.png",
+      "xiv-status-art/img/fit/2651.png"
+    ],
+    "sha256": "8559e28d378582772ae52210811e0fd67d8c5c919d8f01ce87b4ad067ef1feed"
+  },
+  {
+    "bytes_per_copy": 489,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_072.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_059.png"
+    ],
+    "sha256": "8571db3ed678c415117b274dbc6cf455ec1f940b1583a229e98a9cd3083a826d"
+  },
+  {
+    "bytes_per_copy": 105,
+    "copies": 4,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_000.png",
+      "player-bars-xiv/img/fills/hp_001.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_001.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_001.png"
+    ],
+    "sha256": "867359eff56480f4fd3a4dca3b51b88db39d93f3de0ee0b16e402589839a0bd2"
+  },
+  {
+    "bytes_per_copy": 215,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_020.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_016.png"
+    ],
+    "sha256": "87151757c52d40a8e0def1e81e3d09f633050bfc907c11f6be79ef36e5f73a00"
+  },
+  {
+    "bytes_per_copy": 696,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_078.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_095.png"
+    ],
+    "sha256": "8730d1ee7def27cb0a29f74a70f9b246a98b76f98a7e70021a7eb598aa1e9425"
+  },
+  {
+    "bytes_per_copy": 1769,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212603.png",
+      "xiv-buff-bar/img/status/212603.png",
+      "xiv-party-list/img/status/212603.png"
+    ],
+    "sha256": "87eeb5ba3e4020d062d982cf262a506d486906ab9d7d01678734c6ba50ef1306"
+  },
+  {
+    "bytes_per_copy": 631,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_085.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_070.png"
+    ],
+    "sha256": "880ecb4645771e2d63725837b0b6258d9afefe9f732bf5d07db98848716a867a"
+  },
+  {
+    "bytes_per_copy": 1866,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212608.png",
+      "xiv-buff-bar/img/status/212608.png",
+      "xiv-party-list/img/status/212608.png"
+    ],
+    "sha256": "88ae402d0a306471787196f5b6407738be53e54b8f759d35d640f9cc9a517343"
+  },
+  {
+    "bytes_per_copy": 802,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_091.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_091.png"
+    ],
+    "sha256": "89db88d0b0696ba12b702b3679dfe9d0125308ab4038c84e9471747ba6471ca9"
+  },
+  {
+    "bytes_per_copy": 5127,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2517.png",
+      "xiv-buff-bar/img/status/2517.png",
+      "xiv-party-list/img/status/2517.png"
+    ],
+    "sha256": "89e3382f9f33c8898a4d8bbaf142d05f98cce076a818355416d246a3c138ce89"
+  },
+  {
+    "bytes_per_copy": 10738,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/2545.png",
+      "xiv-status-art/img/fit/2545.png"
+    ],
+    "sha256": "8afd8543d6d942dba87bcab3afd15c673c3d5731c2004b1236105ab2a1e5a9d2"
+  },
+  {
+    "bytes_per_copy": 324,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_058.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_071.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_058.png"
+    ],
+    "sha256": "8bf06798c27aeca7ae6d0ce17024e8547f5ad80938eca21105097538a0e0555c"
+  },
+  {
+    "bytes_per_copy": 8862,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/806.png",
+      "xiv-status-art/img/fit/806.png"
+    ],
+    "sha256": "8bfae6da867de3fade6347b1b3663a2e0e94b5d3948d76e46a9c5c58f40e86e1"
+  },
+  {
+    "bytes_per_copy": 328,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_072.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_059.png"
+    ],
+    "sha256": "8c29897651d2a4c35f36e8d7281fad5cd546a3fe9dadb9439929d330ccce2a12"
+  },
+  {
+    "bytes_per_copy": 920,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/BarBG.png",
+      "xiv-party-list/img/hp_fill_src.png"
+    ],
+    "sha256": "8c6dc4dd0145725219a34ccfeb8181dd12dedaca1f7f6029953c25476bb91a3e"
+  },
+  {
+    "bytes_per_copy": 316,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_056.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_068.png"
+    ],
+    "sha256": "8cbb495f431a778a0eefa19bc7e50e22c1f80fb8aaa52652e981a2f985e45dc3"
+  },
+  {
+    "bytes_per_copy": 647,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_090.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_073.png"
+    ],
+    "sha256": "8d3da8211b3d35a4073b9356610bbbcfa2602579bff40ed2b9b463b9b6596510"
+  },
+  {
+    "bytes_per_copy": 152,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_005.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_004.png"
+    ],
+    "sha256": "8d47eb92690909ec3018d5f0186129691fba33bf246a7efd814a971c8f4de5f1"
+  },
+  {
+    "bytes_per_copy": 1515,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/229048.png",
+      "xiv-buff-bar/img/status/229048.png",
+      "xiv-enemy-info/img/xiv/4960.png",
+      "xiv-party-list/img/status/229048.png"
+    ],
+    "sha256": "8dbf7ae01360b4827a63c6f707500a3a7e4dce2c76f11ba5db06971cd15f876a"
+  },
+  {
+    "bytes_per_copy": 472,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_070.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_057.png"
+    ],
+    "sha256": "8e48b2fc500cdb4f3ea155ab5b9d1fdc9f3f9ab6412fcd174c514da137c29ab9"
+  },
+  {
+    "bytes_per_copy": 233,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_041.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_050.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_041.png"
+    ],
+    "sha256": "8ec859db65bcd9455cf7a8c939c40f935f44f6fe7e390e957b04e9e79bb1776e"
+  },
+  {
+    "bytes_per_copy": 466,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_091.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_091.png"
+    ],
+    "sha256": "8ef8cb290d7846b6cce78b517f3232b91199851d7dcc7c3bbcfeed7270b3106e"
+  },
+  {
+    "bytes_per_copy": 159,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_014.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_016.png"
+    ],
+    "sha256": "8f67f3bf1b6713a014fd0b337f2ea671db048a1997f20c1c95dd223f6cf01d39"
+  },
+  {
+    "bytes_per_copy": 662,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_090.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_073.png"
+    ],
+    "sha256": "8f9874fdb6dff3fe083d55aba336c2b2225f34764b80031506668d47d7a3507c"
+  },
+  {
+    "bytes_per_copy": 2659,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/BgBottom.png",
+      "xiv-party-list/img/BgBottom.png"
+    ],
+    "sha256": "8fe7df6660c04bb6efe7cf24feb8ed3d7ff282ebf8acfd7200b00c5a6e794593"
+  },
+  {
+    "bytes_per_copy": 232,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_023.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_019.png"
+    ],
+    "sha256": "902b32894d98fbf8e2370346c4e8493f7f895c10698256aef0f705f637fef958"
+  },
+  {
+    "bytes_per_copy": 11309,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/2882.png",
+      "xiv-status-art/img/fit/2882.png"
+    ],
+    "sha256": "9057972a8a871d7c3accbed9c815e0c168f265e1a8f11339ed795b169bf34eb9"
+  },
+  {
+    "bytes_per_copy": 7061,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/pld.png",
+      "xiv-party-list/img/jxiv/pld.png"
+    ],
+    "sha256": "90a58c49fd33641d5c999868d684bbd3d7675d6f1722acbc58e89bccbac13e61"
+  },
+  {
+    "bytes_per_copy": 690,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_093.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_076.png"
+    ],
+    "sha256": "90fbe58a0d556ea6f344b3121ea6b26e295200c6705f48a4c69770ac8602e63d"
+  },
+  {
+    "bytes_per_copy": 176,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_008.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_008.png"
+    ],
+    "sha256": "91121d4d75fb0e7c70bb30cb1da98dbdab89462561bd744c9f40a8e8ed6373fc"
+  },
+  {
+    "bytes_per_copy": 673,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_100.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_082.png"
+    ],
+    "sha256": "914bc1837f9ed116150978690ab099392b3d3bd281625a0d2112b49770ca876a"
+  },
+  {
+    "bytes_per_copy": 10545,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/3063.png",
+      "xiv-status-art/img/fit/3063.png"
+    ],
+    "sha256": "916af7cde2cdaa9f5d0004da18f193343d542b2361836a2b9e9c5e9922bd4da7"
+  },
+  {
+    "bytes_per_copy": 496,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_073.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_060.png"
+    ],
+    "sha256": "918f08c5ee5078f27afc86f47df147f89f378b82d9408b5ad927c0cb44f5baa1"
+  },
+  {
+    "bytes_per_copy": 574,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_062.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_076.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_062.png"
+    ],
+    "sha256": "9216f140a81fccb321b633c090752ad73a6f5a34df4ae1fd41d6f8c5d0918a7a"
+  },
+  {
+    "bytes_per_copy": 211,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_015.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_018.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_015.png"
+    ],
+    "sha256": "9224f352e1f397d79c42aa8f8ac91e90d6a59c1581eb1159d7efdeec030752a5"
+  },
+  {
+    "bytes_per_copy": 2038,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214859.png",
+      "xiv-buff-bar/img/status/214859.png",
+      "xiv-party-list/img/status/214859.png"
+    ],
+    "sha256": "936e4012003b3320bf0dab3d68ebad471769f48143981c8f6c82a1d14bd642e1"
+  },
+  {
+    "bytes_per_copy": 1509,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/229046.png",
+      "xiv-buff-bar/img/status/229046.png",
+      "xiv-enemy-info/img/xiv/4958.png",
+      "xiv-party-list/img/status/229046.png"
+    ],
+    "sha256": "93f95d345a22ecdeb62cedcd5eb3f7b23f98ab14732e3b226dd7168adcad6889"
+  },
+  {
+    "bytes_per_copy": 267,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_048.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_059.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_048.png"
+    ],
+    "sha256": "94b586de555dc83a4ae1da8ff579b761b5def8ad901c07679f810810a02de4f9"
+  },
+  {
+    "bytes_per_copy": 554,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_061.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_074.png"
+    ],
+    "sha256": "94dc2f1abf8129dae7f74bc68ab853482e6c36c60cc0134e8909af15af69fa55"
+  },
+  {
+    "bytes_per_copy": 1927,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212618.png",
+      "xiv-buff-bar/img/status/212618.png",
+      "xiv-party-list/img/status/212618.png"
+    ],
+    "sha256": "955dfcd3253f73c1ae0ff4b643664c2fba618ae3738b09d0837046161f4b2e17"
+  },
+  {
+    "bytes_per_copy": 1713,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215501.png",
+      "xiv-buff-bar/img/status/215501.png",
+      "xiv-party-list/img/status/215501.png"
+    ],
+    "sha256": "95fa2b63d0461042cd068bf395eca7f411c116fcf0a9f324719ff806ab68ac58"
+  },
+  {
+    "bytes_per_copy": 1661,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215524.png",
+      "xiv-buff-bar/img/status/215524.png",
+      "xiv-party-list/img/status/215524.png"
+    ],
+    "sha256": "961bb3e8e8c77012e8fa7c579fd04338a99b392e944c75c2670d7acceec31021"
+  },
+  {
+    "bytes_per_copy": 654,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_091.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_075.png"
+    ],
+    "sha256": "9639a236022ea5b32f74ac8f0358c84cd2a3093af5c634af5f6007e69b0dfd42"
+  },
+  {
+    "bytes_per_copy": 444,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_065.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_053.png"
+    ],
+    "sha256": "97261026ef79d6bb608b776a5840a25058c713135e8a02f5b29848c0d100bcdb"
+  },
+  {
+    "bytes_per_copy": 1748,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212936.png",
+      "xiv-buff-bar/img/status/212936.png",
+      "xiv-party-list/img/status/212936.png"
+    ],
+    "sha256": "9830b56ea0259e85d30df7113b35caf39a852313ceac59d579aed87e84319fdb"
+  },
+  {
+    "bytes_per_copy": 482,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_094.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_094.png"
+    ],
+    "sha256": "985f7dcb07c6506f0048815f9e761f6ff94ae65e084c1cdddec372c6cda04570"
+  },
+  {
+    "bytes_per_copy": 606,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_081.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_066.png"
+    ],
+    "sha256": "98894b47b44716648cdd0ef460c89fe42a34859bab1856af59f52706744a2b5b"
+  },
+  {
+    "bytes_per_copy": 1715,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212610.png",
+      "xiv-buff-bar/img/status/212610.png",
+      "xiv-party-list/img/status/212610.png"
+    ],
+    "sha256": "992a672280e718cac3fa7a51f3dc25e2c14a931d5261ef39fb4305979a308d99"
+  },
+  {
+    "bytes_per_copy": 237,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_042.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_051.png"
+    ],
+    "sha256": "99559b4d1b6dc7d43e92ad16d4136c8724998f954eebb648aef01879cc094995"
+  },
+  {
+    "bytes_per_copy": 4404,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/whm.png",
+      "xiv-party-list/img/jxiv/whm.png"
+    ],
+    "sha256": "996c67a763332fb5c53356a62688cae7ea2df9dcbece18631b5707b969fd7a8f"
+  },
+  {
+    "bytes_per_copy": 1598,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/217597.png",
+      "xiv-buff-bar/img/status/217597.png",
+      "xiv-party-list/img/status/217597.png"
+    ],
+    "sha256": "9a7e5d0145af2cf55d6524ca0e801881015c9d93884bfcd735a88972f6825cf8"
+  },
+  {
+    "bytes_per_copy": 610,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_067.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_082.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_067.png"
+    ],
+    "sha256": "9b4752f5d63ce209cc94af8549cc7b9febdb93b4f586a5678cb2f60f94d85d77"
+  },
+  {
+    "bytes_per_copy": 1711,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212732.png",
+      "xiv-buff-bar/img/status/212732.png",
+      "xiv-party-list/img/status/212732.png"
+    ],
+    "sha256": "9b9db9f338383d5b29bc0ef257ce4613483768c8e85a796dc249f1fca6690c17"
+  },
+  {
+    "bytes_per_copy": 151,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_012.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_010.png"
+    ],
+    "sha256": "9bc5487491bbc6154041b9adc24512c25b9128eecef1ba4fc3881cd3ef64bbd7"
+  },
+  {
+    "bytes_per_copy": 1927,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212631.png",
+      "xiv-buff-bar/img/status/212631.png",
+      "xiv-party-list/img/status/212631.png"
+    ],
+    "sha256": "9c58bc661016cd13a2b29d7de3de4d6be4247a561852828864641186aec2cadf"
+  },
+  {
+    "bytes_per_copy": 529,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_058.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_071.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_058.png"
+    ],
+    "sha256": "9c90c3bf8be2bf044d7590dcbaf219996598344df9d983c11a24616278422ba8"
+  },
+  {
+    "bytes_per_copy": 1898,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213714.png",
+      "xiv-buff-bar/img/status/213714.png",
+      "xiv-party-list/img/status/213714.png"
+    ],
+    "sha256": "9cdf3a5ac04b20fa5912d07d8bc88815b99692ffcdc22f9c638c86347e317aa2"
+  },
+  {
+    "bytes_per_copy": 1709,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215682.png",
+      "xiv-buff-bar/img/status/215682.png",
+      "xiv-party-list/img/status/215682.png"
+    ],
+    "sha256": "9cf4702c0c911c90d43e00bd555236e458bc5efb8928e5d749f120cfadd6d183"
+  },
+  {
+    "bytes_per_copy": 754,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/cast_track.png",
+      "xiv-cast-bar/img/cast_strip_track.png",
+      "xiv-cast-bar/img/track.png",
+      "xiv-party-list/img/cast_track.png"
+    ],
+    "sha256": "9da994a791e6550dc24f30d4bdeb70b64b3e14647b36beb5432604fd250dbc4e"
+  },
+  {
+    "bytes_per_copy": 345,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_062.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_076.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_062.png"
+    ],
+    "sha256": "9dea46c2abd7bc66917882c101baa3fe134fb189d46a4b28ce67dc794bf87f81"
+  },
+  {
+    "bytes_per_copy": 307,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_033.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_040.png"
+    ],
+    "sha256": "9e4d02255f8cfcb87b7f9d1c49596c13b5626af5073fb07323a907b5d0f54206"
+  },
+  {
+    "bytes_per_copy": 2251,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/bar_bg.png",
+      "player-bars-xiv/img/m5_normal_3.png"
+    ],
+    "sha256": "a09ecd022b4288aac19e2845903a72f17b1f337a82eb6027b3b0d0ed3c118901"
+  },
+  {
+    "bytes_per_copy": 105,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_001.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_001.png"
+    ],
+    "sha256": "a11fb4420c800cd8db25ab3578f5cd22a4fefbec8cf9d0f99d3ef8f72ffd8fe7"
+  },
+  {
+    "bytes_per_copy": 431,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_061.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_050.png"
+    ],
+    "sha256": "a186560037b1bd956192a595dff6708f9a0e658d53cffc914abdaecfed0c1e3f"
+  },
+  {
+    "bytes_per_copy": 1975,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210408.png",
+      "xiv-buff-bar/img/status/210408.png",
+      "xiv-party-list/img/status/210408.png"
+    ],
+    "sha256": "a199d9b3171a111b36f68fa6cc223a3e38dfc0308de68b32c27a4a6bdc93e8e9"
+  },
+  {
+    "bytes_per_copy": 1913,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213602.png",
+      "xiv-buff-bar/img/status/213602.png",
+      "xiv-party-list/img/status/213602.png"
+    ],
+    "sha256": "a1ba10afc482b489cb97724a8e3c452a22ecf3ce83d04f0a872e5bbc8f9444ab"
+  },
+  {
+    "bytes_per_copy": 5521,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2883.png",
+      "xiv-buff-bar/img/status/2883.png",
+      "xiv-party-list/img/status/2883.png"
+    ],
+    "sha256": "a1bf526c55be391a7c183eab7d9025f9bb24c7d4da5436c1a788305425bf5640"
+  },
+  {
+    "bytes_per_copy": 527,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_076.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_062.png"
+    ],
+    "sha256": "a26de63bc3a52f4de5a4cc1f4c23a85cd70461500012b97a9c88d1b2a9fab0ab"
+  },
+  {
+    "bytes_per_copy": 1297,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215062.png",
+      "xiv-buff-bar/img/status/215062.png",
+      "xiv-party-list/img/status/215062.png"
+    ],
+    "sha256": "a2bcfb7fbbf477f9f4e3ab16b70c7ffba65cba3e46d8efb54d307ea86ae206ac"
+  },
+  {
+    "bytes_per_copy": 149,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_009.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_007.png"
+    ],
+    "sha256": "a2c11381ddd80548bdd8ce3c018b8313d2aa9b7e2eb62a97550aacf984117bf5"
+  },
+  {
+    "bytes_per_copy": 351,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_041.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_050.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_041.png"
+    ],
+    "sha256": "a2cf70340a507a8b14f6d5801eb5357b5f39f033462deacd72f6b10f27e37fdf"
+  },
+  {
+    "bytes_per_copy": 1981,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213205.png",
+      "xiv-buff-bar/img/status/213205.png",
+      "xiv-party-list/img/status/213205.png"
+    ],
+    "sha256": "a34535c94bad83abc702e54ecf0eeec851177773c53e597fea4cd4a22a43e671"
+  },
+  {
+    "bytes_per_copy": 149,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_008.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_006.png"
+    ],
+    "sha256": "a44a4a943090363219be0df314f003cdf9f44232a6c998fa400f4837efd3cc9e"
+  },
+  {
+    "bytes_per_copy": 389,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_072.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_088.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_072.png"
+    ],
+    "sha256": "a4582a5f55e05a1c96a3d6ee28c3364ceb142bf9a7a01899036afba49e640f3f"
+  },
+  {
+    "bytes_per_copy": 1768,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212808.png",
+      "xiv-buff-bar/img/status/212808.png",
+      "xiv-party-list/img/status/212808.png"
+    ],
+    "sha256": "a47eab273a1519b133afc1591b0c71dcaeacd115f39c762ec5d7eb3287830b95"
+  },
+  {
+    "bytes_per_copy": 583,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_063.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_077.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_063.png"
+    ],
+    "sha256": "a483956eeac512b0f06458c770ac399b814459962a7bf83447783288489c445a"
+  },
+  {
+    "bytes_per_copy": 1921,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214935.png",
+      "xiv-buff-bar/img/status/214935.png",
+      "xiv-party-list/img/status/214935.png"
+    ],
+    "sha256": "a4aa6696867130c885a9823f42337036c31887a349ce5531de88a7f9693ad4cd"
+  },
+  {
+    "bytes_per_copy": 1884,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214815.png",
+      "xiv-buff-bar/img/status/214815.png",
+      "xiv-party-list/img/status/214815.png"
+    ],
+    "sha256": "a50fbf054b4790df75d74d46e1fd4e971a87f74bf57097ef0647d4b4fdba4be5"
+  },
+  {
+    "bytes_per_copy": 1722,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213319.png",
+      "xiv-buff-bar/img/status/213319.png",
+      "xiv-party-list/img/status/213319.png"
+    ],
+    "sha256": "a57b3a8e16650a4631f6025a7f2eebe3790de7ef61481e4a5347b057f2a4e2ae"
+  },
+  {
+    "bytes_per_copy": 1387,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215511.png",
+      "xiv-buff-bar/img/status/215511.png",
+      "xiv-party-list/img/status/215511.png"
+    ],
+    "sha256": "a6401ad27ea501037d3b0147e8106b42a3f3f2750efb784c51b45242827c0803"
+  },
+  {
+    "bytes_per_copy": 319,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_057.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_069.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_056.png"
+    ],
+    "sha256": "a76fbc261428394b1b49f8a3dc986963c3be67349b8491defeddec87d092e933"
+  },
+  {
+    "bytes_per_copy": 547,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_072.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_059.png"
+    ],
+    "sha256": "a7bf76bc4c44eaea28b37fed8648e8560954d9ab3ee811cfc706d87cb5108f88"
+  },
+  {
+    "bytes_per_copy": 4558,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2759.png",
+      "xiv-buff-bar/img/status/2759.png",
+      "xiv-party-list/img/status/2759.png"
+    ],
+    "sha256": "a8508a6bc723c78b95f357dec540fb9b29ed4aa1a896dfe67e015f29c2b32274"
+  },
+  {
+    "bytes_per_copy": 1629,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216203.png",
+      "xiv-buff-bar/img/status/216203.png",
+      "xiv-party-list/img/status/216203.png"
+    ],
+    "sha256": "a914041c25414399f80bb8bade6bffd3a234b4ec5ed8e88cf87d73e2dc591a60"
+  },
+  {
+    "bytes_per_copy": 395,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_074.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_074.png"
+    ],
+    "sha256": "a9277f11633298e44a69c76025af34967a9c5069f3aebdd687ce496bc1c78258"
+  },
+  {
+    "bytes_per_copy": 1805,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216722.png",
+      "xiv-buff-bar/img/status/216722.png",
+      "xiv-party-list/img/status/216722.png"
+    ],
+    "sha256": "a962411ce8ab398b5824b06b6dea148c061aa981109ceac2ea9ac5561f7453b5"
+  },
+  {
+    "bytes_per_copy": 1694,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213917.png",
+      "xiv-buff-bar/img/status/213917.png",
+      "xiv-party-list/img/status/213917.png"
+    ],
+    "sha256": "a9e0dc3521e891dc9e806f144b56b32edb2751ad4603951b6a2905f8c9c95375"
+  },
+  {
+    "bytes_per_copy": 1744,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213708.png",
+      "xiv-buff-bar/img/status/213708.png",
+      "xiv-party-list/img/status/213708.png"
+    ],
+    "sha256": "aa0a3f835bf0701d8bd8411fc3fae378f8c7401d0f015419bb10a5f580976a39"
+  },
+  {
+    "bytes_per_copy": 309,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_066.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_054.png"
+    ],
+    "sha256": "aa77fc0fb5f53ff77c7bc1023c61494179c1ae9de4c26f66f59bedc9b2b3d6e1"
+  },
+  {
+    "bytes_per_copy": 4403,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/159.png",
+      "xiv-buff-bar/img/status/159.png",
+      "xiv-party-list/img/status/159.png"
+    ],
+    "sha256": "aae537c0626967b8b065bbedcf04b34c0819c5d2312b48dd87f61d4ed5fb7e92"
+  },
+  {
+    "bytes_per_copy": 1736,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213914.png",
+      "xiv-buff-bar/img/status/213914.png",
+      "xiv-party-list/img/status/213914.png"
+    ],
+    "sha256": "ab498774527040fd722656b74892ea09e309da1d1a7146396ab0c68626c85c34"
+  },
+  {
+    "bytes_per_copy": 592,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_082.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_067.png"
+    ],
+    "sha256": "aba65fce194c3d2d73e9a002a1ffe66320c29f0e82bcedbde8f0816e76eb665c"
+  },
+  {
+    "bytes_per_copy": 522,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_070.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_057.png"
+    ],
+    "sha256": "abca0bff5a6470144ac370168e7ff41d630eed40692651ef8cf689c0f3d8261e"
+  },
+  {
+    "bytes_per_copy": 224,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_040.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_048.png"
+    ],
+    "sha256": "abd563344640ef1e4b3cc9defaf6cd01ef89b1682c94c72c074ea5290b52157f"
+  },
+  {
+    "bytes_per_copy": 1429,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215507.png",
+      "xiv-buff-bar/img/status/215507.png",
+      "xiv-party-list/img/status/215507.png"
+    ],
+    "sha256": "ac1d90470927afe59a36b0a32612c2d3bf6c687ca9eb96810451df9a26017d2b"
+  },
+  {
+    "bytes_per_copy": 1939,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212589.png",
+      "xiv-buff-bar/img/status/212589.png",
+      "xiv-party-list/img/status/212589.png"
+    ],
+    "sha256": "ad1f842387c5e6f85a94ae3ab26bcc2585596735d7d1ee5e436a26f56b505293"
+  },
+  {
+    "bytes_per_copy": 356,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_064.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_078.png"
+    ],
+    "sha256": "ada5c696b32e7e4dfa9590b34a1ccfa20729952765c463aa1809d1b6a5ad6adb"
+  },
+  {
+    "bytes_per_copy": 5735,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2520.png",
+      "xiv-buff-bar/img/status/2520.png",
+      "xiv-party-list/img/status/2520.png"
+    ],
+    "sha256": "adacb63105449953803d1eac21fa02fcb370c04e7c92c90693e09c827066c29c"
+  },
+  {
+    "bytes_per_copy": 776,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_088.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_087.png"
+    ],
+    "sha256": "ae6695112b9c4f88fa1bb8e0fc2eb0f346100696d059d7f805381fd28e1357b0"
+  },
+  {
+    "bytes_per_copy": 1974,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/220041.png",
+      "xiv-buff-bar/img/status/220041.png",
+      "xiv-party-list/img/status/220041.png"
+    ],
+    "sha256": "ae748f8a4da1c6bb1ce7f0c24d67711bd5fe30675a3e095dafaa528ef7ea249d"
+  },
+  {
+    "bytes_per_copy": 1466,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215021.png",
+      "xiv-buff-bar/img/status/215021.png",
+      "xiv-party-list/img/status/215021.png"
+    ],
+    "sha256": "aeed70ca9db8a1fc1376639630781caf2cf4b3b2c32c91acf712008b24bd90ea"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_020.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_024.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_020.png"
+    ],
+    "sha256": "af8032873d9372dfb49c95e95cbe2187a00f27c6f5094f12e23c0ccb557cce5a"
+  },
+  {
+    "bytes_per_copy": 299,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_031.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_038.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_031.png"
+    ],
+    "sha256": "afc278acdd1de717e25e2f3ca089bce2e68ebcb7ed5db616097ba2bbb10c3ffe"
+  },
+  {
+    "bytes_per_copy": 1611,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215059.png",
+      "xiv-buff-bar/img/status/215059.png",
+      "xiv-party-list/img/status/215059.png"
+    ],
+    "sha256": "affaf5a9760257926a0fe2a000a2905b78c3079efddf70dc4427aac87d8b52c1"
+  },
+  {
+    "bytes_per_copy": 4332,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/2651.png",
+      "xiv-buff-bar/img/status/2651.png",
+      "xiv-party-list/img/status/2651.png"
+    ],
+    "sha256": "b023a7f79535b74c61be8b19377231aade45fd9c7c6ed03588ddc6e7180dfcc9"
+  },
+  {
+    "bytes_per_copy": 370,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_049.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_040.png"
+    ],
+    "sha256": "b051acf157474cdd571e8733f85def2564f67351203604372a28648ddf35996d"
+  },
+  {
+    "bytes_per_copy": 358,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_042.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_051.png"
+    ],
+    "sha256": "b0be3fec079cdcae499e0d27b1a0385a4a4d2831c635b77549ef3230487d5f3b"
+  },
+  {
+    "bytes_per_copy": 1477,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216206.png",
+      "xiv-buff-bar/img/status/216206.png",
+      "xiv-party-list/img/status/216206.png"
+    ],
+    "sha256": "b223146b9fe5e5d2224abcdfbfb3398cd72da42e09c762be3996e9ab0c4bf9f8"
+  },
+  {
+    "bytes_per_copy": 402,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_078.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_095.png"
+    ],
+    "sha256": "b22a764d566b25a4eaea302ee7be67ecb570e6c9ab9b99170b5b425f8f68b8f0"
+  },
+  {
+    "bytes_per_copy": 303,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_041.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_034.png"
+    ],
+    "sha256": "b26c5e4cc3dec48e580b63ae8a08f33b6e371193a492c9213fe59bdfd6d569de"
+  },
+  {
+    "bytes_per_copy": 1944,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/BgMid.png",
+      "xiv-party-list/img/BgMid.png"
+    ],
+    "sha256": "b27793a98514fee1454b023556d1770af1fd8a10965f8635c671f947913afc54"
+  },
+  {
+    "bytes_per_copy": 156,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_009.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_010.png"
+    ],
+    "sha256": "b2a7b13e3224913d6e9b8ab5f98cfbbda405dc49fe7089dcce0152b2ec7a8cb9"
+  },
+  {
+    "bytes_per_copy": 11640,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/2883.png",
+      "xiv-status-art/img/fit/2883.png"
+    ],
+    "sha256": "b37d07d985647edfdb1a8e7c6ecdaaa7f30e302ed5609ffa722f31aa25550ff7"
+  },
+  {
+    "bytes_per_copy": 893,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215076.png",
+      "xiv-buff-bar/img/status/215076.png",
+      "xiv-party-list/img/status/215076.png"
+    ],
+    "sha256": "b404a1498c6758036133a2f615ef329030d03a4fcbcede91a9c829100613534d"
+  },
+  {
+    "bytes_per_copy": 220,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_039.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_047.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_039.png"
+    ],
+    "sha256": "b498a9e81b99f35509f4ccc435c40fea8d2255124d50fce878576df5f06b39ca"
+  },
+  {
+    "bytes_per_copy": 2055,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/219454.png",
+      "xiv-buff-bar/img/status/219454.png",
+      "xiv-party-list/img/status/219454.png"
+    ],
+    "sha256": "b6799017f134cf789e1e3eab55607b59fadaf722d94b182b9a4ed5216c925ed8"
+  },
+  {
+    "bytes_per_copy": 205,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_026.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_021.png"
+    ],
+    "sha256": "b7c707ff320b7530686e0bb8b413dc47ae3fa14614c1deeaa3169af4b1ba86f2"
+  },
+  {
+    "bytes_per_copy": 1666,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215082.png",
+      "xiv-buff-bar/img/status/215082.png",
+      "xiv-party-list/img/status/215082.png"
+    ],
+    "sha256": "b8ce74a9d390878a21d0c98be17dc74572f6d699482b6df915820b879a5947d9"
+  },
+  {
+    "bytes_per_copy": 511,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_057.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_069.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_056.png"
+    ],
+    "sha256": "b8d7eac73345995053774e7444b695a09d95bf8a781f5a76e8dee9d09206923b"
+  },
+  {
+    "bytes_per_copy": 167,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_028.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_034.png"
+    ],
+    "sha256": "b90de298a4af9db753e6ea5d919b69dd3eff2cffcc0a862cee854a2fe93187f5"
+  },
+  {
+    "bytes_per_copy": 874,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215078.png",
+      "xiv-buff-bar/img/status/215078.png",
+      "xiv-party-list/img/status/215078.png"
+    ],
+    "sha256": "b922b9ea4bf6b2d3a49291c893e2eaac4230bf1198bdd2721aa9748283fdecee"
+  },
+  {
+    "bytes_per_copy": 145,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_005.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_004.png"
+    ],
+    "sha256": "b95274b70ede6dddea325bea211cf6bc94216c5af6ee8861e5f241671f6efacc"
+  },
+  {
+    "bytes_per_copy": 1707,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214813.png",
+      "xiv-buff-bar/img/status/214813.png",
+      "xiv-party-list/img/status/214813.png"
+    ],
+    "sha256": "b989b8f8d24dd6e7e49d8f8e200cd026f7d906908c0a9d726c31f36d637ec1de"
+  },
+  {
+    "bytes_per_copy": 675,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_075.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_091.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_075.png"
+    ],
+    "sha256": "b9919f991479ef2aabd73d02b9a3129f5a93c2cfb347f05a4b61afd1d3796b3d"
+  },
+  {
+    "bytes_per_copy": 148,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_004.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_004.png"
+    ],
+    "sha256": "b9bb90c35f696b40e6d931c3a91ef5226ea0f00528b84a0b4347969177c24407"
+  },
+  {
+    "bytes_per_copy": 1633,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215004.png",
+      "xiv-buff-bar/img/status/215004.png",
+      "xiv-enemy-info/img/xiv/2.png",
+      "xiv-party-list/img/status/215004.png"
+    ],
+    "sha256": "b9d728c3079bff114de008f0fb97fc8dcd7723d23059f65d899cb5b282e58bbb"
+  },
+  {
+    "bytes_per_copy": 1793,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213220.png",
+      "xiv-buff-bar/img/status/213220.png",
+      "xiv-party-list/img/status/213220.png"
+    ],
+    "sha256": "bacf98c11b0c131b134090a2e0c6640664a891c3a6bb66a92f1dfa43276cfa5a"
+  },
+  {
+    "bytes_per_copy": 1955,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215642.png",
+      "xiv-buff-bar/img/status/215642.png",
+      "xiv-party-list/img/status/215642.png"
+    ],
+    "sha256": "bb29455f65d0518ab42de39579999fad0afd8d98013c5e686a093df6537ba9af"
+  },
+  {
+    "bytes_per_copy": 1334,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215519.png",
+      "xiv-buff-bar/img/status/215519.png",
+      "xiv-party-list/img/status/215519.png"
+    ],
+    "sha256": "bb46cb5a665e198252a87902497cd577930bcf20057c618c532164b2991adf44"
+  },
+  {
+    "bytes_per_copy": 406,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_081.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_099.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_081.png"
+    ],
+    "sha256": "bcc1c95ebcca11d3d83fc3580f1d5b4a8547d532b7892421f475ed6480d16ebf"
+  },
+  {
+    "bytes_per_copy": 279,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_039.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_032.png"
+    ],
+    "sha256": "bcd38b2c4653f4fbb4c158415885db1ba968a42a4691d113c949fe1962582eda"
+  },
+  {
+    "bytes_per_copy": 321,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_070.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_057.png"
+    ],
+    "sha256": "bd00979791286904272844c4204c3a4eff8c61ecd172d8e956353e644101a76c"
+  },
+  {
+    "bytes_per_copy": 275,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_027.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_033.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_027.png"
+    ],
+    "sha256": "bd53c41fa2f6938dc29698435b087aff75995662568b74797f2192b3fc217ff3"
+  },
+  {
+    "bytes_per_copy": 9829,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/blm.png",
+      "xiv-party-list/img/jxiv/blm.png"
+    ],
+    "sha256": "be9cc9aca16a84b5e4bf4e498c35826f27a9dab5fab3311fa3e93a252287fa7f"
+  },
+  {
+    "bytes_per_copy": 1423,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215552.png",
+      "xiv-buff-bar/img/status/215552.png",
+      "xiv-party-list/img/status/215552.png"
+    ],
+    "sha256": "bea7dda60a59bbfa72cbf145902e6445157fb6a6878a90364538f81f3a8d5957"
+  },
+  {
+    "bytes_per_copy": 1774,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212679.png",
+      "xiv-buff-bar/img/status/212679.png",
+      "xiv-party-list/img/status/212679.png"
+    ],
+    "sha256": "bea8e23410f0d6b70385b86e524fe0e1f0779eae7da6b5d129135cfb80655227"
+  },
+  {
+    "bytes_per_copy": 193,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_033.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_040.png"
+    ],
+    "sha256": "bf49336372da2c13df44f0506ad935ac09b66f7b9b6326ff85430ec7ea1ddebe"
+  },
+  {
+    "bytes_per_copy": 1198,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215555.png",
+      "xiv-buff-bar/img/status/215555.png",
+      "xiv-party-list/img/status/215555.png"
+    ],
+    "sha256": "c060a0476804a7c30ff157a127a35305bd6eeea1d8b8da128fd7986ebaef4e8a"
+  },
+  {
+    "bytes_per_copy": 256,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_024.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_029.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_024.png"
+    ],
+    "sha256": "c073c933b115604b5a8b2d357475300b0fcfefa3f4544d66d67e3e94e128d028"
+  },
+  {
+    "bytes_per_copy": 19176,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/Cursor.png",
+      "xiv-party-list/img/Cursor.png"
+    ],
+    "sha256": "c2850b0426b3608dc70d7d6de562fa89c16f5966bcd5885debd21fa6c0f38dd5"
+  },
+  {
+    "bytes_per_copy": 291,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_037.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_030.png"
+    ],
+    "sha256": "c318771751aa28e5f20e46b75413ec7419ac555e2f19e5ad7ef592e802a3d083"
+  },
+  {
+    "bytes_per_copy": 328,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_037.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_045.png"
+    ],
+    "sha256": "c398d6f7a6abc78e8110a99c1ef64dd28b622f0c034be2e7ecd1904f68bb9bdb"
+  },
+  {
+    "bytes_per_copy": 413,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_058.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_047.png"
+    ],
+    "sha256": "c3bbeabdee67e33b0dca61340a56bd08f8f8edfbf8f8abc8f1e8e5c43246d0a8"
+  },
+  {
+    "bytes_per_copy": 406,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_098.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_080.png"
+    ],
+    "sha256": "c43657b0cc225b44fcdd818ac103d9f6c6541a898ccbdd38e28ba2518fb5323d"
+  },
+  {
+    "bytes_per_copy": 155,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_005.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_006.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_005.png"
+    ],
+    "sha256": "c512ea3d8f2f14697b07e823d82813aba1f002a1a63af75ce5d44a97037be888"
+  },
+  {
+    "bytes_per_copy": 441,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_064.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_052.png"
+    ],
+    "sha256": "c55d40837a0388eafb70b09d58954b78b0ec2b8e1641299827769391819531ba"
+  },
+  {
+    "bytes_per_copy": 1199,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215085.png",
+      "xiv-buff-bar/img/status/215085.png",
+      "xiv-party-list/img/status/215085.png"
+    ],
+    "sha256": "c5b30d5a091c2180de25e7f4c81504e449f7515338751ac10dee2cb2579be9db"
+  },
+  {
+    "bytes_per_copy": 166,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_027.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_033.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_027.png"
+    ],
+    "sha256": "c5d4c9be7bd627793889ee1e4b6bdb01265d09bedfee8435bb953a2c16514a3a"
+  },
+  {
+    "bytes_per_copy": 1799,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213707.png",
+      "xiv-buff-bar/img/status/213707.png",
+      "xiv-party-list/img/status/213707.png"
+    ],
+    "sha256": "c6599d1af12c71cd732f2179da25a15cd9d3260ee3823036592ac7cb0e839c83"
+  },
+  {
+    "bytes_per_copy": 452,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_064.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_052.png"
+    ],
+    "sha256": "c6cd4c5840555a4a8bf2af17e21d28eb573c2229c6f303575c28d97d202818f2"
+  },
+  {
+    "bytes_per_copy": 353,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_047.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_039.png"
+    ],
+    "sha256": "c738195b841b8d1e9bfbc91511d6e0e88587bf3ea621b2996e30cd8d36636c9e"
+  },
+  {
+    "bytes_per_copy": 1529,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215508.png",
+      "xiv-buff-bar/img/status/215508.png",
+      "xiv-party-list/img/status/215508.png"
+    ],
+    "sha256": "c7f5ac35d9c5700ed4c1497be6e0f6097baf57b45478995de762910445be0fdb"
+  },
+  {
+    "bytes_per_copy": 1686,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/219501.png",
+      "xiv-buff-bar/img/status/219501.png",
+      "xiv-party-list/img/status/219501.png"
+    ],
+    "sha256": "c8224227d4ca5cc88e8cd997859a3521e6eceac838ac276e616f32e61934c3d0"
+  },
+  {
+    "bytes_per_copy": 633,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_071.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_086.png"
+    ],
+    "sha256": "c85ff242fb3bdee319ff6026dfa0b4d94f06d6b971ae8789147bb186ef8161f8"
+  },
+  {
+    "bytes_per_copy": 1857,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215031.png",
+      "xiv-buff-bar/img/status/215031.png",
+      "xiv-enemy-info/img/xiv/524.png",
+      "xiv-party-list/img/status/215031.png"
+    ],
+    "sha256": "c87b8c74eab53a2b4f8e3c2df329abeb23d1425af96af9189f2b5b1cc7ec5399"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_017.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_014.png"
+    ],
+    "sha256": "c8a78e39d6a9a7e446d3cb8068f973f198e6ad3ed286aba47f28958f8ca1b72e"
+  },
+  {
+    "bytes_per_copy": 1610,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/220121.png",
+      "xiv-buff-bar/img/status/220121.png",
+      "xiv-party-list/img/status/220121.png"
+    ],
+    "sha256": "c91ee646a385d1d855eeecb1413b8ae46d6b1bd525c0dc9339e3826767a4cd17"
+  },
+  {
+    "bytes_per_copy": 1891,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215553.png",
+      "xiv-buff-bar/img/status/215553.png",
+      "xiv-party-list/img/status/215553.png"
+    ],
+    "sha256": "ca21f7ab5c3aff59a9351494641bda15fed551dbc5bba10d7f25c55cde1ff633"
+  },
+  {
+    "bytes_per_copy": 445,
+    "copies": 2,
+    "paths": [
+      "xiv-party-list/img/jobs/bg.png",
+      "xiv-party-list/img/jxiv/bg.png"
+    ],
+    "sha256": "ca9c424b2a9fce9ae305746d9e25766250c9104f3127cea59ad18982ef0c42f4"
+  },
+  {
+    "bytes_per_copy": 1911,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213077.png",
+      "xiv-buff-bar/img/status/213077.png",
+      "xiv-party-list/img/status/213077.png"
+    ],
+    "sha256": "cac15b7d7ff376fed7f524a566b2f4827009af10374642de5174ca16084ca67a"
+  },
+  {
+    "bytes_per_copy": 7054,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/smn.png",
+      "xiv-party-list/img/jxiv/smn.png"
+    ],
+    "sha256": "cae300cf5196e291dcf50c1d42dcc6eb588a5d6c5948d63011788f0584fc0909"
+  },
+  {
+    "bytes_per_copy": 430,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_084.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_084.png"
+    ],
+    "sha256": "cb1a746edef90bce84b411a7fcf7088c8024e643b186db1199df326388fc44fb"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_023.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_028.png"
+    ],
+    "sha256": "cbb0db5cbd792b9bf31193e8be1339e551f54fd7b888a2c04d91ea68d901e535"
+  },
+  {
+    "bytes_per_copy": 2000,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210605.png",
+      "xiv-buff-bar/img/status/210605.png",
+      "xiv-party-list/img/status/210605.png"
+    ],
+    "sha256": "cbd33c3148a58d8a7c374854e40f28575eb89285758176d2e805e853120c642e"
+  },
+  {
+    "bytes_per_copy": 505,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_098.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_098.png"
+    ],
+    "sha256": "cc2a3e4b1bcdd3fbc61fcf90f1587da0dcbeb1a75b5f4b6013720acd2d6cde72"
+  },
+  {
+    "bytes_per_copy": 251,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_035.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_029.png"
+    ],
+    "sha256": "cd3ecfee247e10d6fdd448ba9385715062e2fe7dcdc9fea0f3252413930c56b9"
+  },
+  {
+    "bytes_per_copy": 1706,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215009.png",
+      "xiv-buff-bar/img/status/215009.png",
+      "xiv-enemy-info/img/xiv/9.png",
+      "xiv-party-list/img/status/215009.png"
+    ],
+    "sha256": "cdb90410cfdb4ceb2d7883a51e3092e4cbdc0a6b597dd11d44da61bbdfd5693c"
+  },
+  {
+    "bytes_per_copy": 629,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_070.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_085.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_070.png"
+    ],
+    "sha256": "cdc0daedfe1c82034a4d65eb33fe721ce118bd5a42a164b09bafaf451b7b8cc6"
+  },
+  {
+    "bytes_per_copy": 166,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_026.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_031.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_025.png"
+    ],
+    "sha256": "ce6fd74abfd12f7e35615c387e2e18f3d46c91ed3ec2ac273bbbcf68a96dd4ae"
+  },
+  {
+    "bytes_per_copy": 1595,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215273.png",
+      "xiv-buff-bar/img/status/215273.png",
+      "xiv-party-list/img/status/215273.png"
+    ],
+    "sha256": "cf0ead71579464536456e3fd2511de81c4ca4aad948cb2090c26ada67dab4d4d"
+  },
+  {
+    "bytes_per_copy": 1890,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213312.png",
+      "xiv-buff-bar/img/status/213312.png",
+      "xiv-party-list/img/status/213312.png"
+    ],
+    "sha256": "cf79345eb5e5497b830e80343572285b978de70a2be345e72691780fb3acedb3"
+  },
+  {
+    "bytes_per_copy": 1799,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212696.png",
+      "xiv-buff-bar/img/status/212696.png",
+      "xiv-party-list/img/status/212696.png"
+    ],
+    "sha256": "cfa206ad85038c66c2fd420bff753ff5f0aaa9e1d87681942f6113dac6e2d206"
+  },
+  {
+    "bytes_per_copy": 385,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_087.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_071.png"
+    ],
+    "sha256": "cfb58f14beb9da70f569e6a901ca1dda593cd1825a37f0b1e0c403e2fa492f36"
+  },
+  {
+    "bytes_per_copy": 265,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_047.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_057.png"
+    ],
+    "sha256": "cffb97f23d6f8af28d7c9fca3f1d85c7e8e093322dee7ba20e60fb3aa3662a12"
+  },
+  {
+    "bytes_per_copy": 327,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_044.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_036.png"
+    ],
+    "sha256": "d0b7b25313924e9a3222b14f8a99e99913da4c1ed45dc6c147472706c612a737"
+  },
+  {
+    "bytes_per_copy": 1861,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214906.png",
+      "xiv-buff-bar/img/status/214906.png",
+      "xiv-party-list/img/status/214906.png"
+    ],
+    "sha256": "d0ddde1342baa0797ead6b912fa361e29b19baa189270754500ecc3cd44a135e"
+  },
+  {
+    "bytes_per_copy": 1895,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212638.png",
+      "xiv-buff-bar/img/status/212638.png",
+      "xiv-party-list/img/status/212638.png"
+    ],
+    "sha256": "d1344fbf9e518034b58e40636bfbed168eb9e06776baed3d7ab8785df0dda886"
+  },
+  {
+    "bytes_per_copy": 16852,
+    "copies": 2,
+    "paths": [
+      "xiv-party-list/img/jobs/highlight.png",
+      "xiv-party-list/img/jxiv/highlight.png"
+    ],
+    "sha256": "d18507577ad1798aa96b900b427bb54bd824af39b9029a7bb74619329e8278c4"
+  },
+  {
+    "bytes_per_copy": 2739,
+    "copies": 2,
+    "paths": [
+      "xiv-aggro/img/BgTop.png",
+      "xiv-party-list/img/BgTop.png"
+    ],
+    "sha256": "d2480caba0bd7a11dfeb1348e29862061cefd51e066f660498e28cbaa06d0c7a"
+  },
+  {
+    "bytes_per_copy": 214,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_038.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_046.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_037.png"
+    ],
+    "sha256": "d31472023f5c2cfc67bfafc4f06d582f70f536bbf68c7e661642ef84be546181"
+  },
+  {
+    "bytes_per_copy": 1591,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213905.png",
+      "xiv-buff-bar/img/status/213905.png",
+      "xiv-party-list/img/status/213905.png"
+    ],
+    "sha256": "d3a60d2f066fbbe6843e08bdbd2f639aaf41d418e88ea65f58f475eb4bce6d26"
+  },
+  {
+    "bytes_per_copy": 10192,
+    "copies": 2,
+    "paths": [
+      "xiv-party-list/img/jobs/frame.png",
+      "xiv-party-list/img/jxiv/frame.png"
+    ],
+    "sha256": "d452bb611cbbb198daa6caf475748da6933c847e6807ea8d10c22923b413b06b"
+  },
+  {
+    "bytes_per_copy": 250,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_044.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_044.png"
+    ],
+    "sha256": "d4fa2c7094d38ca4aad70398d964a59aa3a0689fa95920aeef7eff575f1c0547"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_019.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_022.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_018.png"
+    ],
+    "sha256": "d5e4cfd951c4cde4030481c00324a2942f447aad2aefb85953b8372328aa9def"
+  },
+  {
+    "bytes_per_copy": 290,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_030.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_036.png"
+    ],
+    "sha256": "d60abe3db2d6996404433b455874f4707bb6a6dd1f578933d6003e1d353a1af2"
+  },
+  {
+    "bytes_per_copy": 1846,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215982.png",
+      "xiv-buff-bar/img/status/215982.png",
+      "xiv-party-list/img/status/215982.png"
+    ],
+    "sha256": "d62821f1497fa75ba78c8487fb83c013ef1c036120df0a7a5284934faf6830be"
+  },
+  {
+    "bytes_per_copy": 1884,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214865.png",
+      "xiv-buff-bar/img/status/214865.png",
+      "xiv-party-list/img/status/214865.png"
+    ],
+    "sha256": "d7411916f435f2cb524f75044819c4cc15155c45beec341ef080b385b1bd6939"
+  },
+  {
+    "bytes_per_copy": 159,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_022.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_027.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_022.png"
+    ],
+    "sha256": "d786c925da6aa1d852e0391a01cde11f6f501c69ff9ac2d3afee8e21f7dd2f91"
+  },
+  {
+    "bytes_per_copy": 1886,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/219681.png",
+      "xiv-buff-bar/img/status/219681.png",
+      "xiv-party-list/img/status/219681.png"
+    ],
+    "sha256": "d829213452e3ef6311ef384993ade72ac30c58a4f369264a728171b0533d98f8"
+  },
+  {
+    "bytes_per_copy": 2073,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214840.png",
+      "xiv-buff-bar/img/status/214840.png",
+      "xiv-party-list/img/status/214840.png"
+    ],
+    "sha256": "d8347b719eccc04085e904ac1ffe946a4a9318b88e260972c98b19f61d3119d6"
+  },
+  {
+    "bytes_per_copy": 390,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_073.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_089.png"
+    ],
+    "sha256": "d8b130dd53a957ddbd710b54772b5b2b9eab912f6385bc076189c501cce0ec15"
+  },
+  {
+    "bytes_per_copy": 4391,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/617.png",
+      "xiv-buff-bar/img/status/617.png",
+      "xiv-party-list/img/status/617.png"
+    ],
+    "sha256": "d8b6b22cf02356c2a79963b7a5c6da7ebbe8967ee88888fd628dbbdfae66d1ee"
+  },
+  {
+    "bytes_per_copy": 1912,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212556.png",
+      "xiv-buff-bar/img/status/212556.png",
+      "xiv-party-list/img/status/212556.png"
+    ],
+    "sha256": "d8dd3a7ab3595006a95f5b7ab35f019c2a3201042f2f966e4665945301e52d52"
+  },
+  {
+    "bytes_per_copy": 365,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_081.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_066.png"
+    ],
+    "sha256": "d9372411938e4cb2374883e96ac2ec301c4741fef626ba301547c0d32ad7272a"
+  },
+  {
+    "bytes_per_copy": 5846,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/rdm.png",
+      "xiv-party-list/img/jxiv/rdm.png"
+    ],
+    "sha256": "da2a64b74ae748e17347d40701ad95aae74e6de7700bf104bfdf308ddcc6956d"
+  },
+  {
+    "bytes_per_copy": 1864,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210152.png",
+      "xiv-buff-bar/img/status/210152.png",
+      "xiv-party-list/img/status/210152.png"
+    ],
+    "sha256": "db103decb6a0648be08fd19dcf6bd7b19d19804aafa154b73ce8f55ffe26440c"
+  },
+  {
+    "bytes_per_copy": 821,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_094.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_094.png"
+    ],
+    "sha256": "db2ec19dc9f3d48b2c3b57e7ad282d2985c089569bff2bd760ede6d011e90490"
+  },
+  {
+    "bytes_per_copy": 1568,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212629.png",
+      "xiv-buff-bar/img/status/212629.png",
+      "xiv-party-list/img/status/212629.png"
+    ],
+    "sha256": "dba9e77f495f7ea5ffd35f4615bba5587d52354e2d0bbe59e0c4f126c51eac6c"
+  },
+  {
+    "bytes_per_copy": 1627,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213306.png",
+      "xiv-buff-bar/img/status/213306.png",
+      "xiv-party-list/img/status/213306.png"
+    ],
+    "sha256": "dbdbc260f83c6efbb1f511d82f6c20e11582b23414efaf112d93c6a1ad5ffa34"
+  },
+  {
+    "bytes_per_copy": 6251,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/drg.png",
+      "xiv-party-list/img/jxiv/drg.png"
+    ],
+    "sha256": "dc5eb580d6726ff0d6ef49adba8702d5e41dbdf2f1f636ee5963f9051ac61015"
+  },
+  {
+    "bytes_per_copy": 1795,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214861.png",
+      "xiv-buff-bar/img/status/214861.png",
+      "xiv-party-list/img/status/214861.png"
+    ],
+    "sha256": "ddaa1f6ae0467b1910d31cd5c4a9af6f1801c97d72f198abf65cedc21f8a6426"
+  },
+  {
+    "bytes_per_copy": 474,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_093.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_093.png"
+    ],
+    "sha256": "ddeb0640ca48eafb89ce861b42c666c2f165db6addf96e5eb208f947a6b2cebb"
+  },
+  {
+    "bytes_per_copy": 276,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_028.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_034.png"
+    ],
+    "sha256": "dfae7ae1445d265010b46a852f762587a73f48b85f2b4f11f4e8039e57f9e29b"
+  },
+  {
+    "bytes_per_copy": 8177,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/thf.png",
+      "xiv-party-list/img/jxiv/thf.png"
+    ],
+    "sha256": "dfde6a33d8b923799ac46a22ad9549813fe2bf180e968167b9cf3f122c7c9ecf"
+  },
+  {
+    "bytes_per_copy": 227,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_032.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_026.png"
+    ],
+    "sha256": "e01da437b3c4e10f43e4d93e82c057eb921210fba2af9423ee8749a53a71256f"
+  },
+  {
+    "bytes_per_copy": 388,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_052.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_042.png"
+    ],
+    "sha256": "e0220d48cb2b9aba475ff15ca12142725773da9fdade7b0974f02393b405ffe0"
+  },
+  {
+    "bytes_per_copy": 681,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_076.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_092.png"
+    ],
+    "sha256": "e0e0e5aafa17e4eaac084adbc14689d9a7de3d69c6c3a176bebb71e98a1b9104"
+  },
+  {
+    "bytes_per_copy": 658,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_093.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_076.png"
+    ],
+    "sha256": "e0e5d17a4a1d1b8b2f695f41036094824a8476fccd3ea63d69b4614a4ae648ae"
+  },
+  {
+    "bytes_per_copy": 6872,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/sch.png",
+      "xiv-party-list/img/jxiv/sch.png"
+    ],
+    "sha256": "e22f49fb82736145fcf3e6c29836d6dfef164634b8f4f3afe4dabb094a398e8c"
+  },
+  {
+    "bytes_per_copy": 148,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_006.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_005.png"
+    ],
+    "sha256": "e280593355bc6f3b1aa209af3391c8ac4d66793ad4bda3733a65951f0b442e8c"
+  },
+  {
+    "bytes_per_copy": 600,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_066.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_080.png"
+    ],
+    "sha256": "e288932d79b596790abeacafcded472c63b1c9eac550dda9f0e071b208d7ad0b"
+  },
+  {
+    "bytes_per_copy": 404,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_079.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_079.png"
+    ],
+    "sha256": "e348a969171d9bf09f48d5bc1150a693f6d2159703a8f5d01c36a8b550080830"
+  },
+  {
+    "bytes_per_copy": 1716,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210607.png",
+      "xiv-buff-bar/img/status/210607.png",
+      "xiv-party-list/img/status/210607.png"
+    ],
+    "sha256": "e37be3a6ed437df80d0b6a641365f8ac13a8f4b0fc06f3444f79fad8ac41632f"
+  },
+  {
+    "bytes_per_copy": 1815,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215057.png",
+      "xiv-buff-bar/img/status/215057.png",
+      "xiv-party-list/img/status/215057.png"
+    ],
+    "sha256": "e388b3102b1d08be1447112d322e0856733966ae2f59c672f5974c97d6061623"
+  },
+  {
+    "bytes_per_copy": 313,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_043.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_035.png"
+    ],
+    "sha256": "e42fa87c67eecb844c715cd16fa977d199493fec65b74401482c1e6d6cb25c3d"
+  },
+  {
+    "bytes_per_copy": 1665,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213532.png",
+      "xiv-buff-bar/img/status/213532.png",
+      "xiv-party-list/img/status/213532.png"
+    ],
+    "sha256": "e4616a831354a4c7d4db42bc0148405cc510b08e2a4c75f28748a72d6ffe6a4a"
+  },
+  {
+    "bytes_per_copy": 1884,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214817.png",
+      "xiv-buff-bar/img/status/214817.png",
+      "xiv-party-list/img/status/214817.png"
+    ],
+    "sha256": "e54b64876e18711fe2d94da9fdb6de1d2310274050a37dd362467c6a7b81c256"
+  },
+  {
+    "bytes_per_copy": 7173,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/drk.png",
+      "xiv-party-list/img/jxiv/drk.png"
+    ],
+    "sha256": "e5b295a18512a7dc9c0e31a4340cc51468ad8e12c05ae6742021f295e1abe2b3"
+  },
+  {
+    "bytes_per_copy": 359,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_065.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_079.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_065.png"
+    ],
+    "sha256": "e6ddc68a9c531b0d601400b556318eb10a22d6dd6a7f75bfe8b9006feafed8d7"
+  },
+  {
+    "bytes_per_copy": 177,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_017.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_014.png"
+    ],
+    "sha256": "e71b54b04536ce795acdbacd7bd84083dafa2b81be948d9f7e2f55440d6808b5"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_026.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_021.png"
+    ],
+    "sha256": "e75c418bab97ea74db5e2c4eb82400ab1158f99787ccc61b0ec956e1ad07d052"
+  },
+  {
+    "bytes_per_copy": 1618,
+    "copies": 2,
+    "paths": [
+      "target-bar-xiv/img/status/1702.png",
+      "xiv-enemy-info/img/xiv/2465.png"
+    ],
+    "sha256": "e7dbc17cd13270d90478576705662496d0b59c1cceeda8eef4c6dce58d17e0fb"
+  },
+  {
+    "bytes_per_copy": 247,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_043.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_053.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_043.png"
+    ],
+    "sha256": "e803e117b1afb083c631719fb59f5e467dd264ed6e662f5770fa2cdc6d94e97f"
+  },
+  {
+    "bytes_per_copy": 2024,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213728.png",
+      "xiv-buff-bar/img/status/213728.png",
+      "xiv-party-list/img/status/213728.png"
+    ],
+    "sha256": "e87f706b9afb025c0e3d4ba406f8616d6ff6cbbbd2e44454d4264386a4c4a362"
+  },
+  {
+    "bytes_per_copy": 189,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_011.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_013.png"
+    ],
+    "sha256": "e8a89f1175164a66ecc5dd4c060d96a48a1a53391f35da6287cc50293177bc9e"
+  },
+  {
+    "bytes_per_copy": 5682,
+    "copies": 2,
+    "paths": [
+      "xiv-party-list/img/jxiv/mon.png",
+      "xiv-party-list/img/jxiv/spc.png"
+    ],
+    "sha256": "e8b5d91bc3c03566e1c5040cf0fe36159dc61ee922486995431d3bb53683f3b2"
+  },
+  {
+    "bytes_per_copy": 9936,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/sam.png",
+      "xiv-party-list/img/jxiv/sam.png"
+    ],
+    "sha256": "e95e26d5812bc637abde030cfbba9f161c44c0489e9bacb8e5989cf1a97b17e9"
+  },
+  {
+    "bytes_per_copy": 259,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_025.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_030.png"
+    ],
+    "sha256": "e97dd2cbd01de44178a47c89d1b11352d60d66d1a9979ccf4cb690a745668cd3"
+  },
+  {
+    "bytes_per_copy": 415,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_050.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_061.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_050.png"
+    ],
+    "sha256": "e9b208422c65a93592dc9e7306aeb80eb8c3e56348d869fce19ef03fb11f8eae"
+  },
+  {
+    "bytes_per_copy": 1526,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215033.png",
+      "xiv-buff-bar/img/status/215033.png",
+      "xiv-enemy-info/img/xiv/521.png",
+      "xiv-party-list/img/status/215033.png"
+    ],
+    "sha256": "e9d00f4a231fe2fa89ce2305035a2b91f424ad4b9f3cd59f99a305101ad212cf"
+  },
+  {
+    "bytes_per_copy": 188,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_031.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_038.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_031.png"
+    ],
+    "sha256": "e9f248fe325f63d0168055f4966c50815762befc5e537b6c4544f2a6abb10ba3"
+  },
+  {
+    "bytes_per_copy": 153,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_004.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_004.png"
+    ],
+    "sha256": "ea1d3bee0b8daf427b3be73ae05c938e4ee0b1fc80241390c0d9ecabe8d9d8d4"
+  },
+  {
+    "bytes_per_copy": 141,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_003.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_002.png"
+    ],
+    "sha256": "eadb9b6363ce825deb58caef1379784b90e0d052b54ebe6d3443cbb339621487"
+  },
+  {
+    "bytes_per_copy": 240,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_026.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_021.png"
+    ],
+    "sha256": "eb1b6be522323d99e89a87c123e45726fa49e4d5db1eb7ac7674e15879d66358"
+  },
+  {
+    "bytes_per_copy": 401,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_093.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_076.png"
+    ],
+    "sha256": "eb64d35a64a1cd727ccd3ef2dab3db6f7328275b0b46cd22c87f41a7b660cc64"
+  },
+  {
+    "bytes_per_copy": 334,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_060.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_073.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_060.png"
+    ],
+    "sha256": "ebbac58691d97b6280c0b9567e8cf94e7c7c2f5c595ed3eff1802eda361f388e"
+  },
+  {
+    "bytes_per_copy": 342,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_075.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_061.png"
+    ],
+    "sha256": "ecb19c2370d0e5bb604e8c0c494c4d194529d7363436fc8c6f1f3745381a5518"
+  },
+  {
+    "bytes_per_copy": 1828,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213204.png",
+      "xiv-buff-bar/img/status/213204.png",
+      "xiv-party-list/img/status/213204.png"
+    ],
+    "sha256": "ed6421d802e2c5d313910128fa707b37908fe146eeb448dcf1101b710e1044c0"
+  },
+  {
+    "bytes_per_copy": 1719,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212526.png",
+      "xiv-buff-bar/img/status/212526.png",
+      "xiv-party-list/img/status/212526.png"
+    ],
+    "sha256": "ed81b159b7356870922f4fe6fe452d7d6ac2df288c0900a86ac91d7d7d64b267"
+  },
+  {
+    "bytes_per_copy": 1659,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215868.png",
+      "xiv-buff-bar/img/status/215868.png",
+      "xiv-party-list/img/status/215868.png"
+    ],
+    "sha256": "edc9766055fae91d36ee9f0e47f93c699d87084fba01ebc6c88c5e6f429bd19f"
+  },
+  {
+    "bytes_per_copy": 1338,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215025.png",
+      "xiv-buff-bar/img/status/215025.png",
+      "xiv-party-list/img/status/215025.png"
+    ],
+    "sha256": "ede87de68c44c548e64a7a36f4d9bd5a017c74247d639e912eea04ac9d0cf491"
+  },
+  {
+    "bytes_per_copy": 1445,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/215054.png",
+      "xiv-buff-bar/img/status/215054.png",
+      "xiv-party-list/img/status/215054.png"
+    ],
+    "sha256": "edffe132dae8fb6391eca0e91f78e30b29f0813e2de18fd25ebac8fb7bf7f3ad"
+  },
+  {
+    "bytes_per_copy": 1910,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214883.png",
+      "xiv-buff-bar/img/status/214883.png",
+      "xiv-party-list/img/status/214883.png"
+    ],
+    "sha256": "ee3083d2763ed278c3bf942e3a0d13864e588e9d5530ae500976808ab82c97b1"
+  },
+  {
+    "bytes_per_copy": 1802,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214982.png",
+      "xiv-buff-bar/img/status/214982.png",
+      "xiv-party-list/img/status/214982.png"
+    ],
+    "sha256": "ee45400a1032351ebbf36a9f31789290495137ac06d5538eaaae07d91c0f569c"
+  },
+  {
+    "bytes_per_copy": 185,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_037.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_030.png"
+    ],
+    "sha256": "efa1fc91d378b198880ccc1401ea7c87ab359cbaf30506e760f0dc751b297068"
+  },
+  {
+    "bytes_per_copy": 157,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_011.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_009.png"
+    ],
+    "sha256": "efd7894c3e36487611741a3b0560fb9adb45b3a8bebe5bfa2ae67f71d5f02209"
+  },
+  {
+    "bytes_per_copy": 1933,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/214909.png",
+      "xiv-buff-bar/img/status/214909.png",
+      "xiv-party-list/img/status/214909.png"
+    ],
+    "sha256": "f0610de2105e5097ad0929adc24848228095b50b0e2775ca0db6b0cac902ea26"
+  },
+  {
+    "bytes_per_copy": 203,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_043.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_035.png"
+    ],
+    "sha256": "f06d81887340cae315a84a6039fc9cd74f514ee69e130da68bbeee6fd57bcad1"
+  },
+  {
+    "bytes_per_copy": 1825,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213713.png",
+      "xiv-buff-bar/img/status/213713.png",
+      "xiv-party-list/img/status/213713.png"
+    ],
+    "sha256": "f132b15b8816098dbfe677379d124d2fe7c63c65d7a4a410a12740ef6e96ac44"
+  },
+  {
+    "bytes_per_copy": 1432,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/210405.png",
+      "xiv-buff-bar/img/status/210405.png",
+      "xiv-party-list/img/status/210405.png"
+    ],
+    "sha256": "f1415ea9dee941c32584af693281688fcb993f0db1198406e6a681b407083f71"
+  },
+  {
+    "bytes_per_copy": 8014,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/geo.png",
+      "xiv-party-list/img/jxiv/geo.png"
+    ],
+    "sha256": "f152a3ee21a73b237a761d55f085697b5ed39f4c929e30d813d326b1a72690d1"
+  },
+  {
+    "bytes_per_copy": 1903,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213245.png",
+      "xiv-buff-bar/img/status/213245.png",
+      "xiv-party-list/img/status/213245.png"
+    ],
+    "sha256": "f1853a00fc1f0ebb607ceae19893170e838a3dac1b27ca82ca9b84cf77b12f4d"
+  },
+  {
+    "bytes_per_copy": 135,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_003.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_002.png"
+    ],
+    "sha256": "f2664d95ae19713f1df60cac6c3a63425a98d8c486b881222ff11eb42f6544ae"
+  },
+  {
+    "bytes_per_copy": 1673,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215029.png",
+      "xiv-buff-bar/img/status/215029.png",
+      "xiv-enemy-info/img/xiv/525.png",
+      "xiv-party-list/img/status/215029.png"
+    ],
+    "sha256": "f3444b9569160c42f8b71bed59db4eb47989a120008d8a1ae73513a273562f9e"
+  },
+  {
+    "bytes_per_copy": 1552,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215013.png",
+      "xiv-buff-bar/img/status/215013.png",
+      "xiv-enemy-info/img/xiv/3.png",
+      "xiv-party-list/img/status/215013.png"
+    ],
+    "sha256": "f37dd6cd6723ff747d9e3c692c3b9151fd9dd8d5ab3cc55cd9a517d126f098c2"
+  },
+  {
+    "bytes_per_copy": 1798,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/217147.png",
+      "xiv-buff-bar/img/status/217147.png",
+      "xiv-party-list/img/status/217147.png"
+    ],
+    "sha256": "f47b80149b7b966eab26c0e93dc4d50523b21a9a7e003ae8eacfcccfd8bfcf78"
+  },
+  {
+    "bytes_per_copy": 2038,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213409.png",
+      "xiv-buff-bar/img/status/213409.png",
+      "xiv-party-list/img/status/213409.png"
+    ],
+    "sha256": "f4cffa399d90e018644abee747a2ca03d835022c026b5918747905989352982a"
+  },
+  {
+    "bytes_per_copy": 1718,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213227.png",
+      "xiv-buff-bar/img/status/213227.png",
+      "xiv-party-list/img/status/213227.png"
+    ],
+    "sha256": "f53910b946a295795cb7c9c5551e7087ad80924da0a376a42ab88310d0fa60d1"
+  },
+  {
+    "bytes_per_copy": 461,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_067.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_055.png"
+    ],
+    "sha256": "f53c3e06b6cb1818edd4919f5d22682e6fde4406df1ce2d4fbb0733eef9f99a9"
+  },
+  {
+    "bytes_per_copy": 1882,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212828.png",
+      "xiv-buff-bar/img/status/212828.png",
+      "xiv-party-list/img/status/212828.png"
+    ],
+    "sha256": "f55df793113b081cb37c2f8d43730f8f530ace1b97c24b57c1293679a2a5ad6e"
+  },
+  {
+    "bytes_per_copy": 12099,
+    "copies": 2,
+    "paths": [
+      "xiv-status-art/img/fill/2520.png",
+      "xiv-status-art/img/fit/2520.png"
+    ],
+    "sha256": "f58fc9a83311807c83e491e36fc652914b72237468a6107be19656446ed05ca9"
+  },
+  {
+    "bytes_per_copy": 379,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_050.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_041.png"
+    ],
+    "sha256": "f5cbf07a4a37329a066f44ec572aabbe08ff848257cdb32f79e2a403d1505abf"
+  },
+  {
+    "bytes_per_copy": 8601,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/rng.png",
+      "xiv-party-list/img/jxiv/rng.png"
+    ],
+    "sha256": "f646752758edaeef9ae5cb6a69308fa24c0edabbe12e0d0cc329a808c35d938a"
+  },
+  {
+    "bytes_per_copy": 7379,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/nin.png",
+      "xiv-party-list/img/jxiv/nin.png"
+    ],
+    "sha256": "f700a83a60915d97864a0967d773eb077d3724269a825e469deaae4dce5b471f"
+  },
+  {
+    "bytes_per_copy": 1558,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216214.png",
+      "xiv-buff-bar/img/status/216214.png",
+      "xiv-party-list/img/status/216214.png"
+    ],
+    "sha256": "f759677c8e690594712517fc5f400b1d1e6f1463c33b465dbf4f583468e766cc"
+  },
+  {
+    "bytes_per_copy": 371,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_046.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_056.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_046.png"
+    ],
+    "sha256": "f80a899e3e459695dda4df705ef8164cfa48b8667fe7a0936ee1a1caaf5e7e94"
+  },
+  {
+    "bytes_per_copy": 155,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_006.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_007.png"
+    ],
+    "sha256": "f8505c47cd41c03755d0c1daba353fc641fb4927d49acf942600df92aef833ab"
+  },
+  {
+    "bytes_per_copy": 285,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_050.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_061.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_050.png"
+    ],
+    "sha256": "f86490c317e2b73ad1b75573f590b6fdcdbde2a9d78e097ee858635afea9518d"
+  },
+  {
+    "bytes_per_copy": 450,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_066.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_054.png"
+    ],
+    "sha256": "f89b64aa1ac9d855c67fa2a8617f61c4f32a2f4f2b7d82c118239cdff116aa27"
+  },
+  {
+    "bytes_per_copy": 1436,
+    "copies": 4,
+    "paths": [
+      "target-bar-xiv/img/status/215516.png",
+      "xiv-buff-bar/img/status/215516.png",
+      "xiv-enemy-info/img/xiv/66.png",
+      "xiv-party-list/img/status/215516.png"
+    ],
+    "sha256": "f8b15bd8e0af916a0d92b5c9b649bc5307e5482e00aed69f111b0afba695300d"
+  },
+  {
+    "bytes_per_copy": 342,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_hp_049.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_040.png"
+    ],
+    "sha256": "f93efdc8ae505e0b7e21ea2b3377c15bc41a09a15d134c28f3cf7e6d5a8a7c2f"
+  },
+  {
+    "bytes_per_copy": 366,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_045.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_054.png"
+    ],
+    "sha256": "f97b6cf61f54faff09a8e2df33d3831870d9e9c18679fd982bfaa3077b54ca32"
+  },
+  {
+    "bytes_per_copy": 1876,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/216623.png",
+      "xiv-buff-bar/img/status/216623.png",
+      "xiv-party-list/img/status/216623.png"
+    ],
+    "sha256": "f9851baf120f52fae4fe8b38324f50a75aba3a35be5d05cea7990517d44b5658"
+  },
+  {
+    "bytes_per_copy": 167,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_mp_032.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_026.png"
+    ],
+    "sha256": "facecf83088a2e44fa42e6f39797074395c69ef09b57ead34e40fc1f5d15dbb7"
+  },
+  {
+    "bytes_per_copy": 1544,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213506.png",
+      "xiv-buff-bar/img/status/213506.png",
+      "xiv-party-list/img/status/213506.png"
+    ],
+    "sha256": "fafdefb9ff91852af971717f154b7ee60c7a8a94a2c4350b5949d687d181b711"
+  },
+  {
+    "bytes_per_copy": 388,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_048.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_059.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_048.png"
+    ],
+    "sha256": "fb25d02712e57a7aaae5a39f215449c8a75b6749dac549c3dfd40a36c0acb065"
+  },
+  {
+    "bytes_per_copy": 314,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_034.png",
+      "player-bars-xiv/img/m5_fills/compact_hp_041.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_034.png"
+    ],
+    "sha256": "fb5b503c02f5dc81989d08755a03fb3fa6f7082b785c7eef2e6f8c52addee8fd"
+  },
+  {
+    "bytes_per_copy": 1828,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213255.png",
+      "xiv-buff-bar/img/status/213255.png",
+      "xiv-party-list/img/status/213255.png"
+    ],
+    "sha256": "fba792a9bd1fd24eb35257149b49b2aa8b7b23f400631c91c25fcc56798b9f9c"
+  },
+  {
+    "bytes_per_copy": 1830,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212903.png",
+      "xiv-buff-bar/img/status/212903.png",
+      "xiv-party-list/img/status/212903.png"
+    ],
+    "sha256": "fbc4a91a44623dc5fd1adb01742502def3e26c93d82656fea74a78d49d4780eb"
+  },
+  {
+    "bytes_per_copy": 4623,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/9641.png",
+      "xiv-buff-bar/img/status/9641.png",
+      "xiv-party-list/img/status/9641.png"
+    ],
+    "sha256": "fbc8c0f83707e770ce60ae11f6df091852eabdb0b8ec970b5ce66c598775cb00"
+  },
+  {
+    "bytes_per_copy": 499,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_096.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_096.png"
+    ],
+    "sha256": "fbfa7b99dc3b71f24f67d70b495b03c0b1a93a0d8b7ca867a50bfebcf2f4d115"
+  },
+  {
+    "bytes_per_copy": 383,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_071.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_086.png"
+    ],
+    "sha256": "fca6effa4a8f02fb33aa967d7a9d381b1aa4b3bfdd71048b7a943eda0dad61b0"
+  },
+  {
+    "bytes_per_copy": 158,
+    "copies": 3,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_015.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_018.png",
+      "player-bars-xiv/img/m5_fills/normal_mp_015.png"
+    ],
+    "sha256": "fcb7fedac9423108e62e9a370204d4d64bef6c6176b0e53a4e87d8f5b075f367"
+  },
+  {
+    "bytes_per_copy": 714,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/hp_079.png",
+      "player-bars-xiv/img/m5_fills/normal_hp_079.png"
+    ],
+    "sha256": "fd8463d3e9e2ff493f3e5421d4247116a701deaa6101763fa6abef2aef27351b"
+  },
+  {
+    "bytes_per_copy": 7087,
+    "copies": 2,
+    "paths": [
+      "xiv-parser/img/jobs/mnk.png",
+      "xiv-party-list/img/jxiv/mnk.png"
+    ],
+    "sha256": "fe1e0a33df8829936fcbbd80bf83cc60736e46e6f00306028b5691866917834d"
+  },
+  {
+    "bytes_per_copy": 1945,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/213202.png",
+      "xiv-buff-bar/img/status/213202.png",
+      "xiv-party-list/img/status/213202.png"
+    ],
+    "sha256": "fe29fd82e78a9fd1ec4b3a337257ae4f763eeadae0c6a247f2531a7069ba1ee9"
+  },
+  {
+    "bytes_per_copy": 1675,
+    "copies": 3,
+    "paths": [
+      "target-bar-xiv/img/status/212605.png",
+      "xiv-buff-bar/img/status/212605.png",
+      "xiv-party-list/img/status/212605.png"
+    ],
+    "sha256": "fe67f3a457432dcaefbe6628ac4a247339312a7403c02a9bb3296252da426f00"
+  },
+  {
+    "bytes_per_copy": 673,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_099.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_081.png"
+    ],
+    "sha256": "fe6bd8cf063927b197673333ed46abba00c896603692e30c9f1e458ad7651d5f"
+  },
+  {
+    "bytes_per_copy": 337,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/fills/mp_061.png",
+      "player-bars-xiv/img/m5_fills/compact_mp_074.png"
+    ],
+    "sha256": "fe712450165aca01528497b0ff13b2e48d90da89e40401fddee8f0ad829a9828"
+  },
+  {
+    "bytes_per_copy": 340,
+    "copies": 2,
+    "paths": [
+      "player-bars-xiv/img/m5_fills/compact_tp_046.png",
+      "player-bars-xiv/img/m5_fills/normal_tp_037.png"
+    ],
+    "sha256": "fed0c87e6bde2c7d71a4c7fee659ec984c429bf15b6b5ef375f1af324b681dfa"
+  }
+]

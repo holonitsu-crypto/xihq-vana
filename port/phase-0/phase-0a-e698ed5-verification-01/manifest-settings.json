@@ -1,0 +1,1292 @@
+{
+  "focus-target-xiv": {
+    "last_x": {
+      "default": 0,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "Last-target X offset",
+      "max": 1200,
+      "min": -1200,
+      "step": 4,
+      "type": "int"
+    },
+    "last_y": {
+      "default": 0,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "Last-target Y offset",
+      "max": 800,
+      "min": -800,
+      "step": 4,
+      "type": "int"
+    },
+    "offset_x": {
+      "default": 0,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "Focus X offset",
+      "max": 1200,
+      "min": -1200,
+      "step": 4,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 0,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "Focus Y offset",
+      "max": 800,
+      "min": -800,
+      "step": 4,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "label": "Focus and Last Target XIV",
+      "type": "bool"
+    },
+    "scale": {
+      "default": 100,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "Own scale (%)",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    },
+    "show_focus": {
+      "default": true,
+      "help": "The Focus readout. Set the focus with //xft focus, /focustarget <pN> or the party menu's Focus entry.",
+      "label": "Show Focus Target",
+      "type": "bool"
+    },
+    "show_last": {
+      "default": true,
+      "help": "The Last-target readout: the target you had before the current one.",
+      "label": "Show Last Target",
+      "type": "bool"
+    },
+    "width": {
+      "default": 300,
+      "label": "Bar Width",
+      "max": 600,
+      "min": 160,
+      "step": 20,
+      "type": "int"
+    }
+  },
+  "hotbars-xiv": {
+    "bars": {
+      "default": 3,
+      "help": "How many bars to show.",
+      "label": "Bars",
+      "max": 3,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "gap": {
+      "default": 4,
+      "label": "Slot Gap",
+      "max": 16,
+      "min": 0,
+      "step": 1,
+      "type": "int"
+    },
+    "hide_stock": {
+      "default": true,
+      "help": "Hides the game's macro palette once the hotbars have at least one macro. An empty fork leaves the stock palette visible. Its Ctrl and Alt keys still run macros unless a bar uses them.",
+      "label": "Hide Stock Macro Bar",
+      "type": "bool"
+    },
+    "on": {
+      "default": false,
+      "help": "Shows the FFXIV-style hotbars in an edge window and binds their keys. //hbx opens the manager.",
+      "label": "Hotbars XIV",
+      "type": "bool"
+    },
+    "show_keys": {
+      "default": true,
+      "help": "Show each slot's hotkey in its corner.",
+      "label": "Show Key Hints",
+      "type": "bool"
+    },
+    "size": {
+      "default": 52,
+      "help": "Width and height of one slot.",
+      "label": "Slot Size",
+      "max": 80,
+      "min": 24,
+      "step": 2,
+      "type": "int"
+    },
+    "slots": {
+      "default": 10,
+      "label": "Slots per Bar",
+      "max": 12,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "visible": {
+      "default": true,
+      "help": "Draw the hotbars on screen. //hbx show and //hbx hide switch them for this session.",
+      "label": "Show Hotbars",
+      "type": "bool"
+    }
+  },
+  "pad-bars": {
+    "bottom_anchor": {
+      "default": "chat",
+      "help": "Above Chat follows the chat window when it overlaps the bars. Screen Bottom ignores chat; offset 0 places the bars at the bottom edge.",
+      "label": "Bottom Anchor",
+      "options": [
+        "Above Chat",
+        "Screen Bottom"
+      ],
+      "type": "enum",
+      "values": [
+        "chat",
+        "screen"
+      ]
+    },
+    "l1_mask": {
+      "default": "l1",
+      "help": "Choose which held mask activates the L1 set. If multiple sets use one mask, that mask is fail-closed and runs no macro.",
+      "label": "L1 Set Activation",
+      "options": [
+        "Disabled",
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "L1+R1",
+        "L2+R2"
+      ],
+      "type": "enum",
+      "values": [
+        "disabled",
+        "l1",
+        "r1",
+        "l2",
+        "r2",
+        "l1r1",
+        "l2r2"
+      ]
+    },
+    "l1r1_mask": {
+      "default": "l1r1",
+      "help": "Choose which held mask activates the L1+R1 set. If multiple sets use one mask, that mask is fail-closed and runs no macro.",
+      "label": "L1+R1 Set Activation",
+      "options": [
+        "Disabled",
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "L1+R1",
+        "L2+R2"
+      ],
+      "type": "enum",
+      "values": [
+        "disabled",
+        "l1",
+        "r1",
+        "l2",
+        "r2",
+        "l1r1",
+        "l2r2"
+      ]
+    },
+    "l2_mask": {
+      "default": "l2",
+      "help": "Choose which held mask activates the L2 set (stored in the existing LT table). If multiple sets use one mask, that mask is fail-closed and runs no macro.",
+      "label": "L2 Set Activation",
+      "options": [
+        "Disabled",
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "L1+R1",
+        "L2+R2"
+      ],
+      "type": "enum",
+      "values": [
+        "disabled",
+        "l1",
+        "r1",
+        "l2",
+        "r2",
+        "l1r1",
+        "l2r2"
+      ]
+    },
+    "l2r2_mask": {
+      "default": "l2r2",
+      "help": "Choose which held mask activates the L2+R2 set. If multiple sets use one mask, that mask is fail-closed and runs no macro.",
+      "label": "L2+R2 Set Activation",
+      "options": [
+        "Disabled",
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "L1+R1",
+        "L2+R2"
+      ],
+      "type": "enum",
+      "values": [
+        "disabled",
+        "l1",
+        "r1",
+        "l2",
+        "r2",
+        "l1r1",
+        "l2r2"
+      ]
+    },
+    "name_shadow": {
+      "default": "blue",
+      "help": "A soft glow pill behind the skill names shown while a bar is held: Blue is an electric-blue neon glow, Black the same shape as a dark halo, Off none. Names keep their thin outline either way.",
+      "label": "Skill Name Shadow",
+      "options": [
+        "Blue shadow",
+        "Black shadow",
+        "Off"
+      ],
+      "type": "enum",
+      "values": [
+        "blue",
+        "black",
+        "off"
+      ]
+    },
+    "offset_y": {
+      "default": 12,
+      "help": "Positive values move the bars above the selected bottom anchor; negative values move them toward the screen bottom. Bars stay on-screen.",
+      "label": "Vertical Offset",
+      "max": 600,
+      "min": -600,
+      "step": 4,
+      "type": "int"
+    },
+    "on": {
+      "default": false,
+      "help": "With a controller: hold L1/R1 or LT/RT and press the d-pad or a face button to use that set. The paired L1+R1 and LT+RT masks use their chord sets. Activation masks are configurable below; //padbars opens the editor. While on, shoulder and trigger buttons belong to the bars.",
+      "label": "Pad Bars",
+      "type": "bool"
+    },
+    "r1_mask": {
+      "default": "r1",
+      "help": "Choose which held mask activates the R1 set. If multiple sets use one mask, that mask is fail-closed and runs no macro.",
+      "label": "R1 Set Activation",
+      "options": [
+        "Disabled",
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "L1+R1",
+        "L2+R2"
+      ],
+      "type": "enum",
+      "values": [
+        "disabled",
+        "l1",
+        "r1",
+        "l2",
+        "r2",
+        "l1r1",
+        "l2r2"
+      ]
+    },
+    "r2_mask": {
+      "default": "r2",
+      "help": "Choose which held mask activates the R2 set (stored in the existing RT table). If multiple sets use one mask, that mask is fail-closed and runs no macro.",
+      "label": "R2 Set Activation",
+      "options": [
+        "Disabled",
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "L1+R1",
+        "L2+R2"
+      ],
+      "type": "enum",
+      "values": [
+        "disabled",
+        "l1",
+        "r1",
+        "l2",
+        "r2",
+        "l1r1",
+        "l2r2"
+      ]
+    },
+    "size": {
+      "default": 46,
+      "label": "Slot Size",
+      "max": 72,
+      "min": 30,
+      "step": 2,
+      "type": "int"
+    }
+  },
+  "pending-actions-xiv": {
+    "on": {
+      "default": true,
+      "help": "Over the cast bar (modern UI): what you asked for while the server has not answered, the server's refusal, or that no answer came, in the mods' panel look.",
+      "label": "XIV Pending Actions",
+      "type": "bool"
+    }
+  },
+  "player-bars-xiv": {
+    "avoid_cast": {
+      "default": true,
+      "help": "Uses the cast mod's actual reserved layout when available; no guessed behind-window geometry.",
+      "label": "Avoid Cast/Attack Gauge Space",
+      "type": "bool"
+    },
+    "compact": {
+      "default": false,
+      "label": "Compact Artwork",
+      "type": "bool"
+    },
+    "offset_x": {
+      "default": 0,
+      "label": "Horizontal Offset",
+      "max": 800,
+      "min": -800,
+      "step": 10,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 0,
+      "help": "Moves the bars up (negative) or down from their place over the hotbars' area.",
+      "label": "Height",
+      "max": 400,
+      "min": -400,
+      "step": 10,
+      "type": "int"
+    },
+    "on": {
+      "default": false,
+      "help": "Shows FFXIV-style HP, MP and TP bars near the bottom of the screen.",
+      "label": "Player Bars XIV",
+      "type": "bool"
+    },
+    "scale": {
+      "default": 100,
+      "help": "Scales the whole bar group. 100 matches the approved mockup.",
+      "label": "Bar Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    }
+  },
+  "suggestions": {
+    "on": {
+      "default": true,
+      "help": "In the modern UI, the battle menu shows a spell, ability or weapon skill worth using now at its top, and why. It never acts by itself.",
+      "label": "Battle Suggestions",
+      "type": "bool"
+    }
+  },
+  "target-bar-xiv": {
+    "on": {
+      "default": true,
+      "help": "Shows an FFXIV-style target bar. Drag it to move it.",
+      "label": "Target Bar XIV",
+      "type": "bool"
+    },
+    "place_x": {
+      "default": 0,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "X offset (screen pixels)",
+      "max": 2400,
+      "min": -2400,
+      "step": 4,
+      "type": "int"
+    },
+    "place_y": {
+      "default": 0,
+      "help": "Owner-native geometry; not a renderer/window stacking workaround.",
+      "label": "Y offset (screen pixels)",
+      "max": 1600,
+      "min": -1600,
+      "step": 4,
+      "type": "int"
+    },
+    "scale": {
+      "default": 100,
+      "label": "Target Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    },
+    "status_count": {
+      "default": 12,
+      "label": "Visible Target Statuses",
+      "max": 32,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "width": {
+      "default": 420,
+      "label": "Bar Width",
+      "max": 900,
+      "min": 200,
+      "step": 20,
+      "type": "int"
+    }
+  },
+  "target-cycle-xiv": {
+    "aggro_window": {
+      "default": 8,
+      "help": "How long one completed hostile action against you keeps left/right enemy filtering active.",
+      "label": "Aggro window (seconds)",
+      "max": 30,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "filter_prompts": {
+      "default": false,
+      "help": "Off keeps spell and ability target prompts native. On is experimental: a prompt can restrict which target kinds it accepts.",
+      "label": "Filter target prompts",
+      "type": "bool"
+    }
+  },
+  "timers": {
+    "buffs": {
+      "default": true,
+      "help": "The Buffs window: your own effects. Off removes that window from the edge.",
+      "label": "Show Buffs",
+      "type": "bool"
+    },
+    "debuffs": {
+      "default": true,
+      "help": "The Debuffs window: the effects you have put on others and on monsters. Off removes that window from the edge.",
+      "label": "Show Debuffs",
+      "type": "bool"
+    },
+    "on": {
+      "default": false,
+      "from": "timers",
+      "help": "Shows spell and ability recasts, your effects and the ones you put on others and on monsters, in a window that slides in and out (/timers).",
+      "label": "Timers",
+      "place": 0,
+      "tab": "Timers",
+      "type": "bool"
+    },
+    "recasts": {
+      "default": true,
+      "help": "The Recasts window on the Timers' edge. Off removes it (spell and ability recasts keep counting; only the window goes).",
+      "label": "Show Recasts",
+      "type": "bool"
+    }
+  },
+  "xiv-aggro": {
+    "max_rows": {
+      "default": 8,
+      "label": "Max Rows",
+      "max": 10,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "offset_x": {
+      "default": -210,
+      "help": "Negative counts from the right edge of the screen.",
+      "label": "X Offset",
+      "max": 900,
+      "min": -900,
+      "step": 10,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 180,
+      "label": "Y Offset",
+      "max": 1200,
+      "min": 0,
+      "step": 10,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "help": "Shows recent hostile-action recipients. HP % is real; exact threat and current enemy target are unknown.",
+      "label": "XIV Aggro List",
+      "type": "bool"
+    },
+    "range": {
+      "default": 50,
+      "label": "Maximum Range (yalms)",
+      "max": 100,
+      "min": 5,
+      "step": 5,
+      "type": "int"
+    },
+    "scale": {
+      "default": 100,
+      "label": "Aggro Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    }
+  },
+  "xiv-buff-bar": {
+    "blink": {
+      "default": true,
+      "help": "Blink an effect in its last fifteen seconds, as the game's icons do.",
+      "label": "Blink Under 15 Seconds",
+      "type": "bool"
+    },
+    "cancel_click": {
+      "default": true,
+      "help": "A left click on a cancellable effect cancels it. Drag to move the bar; a press that moves 4 or more pixels is a drag, not a click.",
+      "label": "Click to Cancel",
+      "type": "bool"
+    },
+    "columns": {
+      "default": 9,
+      "help": "The game's own bar is nine to a row.",
+      "label": "Icons Per Row",
+      "max": 18,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "gap": {
+      "default": 4,
+      "help": "Space between icons, and between rows.",
+      "label": "Gap",
+      "max": 20,
+      "min": 0,
+      "step": 1,
+      "type": "int"
+    },
+    "offset_x": {
+      "default": 8,
+      "help": "Where the bar sits (UI units from the left). Dragging adds to this; it is the fallback if dragging does not work on your client.",
+      "label": "Horizontal Offset",
+      "max": 2000,
+      "min": -2000,
+      "step": 2,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 80,
+      "help": "Where the bar sits (UI units from the top). Dragging adds to this; it is the fallback if dragging does not work on your client.",
+      "label": "Vertical Offset",
+      "max": 2000,
+      "min": -2000,
+      "step": 2,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "help": "Hide the game's status icons and draw this bar instead. Off gives the game's own icons back.",
+      "label": "XIV Buff Bar",
+      "type": "bool"
+    },
+    "size": {
+      "default": 32,
+      "help": "The height of one status icon in UI units. A slot is three quarters of that wide (the art is 24x32). Applies at once.",
+      "label": "Icon Size",
+      "max": 72,
+      "min": 16,
+      "step": 1,
+      "type": "int"
+    },
+    "timers": {
+      "default": true,
+      "help": "A time under each timed effect, as the game's bar shows it (none at 5 seconds or less).",
+      "label": "Show Countdowns",
+      "type": "bool"
+    }
+  },
+  "xiv-cast-bar": {
+    "cast": {
+      "default": true,
+      "label": "Show Casting",
+      "type": "bool"
+    },
+    "offset_x": {
+      "default": 0,
+      "help": "Native gauge origin, no window stacking workaround.",
+      "label": "Horizontal HUD offset",
+      "max": 1200,
+      "min": -1200,
+      "step": 4,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 0,
+      "help": "Moves the bar up or down from its default position.",
+      "label": "Vertical offset",
+      "max": 400,
+      "min": -400,
+      "step": 4,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "help": "Shows your casting progress as a gold-rimmed bar.",
+      "label": "XIV Cast Bar",
+      "type": "bool"
+    },
+    "ranged": {
+      "default": true,
+      "label": "Show Estimated Ranged Timing",
+      "type": "bool"
+    },
+    "swing": {
+      "default": true,
+      "label": "Show Estimated Melee Timing",
+      "type": "bool"
+    },
+    "swing_text": {
+      "default": false,
+      "label": "Show Interval/Hit Labels",
+      "type": "bool"
+    },
+    "width": {
+      "default": 180,
+      "help": "Width of the cast track in UI units. 180 matches the approved mockup.",
+      "label": "Width",
+      "max": 500,
+      "min": 100,
+      "step": 10,
+      "type": "int"
+    }
+  },
+  "xiv-config": {},
+  "xiv-enemy-info": {
+    "on": {
+      "default": true,
+      "help": "Shows a bag icon at the right end of the target hp bar when a target has data. Click it, or press Start on a controller, for the drops and the statuses the enemy is immune to.",
+      "label": "XIV Enemy Info",
+      "type": "bool"
+    },
+    "show_weak": {
+      "default": true,
+      "help": "Shows the two icon rows below the target hp bar, left of the distance text: elements, then statuses.",
+      "label": "Show Weakness Icons",
+      "type": "bool"
+    },
+    "weak_offset": {
+      "default": 0,
+      "help": "Moves the weakness icons along the bar. Positive pulls them toward the distance text (shrinking the gap); negative pushes them away (widening it). Needs the matching target bar, which publishes the distance text's width.",
+      "label": "Weakness Offset (toward distance)",
+      "max": 40,
+      "min": -40,
+      "step": 1,
+      "type": "int"
+    },
+    "weak_size": {
+      "default": 133,
+      "help": "Size of the weakness icons (and the target bar status icons, which follow them). 133 is the default.",
+      "label": "Weakness Icon Size (%)",
+      "max": 250,
+      "min": 50,
+      "step": 5,
+      "type": "int"
+    }
+  },
+  "xiv-exp-bar": {
+    "attach_below": {
+      "default": true,
+      "help": "Only used when attached.",
+      "label": "Attach Below Player Bars (off = above)",
+      "type": "bool"
+    },
+    "attach_vitals": {
+      "default": false,
+      "label": "Attach To Player Bars",
+      "type": "bool"
+    },
+    "dark_thin": {
+      "default": true,
+      "label": "Thin Dark/Glow Artwork",
+      "type": "bool"
+    },
+    "mode": {
+      "default": 1,
+      "help": "Display only. Auto uses level/available data; the game's allocation switch is not exposed.",
+      "label": "Display Mode: 1 Auto, 2 EXP, 3 Limit, 4 Capacity",
+      "max": 4,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "offset_x": {
+      "default": 0,
+      "label": "Horizontal Offset",
+      "max": 800,
+      "min": -800,
+      "step": 10,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 6,
+      "label": "Vertical Offset From Top",
+      "max": 800,
+      "min": 0,
+      "step": 1,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "label": "XIV Points Strip",
+      "type": "bool"
+    },
+    "scale": {
+      "default": 100,
+      "label": "XP Strip Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    },
+    "stats_text": {
+      "default": false,
+      "label": "Observed Rate / Estimated Time Text",
+      "type": "bool"
+    }
+  },
+  "xiv-hud-toggles": {
+    "chat_anywhere": {
+      "default": true,
+      "help": "On: Back always toggles the chat, so it never does the client's own Back action (hide/show the windows). Off: in a menu Back is left to the game, so it hides the windows there. While typing or during an event it is always left to the game.",
+      "label": "Take Back Even in Menus",
+      "type": "bool"
+    },
+    "chat_button": {
+      "default": 0,
+      "help": "0 = Back, 1 = Start, 2 = L3, 3 = R3, 4 = LB, 5 = RB. This is the left-side counterpart of the button the Enemy Info / drops panel uses (Start).",
+      "label": "Chat Toggle Button",
+      "max": 5,
+      "min": 0,
+      "step": 1,
+      "type": "int"
+    },
+    "chat_key": {
+      "default": true,
+      "help": "A controller button hides and shows the chat. Off leaves the chat alone and gives the button back to the game.",
+      "label": "Chat Key",
+      "type": "bool"
+    },
+    "chat_lines": {
+      "default": 0,
+      "help": "0 leaves the game's value alone (the default, so nothing is written). 4-24 sets the classic log window's maximum lines, which is the chat's greatest height; 1-3 act as 4. Only the maximum is owned by this switch: if the cap is below the configured minimum the client lowers that too, and that forced minimum is restored with the maximum, but a minimum you change yourself is left alone. The modern chat window follows its own rule, so this does nothing there. Saved with the character; its values are given back when this is 0, the mod turns off or unloads, or the character logs out, and applied again on the next login.",
+      "label": "Chat Max Lines (0 = leave; 4-24)",
+      "max": 24,
+      "min": 0,
+      "step": 1,
+      "type": "int"
+    },
+    "chat_lines2": {
+      "default": 0,
+      "help": "The same for the second log window (config 0xb7); 0 leaves it alone.",
+      "label": "Chat Max Lines (Window 2)",
+      "max": 24,
+      "min": 0,
+      "step": 1,
+      "type": "int"
+    },
+    "clock": {
+      "default": true,
+      "help": "The clock line (the bundled Clock mod's Earth time and moon ride on it, so they go too).",
+      "label": "Show Clock",
+      "type": "bool"
+    },
+    "compass": {
+      "default": true,
+      "help": "The classic compass window and, on the modern UI, its location panel (the client treats them as one). Off hides them.",
+      "label": "Show Compass",
+      "type": "bool"
+    },
+    "location": {
+      "default": true,
+      "help": "The modern location panel by name: zone, Vana'diel time, weather and the compass. On the modern UI this is the same panel as Show Compass; on the classic UI it does nothing.",
+      "label": "Show Location Panel (modern)",
+      "type": "bool"
+    },
+    "network": {
+      "default": true,
+      "help": "The connection/network indicator where the client draws it.",
+      "label": "Show Connection Indicator",
+      "type": "bool"
+    },
+    "on": {
+      "default": true,
+      "help": "Off shows every piece again, gives the chat's line limit back and stops the chat key.",
+      "label": "XIV HUD Toggles",
+      "type": "bool"
+    }
+  },
+  "xiv-notify": {
+    "invite_reminders": {
+      "default": true,
+      "help": "Observed party/alliance invites. Actual pending state and responses stay in the native Party menu. Opening that menu from the reminder needs actions; no auto-accept.",
+      "label": "Recent Invite Reminder",
+      "type": "bool"
+    },
+    "offset_x": {
+      "default": 0,
+      "label": "Notification Horizontal Offset",
+      "max": 600,
+      "min": -600,
+      "step": 10,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 0,
+      "label": "Notification Vertical Offset",
+      "max": 600,
+      "min": -300,
+      "step": 10,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "help": "Shows a short fading toast when you loot an item.",
+      "label": "XIV Notify",
+      "type": "bool"
+    },
+    "party_notices": {
+      "default": false,
+      "label": "Observed Party Join/Leave Notices",
+      "type": "bool"
+    },
+    "request_offset_x": {
+      "default": 0,
+      "label": "Invite Reminder Horizontal Offset",
+      "max": 800,
+      "min": -800,
+      "step": 10,
+      "type": "int"
+    },
+    "request_offset_y": {
+      "default": 0,
+      "label": "Invite Reminder Vertical Offset",
+      "max": 500,
+      "min": -500,
+      "step": 10,
+      "type": "int"
+    },
+    "scale": {
+      "default": 100,
+      "label": "Notification Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    },
+    "seconds": {
+      "default": 3,
+      "label": "Toast Seconds",
+      "max": 10,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    }
+  },
+  "xiv-parser": {
+    "autoreset": {
+      "default": true,
+      "help": "Ended totals remain until new hostile activity. Off accumulates active intervals; does not count idle gaps.",
+      "label": "Reset On Next Encounter",
+      "type": "bool"
+    },
+    "combine_pets": {
+      "default": true,
+      "label": "Combine Known Pets With Owners",
+      "type": "bool"
+    },
+    "healing": {
+      "default": true,
+      "label": "Track Reported HP Restoration",
+      "type": "bool"
+    },
+    "history": {
+      "default": false,
+      "help": "Opt-in bounded action/result history. Off avoids extra combat aggregation; enable before the encounter. Reset clears history.",
+      "label": "Record Action History",
+      "type": "bool"
+    },
+    "hps": {
+      "default": false,
+      "label": "Sort By Reported HPS",
+      "type": "bool"
+    },
+    "idle": {
+      "default": 15,
+      "label": "End After Idle Seconds",
+      "max": 120,
+      "min": 5,
+      "step": 5,
+      "type": "int"
+    },
+    "max_rows": {
+      "default": 8,
+      "label": "HUD Row Limit",
+      "max": 18,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "offset_x": {
+      "default": 600,
+      "label": "Horizontal Offset",
+      "max": 2400,
+      "min": 0,
+      "step": 10,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 200,
+      "label": "Vertical Offset",
+      "max": 1600,
+      "min": 0,
+      "step": 10,
+      "type": "int"
+    },
+    "on": {
+      "default": false,
+      "help": "Visual toggle only; use //xdp pause to pause collection.",
+      "label": "XIV Observed Parser HUD",
+      "type": "bool"
+    },
+    "scale": {
+      "default": 100,
+      "label": "Parser Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    },
+    "self_only": {
+      "default": false,
+      "label": "Show Only Self And Known Pets",
+      "type": "bool"
+    },
+    "separate_mb": {
+      "default": false,
+      "help": "Explicit MB message damage only; no timing/element inference.",
+      "label": "Separate Magic Burst Display Row",
+      "type": "bool"
+    },
+    "separate_sc": {
+      "default": false,
+      "help": "Redistributes observed SC damage; never duplicates it.",
+      "label": "Separate Skillchain Display Row",
+      "type": "bool"
+    },
+    "target_only": {
+      "default": false,
+      "help": "Collection filter, not retroactive. No target means no enemy results.",
+      "label": "Collect Only Current Enemy Target",
+      "type": "bool"
+    }
+  },
+  "xiv-party-list": {
+    "align_bottom": {
+      "default": false,
+      "label": "Bottom-align Party Rows",
+      "type": "bool"
+    },
+    "buff_count": {
+      "default": 6,
+      "label": "Visible Main Party Statuses",
+      "max": 32,
+      "min": 1,
+      "step": 1,
+      "type": "int"
+    },
+    "filter_whitelist": {
+      "default": false,
+      "label": "Only Prioritised Statuses",
+      "type": "bool"
+    },
+    "hide_cutscene": {
+      "default": true,
+      "label": "Hide During Events",
+      "type": "bool"
+    },
+    "hide_solo": {
+      "default": false,
+      "label": "Hide Solo",
+      "type": "bool"
+    },
+    "offset_x": {
+      "default": 16,
+      "help": "Distance from the left edge of the screen.",
+      "label": "Left offset",
+      "max": 1200,
+      "min": 0,
+      "step": 4,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 120,
+      "help": "Distance from the top of the screen.",
+      "label": "Top offset",
+      "max": 1200,
+      "min": 0,
+      "step": 4,
+      "type": "int"
+    },
+    "on": {
+      "default": true,
+      "help": "Draws an FFXIV-style party frame on the left of the screen.",
+      "label": "XIV Party List",
+      "type": "bool"
+    },
+    "pets": {
+      "default": true,
+      "label": "Show Observed Pets",
+      "type": "bool"
+    },
+    "range": {
+      "default": 21,
+      "label": "Range Marker (yalms)",
+      "max": 30,
+      "min": 5,
+      "step": 1,
+      "type": "int"
+    },
+    "range_numbers": {
+      "default": false,
+      "label": "Numeric Range",
+      "type": "bool"
+    },
+    "scale": {
+      "default": 100,
+      "label": "Party Scale",
+      "max": 150,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    },
+    "single_alliance": {
+      "default": false,
+      "label": "Full-width Single Alliance",
+      "type": "bool"
+    }
+  },
+  "xiv-rdm-buffs": {
+    "aquaveil": {
+      "default": true,
+      "label": "Aquaveil",
+      "type": "bool"
+    },
+    "composure": {
+      "default": true,
+      "help": "Composure first, so the buffs cast on yourself last three times as long.",
+      "label": "Composure",
+      "type": "bool"
+    },
+    "early": {
+      "default": 20,
+      "help": "A buff with fewer seconds than this left counts as missing.",
+      "label": "Recast Early",
+      "max": 120,
+      "min": 0,
+      "step": 5,
+      "type": "int"
+    },
+    "enspell": {
+      "default": "Fire",
+      "help": "The tier II enspell when you have it, else tier I.",
+      "label": "Enspell",
+      "options": [
+        "Off",
+        "Fire",
+        "Ice",
+        "Wind",
+        "Earth",
+        "Thunder",
+        "Water"
+      ],
+      "type": "enum"
+    },
+    "gain": {
+      "default": "STR",
+      "label": "Gain Spell",
+      "options": [
+        "Off",
+        "STR",
+        "DEX",
+        "VIT",
+        "AGI",
+        "INT",
+        "MND",
+        "CHR"
+      ],
+      "type": "enum"
+    },
+    "haste": {
+      "default": true,
+      "label": "Haste",
+      "type": "bool"
+    },
+    "icon_size": {
+      "default": 28,
+      "help": "The buff icon size in the window, in pixels. The buff bar uses 32; 28 is a touch smaller.",
+      "label": "Icon Size",
+      "max": 48,
+      "min": 16,
+      "step": 2,
+      "type": "int"
+    },
+    "phalanx": {
+      "default": true,
+      "label": "Phalanx",
+      "type": "bool"
+    },
+    "protect": {
+      "default": true,
+      "label": "Protect / Shell",
+      "type": "bool"
+    },
+    "refresh": {
+      "default": true,
+      "label": "Refresh",
+      "type": "bool"
+    },
+    "regen": {
+      "default": true,
+      "label": "Regen",
+      "type": "bool"
+    },
+    "reraise": {
+      "default": true,
+      "label": "Reraise (WHM)",
+      "type": "bool"
+    },
+    "shadows": {
+      "default": true,
+      "help": "Utsusemi with NIN as the support job (it needs Shihei), else Blink.",
+      "label": "Blink / Utsusemi",
+      "type": "bool"
+    },
+    "spikes": {
+      "default": "Shock",
+      "label": "Spikes",
+      "options": [
+        "Off",
+        "Blaze",
+        "Ice",
+        "Shock"
+      ],
+      "type": "enum"
+    },
+    "stoneskin": {
+      "default": true,
+      "label": "Stoneskin",
+      "type": "bool"
+    },
+    "sublimation": {
+      "default": true,
+      "label": "Sublimation (SCH)",
+      "type": "bool"
+    },
+    "temper": {
+      "default": true,
+      "help": "Multi-attack for meleeing.",
+      "label": "Temper",
+      "type": "bool"
+    },
+    "window": {
+      "default": true,
+      "help": "Shows the missing buffs in a window on a screen edge while you are a Red Mage.",
+      "label": "Buff Window",
+      "type": "bool"
+    }
+  },
+  "xiv-skillchain": {
+    "offset_x": {
+      "default": 0,
+      "label": "Horizontal Offset",
+      "max": 800,
+      "min": -800,
+      "step": 10,
+      "type": "int"
+    },
+    "offset_y": {
+      "default": 230,
+      "label": "Vertical Offset",
+      "max": 1200,
+      "min": 0,
+      "step": 10,
+      "type": "int"
+    },
+    "on": {
+      "default": false,
+      "label": "XIV Skillchain / Burst Observer",
+      "type": "bool"
+    },
+    "range": {
+      "default": 50,
+      "label": "Maximum Target Range",
+      "max": 100,
+      "min": 5,
+      "step": 5,
+      "type": "int"
+    },
+    "scale": {
+      "default": 100,
+      "label": "Display Scale",
+      "max": 200,
+      "min": 50,
+      "step": 10,
+      "type": "int"
+    }
+  },
+  "xiv-spell-groups": {
+    "no_target": {
+      "default": "default",
+      "help": "When you type //bar alone: self spells go on you and others open the target cursor (<st>), or leave it to the client's usual target.",
+      "label": "No Target Typed",
+      "options": [
+        "Cursor / me (default)",
+        "Client's usual target"
+      ],
+      "scope": "character",
+      "type": "enum",
+      "values": [
+        "default",
+        "client"
+      ]
+    }
+  },
+  "xiv-status-art": {
+    "fit": {
+      "default": "Fit",
+      "help": "Fit: the art keeps its 3:4 shape (narrower inside the square cell). Fill: it stretches to fill the cell, matching the native icon size.",
+      "label": "Icon fit",
+      "options": [
+        "Fit",
+        "Fill"
+      ],
+      "type": "enum"
+    },
+    "on": {
+      "default": true,
+      "help": "Use the XIV status icons in the modern UI's own windows. Unloading restores the pack's art.",
+      "label": "XIV Status Art",
+      "type": "bool"
+    }
+  },
+  "xiv-ui-skin": {
+    "on": {
+      "default": true,
+      "help": "Gives every window FFXIV's frame, controls and colours. //xskin off hides it for a moment; //xskin on brings it back.",
+      "label": "XIV UI Skin",
+      "type": "bool"
+    }
+  }
+}

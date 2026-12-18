@@ -1,0 +1,57 @@
+[
+  {
+    "automatic_repair_allowed": false,
+    "bundle": "focus-target-xiv/_m18_01.lua",
+    "comparison": "DIFFERENT",
+    "diff": "bundle-diffs/focus-target-xiv___m18_01.lua__src.xiv.diff",
+    "lines": 214,
+    "loose_candidate": "focus-target-xiv/src/xiv.lua",
+    "loose_sha256": "5295afa9b494e5df514994668551d805bd4b9db768244b290f451fc3b2e6d2ce",
+    "module": "src.xiv",
+    "sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db"
+  },
+  {
+    "automatic_repair_allowed": false,
+    "bundle": "target-bar-xiv/_m18_10.lua",
+    "comparison": "DIFFERENT",
+    "diff": "bundle-diffs/target-bar-xiv___m18_10.lua__src.xiv.diff",
+    "lines": 389,
+    "loose_candidate": "target-bar-xiv/src/xiv.lua",
+    "loose_sha256": "de87b068116d09221c4c27063b455e5026e98ca3daf18a4d6545e73726f8e3ca",
+    "module": "src.xiv",
+    "sha256": "1794b1afdbf2d22e4ba6aa9c9de03229783f041562eda58fb59aa68c6bd8ac1b"
+  },
+  {
+    "automatic_repair_allowed": false,
+    "bundle": "target-bar-xiv/_m18_11.lua",
+    "comparison": "DIFFERENT",
+    "diff": "bundle-diffs/target-bar-xiv___m18_11.lua__src.combat.diff",
+    "lines": 214,
+    "loose_candidate": "target-bar-xiv/src/combat.lua",
+    "loose_sha256": "f9c41c32790f27e4bc1a2ccbf62daccd6b613193a2dd97257bb6260915538e47",
+    "module": "src.combat",
+    "sha256": "8087330dd0f189ccc2d34e8d8015c52bc6b726a3fc21b39f8d523bb4c544136e"
+  },
+  {
+    "automatic_repair_allowed": false,
+    "bundle": "target-bar-xiv/_m18_12.lua",
+    "comparison": "DIFFERENT",
+    "diff": "bundle-diffs/target-bar-xiv___m18_12.lua__src.status_png.diff",
+    "lines": 80,
+    "loose_candidate": "target-bar-xiv/src/status_png.lua",
+    "loose_sha256": "281270cf52795b495b6abfd12e1c50a330ee9d717db76fa95ceda233db4cb88b",
+    "module": "src.status_png",
+    "sha256": "bed8d9962aba6c99dd132d04e8edaa2df35920a826218c3a9c468cfd84c30a2a"
+  },
+  {
+    "automatic_repair_allowed": false,
+    "bundle": "xiv-party-list/_m18_02.lua",
+    "comparison": "DIFFERENT",
+    "diff": "bundle-diffs/xiv-party-list___m18_02.lua__src.status_png.diff",
+    "lines": 73,
+    "loose_candidate": "xiv-party-list/src/status_png.lua",
+    "loose_sha256": "08e91a60ad4437d3b1e6b58aa294ce0cfc685b98e3057e2a662e3a42202f905d",
+    "module": "src.status_png",
+    "sha256": "d151410661b7310caf649e777b1137a9bb6c34ffae48dc236e959e9b6444dc01"
+  }
+]

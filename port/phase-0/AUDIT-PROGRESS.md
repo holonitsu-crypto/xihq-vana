@@ -159,3 +159,77 @@ chat history/004-astra-response-2026-12-18-phase-0a-part-2.md
 - Command collisions reported: buffs only. Bundle differences: 5 (B01-B05 protected).
 - Generated report (JSON only; source-containing diffs withheld pending review):
   `port/phase-0/phase-0a-e698ed5-part2-report/`.
+
+## Phase 0A Part 2A — 2026-12-18
+
+Status: IN PROGRESS.
+
+The original offline collector execution recorded above is accepted
+as completed mechanical inventory evidence.
+
+The original collector does not establish semantic audit completion.
+
+### Additional findings
+
+A07: The correct ui.native requested-permission count is 11, not 12.
+
+A08: All five reported differing M18 module bodies have identified
+static startup dependency paths.
+
+A09: Target Bar loose and embedded sources differ in applying-action
+tracking and spell-dependent status artwork selection. Status 217
+has embedded generic mapping 215431.
+
+A10: Party List embedded status 110 maps to 215567, while loose
+source maps to 214833. Status 294 has no embedded replacement and
+maps to 229047 in loose source.
+
+A11: The effective Target Bar combat module includes approximately
+0.2-second timer-provider caching, a 0.25-second reconciliation
+callback with up to eight target visits per invocation, and a
+separate one-second cleanup callback.
+
+A12: Original collector occurrence counts combine physical loose
+and embedded source. They must not be interpreted as confirmed
+runtime registration counts.
+
+### New material
+
+- BUNDLE-AUDIT.md
+- ASSET-AUDIT.md
+- PACKAGING-AUDIT.md
+- OFFLINE-VALIDATION.md
+- tools/verify_inventory.py
+- tests/regression/bundle-divergence.json
+
+### Validation
+
+The supplementary verifier is supplied but has not been executed.
+
+Full generated-report reading remains incomplete.
+
+The complete semantic explanation of the Focus source discrepancy
+remains VERIFY.
+
+No original XIV source or installed companion has been modified.
+
+No new Android runtime code exists.
+
+### Next task
+
+Continue Phase 0A Part 2B with supplementary verification results,
+complete generated evidence review, effective source classification,
+asset dependency analysis and pinned Android installer verification.
+
+Do not automatically regenerate differing M18 bundles.
+
+Do not begin Phase 0B.
+
+### Part 2A supplementary verification executed 2026-12-18 (by Muse)
+
+Response 005 is a parallel Part 2 variant; response 004 remains the primary
+Part 2 record. Supplementary verifier self-test PASS; full run with Lua 5.4.7
+exit 0, mechanical_checks_passed true, no errors/warnings, Lua syntax 355
+checks passed, PNG structural failures 0, bundle differences 5, duplicate
+asset groups 612. Report JSON in `port/phase-0/phase-0a-e698ed5-verification-01/`
+(source-containing bundle-diffs withheld).
