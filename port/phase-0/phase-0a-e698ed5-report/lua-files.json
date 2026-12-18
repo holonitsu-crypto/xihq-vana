@@ -1,0 +1,1612 @@
+[
+  {
+    "bundle_candidate": true,
+    "bytes": 10783,
+    "lines": 194,
+    "path": "focus-target-xiv/_m18_00.lua",
+    "sha256": "5663e36bb7e9f86144fdd1728afc1bb788e186f787fd6793415d76211aee245a"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10956,
+    "lines": 219,
+    "path": "focus-target-xiv/_m18_01.lua",
+    "sha256": "7c6ed463ad60222551a6a1a517bc06d05c1de5b4f9c1904679152b8578c9f406"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 11048,
+    "lines": 245,
+    "path": "focus-target-xiv/init.lua",
+    "sha256": "7f956aaea658b776edc5af6df466e8f43b4a5755ddd3d6e7e8a5d25f3b0de78c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1077,
+    "lines": 10,
+    "path": "focus-target-xiv/src/config_schema.lua",
+    "sha256": "71a5d3a87c723a602f3245e15e1c869c3cbd06267ee72d5a44dfacee2defb7a9"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "focus-target-xiv/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 948,
+    "lines": 14,
+    "path": "focus-target-xiv/src/target_palette.lua",
+    "sha256": "f278ea82e5900dc4be199fcd003f3d3ebf3cc92693655b0c58e86d66d8d4426c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 11275,
+    "lines": 224,
+    "path": "focus-target-xiv/src/xiv.lua",
+    "sha256": "5295afa9b494e5df514994668551d805bd4b9db768244b290f451fc3b2e6d2ce"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 15252,
+    "lines": 369,
+    "path": "hotbars-xiv/_m18_00.lua",
+    "sha256": "57b4ed17d5542e1b3b8837fefbb6aa7e54a6bae18c972b104e146f43fdfea5db"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 18109,
+    "lines": 616,
+    "path": "hotbars-xiv/_m18_01.lua",
+    "sha256": "4f4ded73f5fd680bf3cec55d2f8210977164d83c09f3286caf513a5cbd47675b"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 11269,
+    "lines": 346,
+    "path": "hotbars-xiv/_m18_02.lua",
+    "sha256": "eb9e649f283f67907d1cdfb3af3d6aeb9e157b39da7971fb6ea49f8921d24c6e"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16507,
+    "lines": 539,
+    "path": "hotbars-xiv/_m18_03.lua",
+    "sha256": "e7fc2872ef19f60fddf440e9b2f845dabace98994338aff300e8e4ecb19b00fd"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 24962,
+    "lines": 643,
+    "path": "hotbars-xiv/_m18_04.lua",
+    "sha256": "2313e8f9de840de2c510f47f250e82d110600c86fd5920e545f92e7ef2426636"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 33827,
+    "lines": 901,
+    "path": "hotbars-xiv/_m18_05.lua",
+    "sha256": "3acc31e9e175790528118a0828d4435f2635b288ae0c4521c224e6166f8411dd"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 7028,
+    "lines": 253,
+    "path": "hotbars-xiv/_m18_06.lua",
+    "sha256": "b17e0090343c41d5b0bc915bc192d93b2564f3311737d4d914da635f266ce7b7"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 7480,
+    "lines": 207,
+    "path": "hotbars-xiv/init.lua",
+    "sha256": "249370cf16bcf1dcc2402b579fa4af04f48d8fa335723afcb354e5d0b705b0d5"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5551,
+    "lines": 144,
+    "path": "hotbars-xiv/src/actions.lua",
+    "sha256": "5b86467c03fd3c6d723ac3f4d10fcac2ea0ae2165ef0fd808c9fdedb76322a18"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 24864,
+    "lines": 638,
+    "path": "hotbars-xiv/src/bar.lua",
+    "sha256": "6d5ae2e95118a3b65c75d222d180b7707111809c01313b5326e7037767de451b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 14250,
+    "lines": 320,
+    "path": "hotbars-xiv/src/builder.lua",
+    "sha256": "17b44874446a4c3ad89aa9502d50b59a90ee8a463ca69da10dc566431cbd3364"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3164,
+    "lines": 97,
+    "path": "hotbars-xiv/src/chooser.lua",
+    "sha256": "d49f9c60c322aae965e79fb5eef46085e2a7d539fc20ae21694df253c5b4fa96"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 18010,
+    "lines": 611,
+    "path": "hotbars-xiv/src/data.lua",
+    "sha256": "50a68edc63555b32690ddc188dba52a312ffb1bd1884f9557a56bca28027d8bb"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 2733,
+    "lines": 81,
+    "path": "hotbars-xiv/src/ghost.lua",
+    "sha256": "c3281e774a6103825cebe993ff64356d1158227287a4806ab0e7dd818ac5edce"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 878,
+    "lines": 42,
+    "path": "hotbars-xiv/src/jobs.lua",
+    "sha256": "2aa02729bcfa97e748660b9fe0a9f523a674822a237202be963c24bbf551afe2"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5373,
+    "lines": 200,
+    "path": "hotbars-xiv/src/keys.lua",
+    "sha256": "33d5d452ec679f9fc62e70fc81a73721734eb4ba948151979f87524c00653fd7"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 33725,
+    "lines": 896,
+    "path": "hotbars-xiv/src/manager.lua",
+    "sha256": "4df14c9cb80f214798da38ee67b8ab3d5b99fd721e7d722d8eb60fe78530436f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1849,
+    "lines": 60,
+    "path": "hotbars-xiv/src/menu.lua",
+    "sha256": "b3cd6daec131188de6b77c25bbd46f86af0e40d7e27f3cb471e0cacfd69f29aa"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 7156,
+    "lines": 196,
+    "path": "hotbars-xiv/src/palette.lua",
+    "sha256": "f2d66ea8b4b53e4e343f33913d5d44b8d83f73e49938504e443a3968a0b15154"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 2403,
+    "lines": 96,
+    "path": "hotbars-xiv/src/runner.lua",
+    "sha256": "a2c5d4075e9dad71fa116ba5ec1c190bc97bb8e952ca76d14a435927ef9ec578"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5057,
+    "lines": 186,
+    "path": "hotbars-xiv/src/stock.lua",
+    "sha256": "e0c45ddf1616f8b2671c55eee87efe5588bbbf1e5b443ee5c385489702ea0e0a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1075,
+    "lines": 51,
+    "path": "hotbars-xiv/src/style.lua",
+    "sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4791,
+    "lines": 143,
+    "path": "hotbars-xiv/src/tooltip.lua",
+    "sha256": "dfbbfe8d5fe9ca4b2a92dc3c8d3161b037e1f3556fac54a7ef011481de4502f0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 32454,
+    "lines": 748,
+    "path": "pad-bars/init.lua",
+    "sha256": "8056b76e42731156d5428ed7696c561962abdafdc2da4cb4c548c38e715c5a37"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 2720,
+    "lines": 74,
+    "path": "pad-bars/src/actions.lua",
+    "sha256": "438e8d10553df88101be7e9ee02e4ec1efab0f7b23c7d1c3ea3630cd2163f1ab"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5040,
+    "lines": 117,
+    "path": "pad-bars/src/art.lua",
+    "sha256": "4c5a9104021ff43cda2634c725a1d3cc3c2da10462794b11335fb18bb6220127"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 21296,
+    "lines": 435,
+    "path": "pad-bars/src/builder.lua",
+    "sha256": "7f5bef337d54acec79d4cf61aef0aabbdffdb4b20b5efd8656b7a9a625403a47"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 163863,
+    "lines": 2667,
+    "path": "pad-bars/src/icon_map.lua",
+    "sha256": "23922e2252cdfd8dfb73bf8979c31ea2923101750fc4fc6a1ed718696c075d98"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 24375,
+    "lines": 577,
+    "path": "pad-bars/src/icon_picker.lua",
+    "sha256": "93b3ee8dc1839ca755396b497c1c1e955d46795e0e1336523d16963a7b8a4ed4"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 7497,
+    "lines": 190,
+    "path": "pad-bars/src/profile_ui.lua",
+    "sha256": "dab9fad2106c83b405eb6bd8f9e5366394d780b40de1fadfea42dd3969cca4f2"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5321,
+    "lines": 138,
+    "path": "pad-bars/src/profiles.lua",
+    "sha256": "80c0bc9a8a90632feac06ddfd58ba2c7cc56d775ce36c62e0a553cf3ec5ea47c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3138,
+    "lines": 115,
+    "path": "pad-bars/src/runner.lua",
+    "sha256": "bffc3af2d8decbaff44a490c5410ec95197db3ee8dd4f8874daacb064a2d96fd"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10533,
+    "lines": 211,
+    "path": "pending-actions-xiv/init.lua",
+    "sha256": "3d4fd84a47da48763d85c4bd318c8241869be4347dbc344b8def6faa79a8ee61"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 11339,
+    "lines": 210,
+    "path": "player-bars-xiv/_m18_00.lua",
+    "sha256": "df69235c371298f273c1d2e0ea2d59c443b5088653c5504c06849212e2b69300"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10956,
+    "lines": 219,
+    "path": "player-bars-xiv/_m18_01.lua",
+    "sha256": "7c6ed463ad60222551a6a1a517bc06d05c1de5b4f9c1904679152b8578c9f406"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 11008,
+    "lines": 219,
+    "path": "player-bars-xiv/init.lua",
+    "sha256": "0e1eccf5eb7f07d1096e2d304a5d0ec26979ba381e66db4a73d9aeba9813e428"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 909,
+    "lines": 9,
+    "path": "player-bars-xiv/src/config_schema.lua",
+    "sha256": "1222503a567616801d8cad36bec037718ae3c5be8c8d801b24e949820d7b5c4a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "player-bars-xiv/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1075,
+    "lines": 51,
+    "path": "player-bars-xiv/src/style.lua",
+    "sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4791,
+    "lines": 143,
+    "path": "player-bars-xiv/src/tooltip.lua",
+    "sha256": "dfbbfe8d5fe9ca4b2a92dc3c8d3161b037e1f3556fac54a7ef011481de4502f0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1680,
+    "lines": 31,
+    "path": "player-bars-xiv/src/vitals.lua",
+    "sha256": "f9d35b74d9ac8a134c58397429426fcc5d880a2fa2922477f366c9752d6508fe"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10858,
+    "lines": 214,
+    "path": "player-bars-xiv/src/xiv.lua",
+    "sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10455,
+    "lines": 248,
+    "path": "suggestions/facts.lua",
+    "sha256": "34dc47367cf27d2d24be69d6c708c1c249bdfd8ea6c7df510bb37c11a40a2b78"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3776,
+    "lines": 106,
+    "path": "suggestions/init.lua",
+    "sha256": "b983604f8d9814c0956828535081b3397681951c62afa2ca2780ffb4a798d208"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 30625,
+    "lines": 801,
+    "path": "suggestions/rules.lua",
+    "sha256": "a368f3bcfb2f2dee0f704052189ed2f42f7928b9a76c77db71d78e59393af1cc"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5234,
+    "lines": 97,
+    "path": "suggestions/tests/cases.lua",
+    "sha256": "9c4cc6ba322e73b4fa4c0d367ba89113c6c7a49ff30955523376127a88f621db"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16228,
+    "lines": 124,
+    "path": "target-bar-xiv/_m18_00.lua",
+    "sha256": "6c23733b303633716fcb23e07886dba463f774ba9720bd4a6e7f35a115217c74"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16376,
+    "lines": 132,
+    "path": "target-bar-xiv/_m18_01.lua",
+    "sha256": "3f8fc05b961af080b23c7a3331238f704fd048c406a4c665b8e1cf6154cc82cc"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16380,
+    "lines": 116,
+    "path": "target-bar-xiv/_m18_02.lua",
+    "sha256": "34487bee202ab7a64256bf69c482d7e5e2a555c66d6768db7672082428ad1476"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16081,
+    "lines": 123,
+    "path": "target-bar-xiv/_m18_03.lua",
+    "sha256": "929759e91c5a8d9666b934f20489de17abcffd5b5ebda3d1e3e9a098080f7daf"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16264,
+    "lines": 118,
+    "path": "target-bar-xiv/_m18_04.lua",
+    "sha256": "d849f896c21fc36801091635f57c466ace87d8c99b982a582218b43ed57302db"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16264,
+    "lines": 123,
+    "path": "target-bar-xiv/_m18_05.lua",
+    "sha256": "e53397b468ee6e4810aa2ff2fa8f61acd32af49783da025a87d079151923c4f2"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16147,
+    "lines": 114,
+    "path": "target-bar-xiv/_m18_06.lua",
+    "sha256": "d5c1663ee116d7008a4eb8659a87fdb9989a1fb35ba92b8c2a7fdccb26234c3a"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16176,
+    "lines": 120,
+    "path": "target-bar-xiv/_m18_07.lua",
+    "sha256": "f7f6e82e853543dbf3a2cbb840d3a17c3db4e6b32d2948d01ecd3b120a66597e"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 11566,
+    "lines": 157,
+    "path": "target-bar-xiv/_m18_08.lua",
+    "sha256": "5c240a614953b5c6e9fa3a51f925941538f22101cf0581b5dc22d2ebbc5ce87d"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 14496,
+    "lines": 214,
+    "path": "target-bar-xiv/_m18_09.lua",
+    "sha256": "2c60589d969aaa8a54bf3c9e6e2f22d2081f1cbf593d3085fcfdffb8ccf052b0"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 19053,
+    "lines": 394,
+    "path": "target-bar-xiv/_m18_10.lua",
+    "sha256": "b7df151e86964b1a5da8dc6c2dc10af4d4f423206821e40681668df3320154f7"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 11670,
+    "lines": 246,
+    "path": "target-bar-xiv/_m18_11.lua",
+    "sha256": "7e6e12459f28d6e7744d33e38c9118e47534e2e41ce5b3c79c486044507be9ba"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 7095,
+    "lines": 85,
+    "path": "target-bar-xiv/_m18_12.lua",
+    "sha256": "f8a6145b7a3f0f36315c65fcaa32fc28d9febdb19e88ffc2ed42fc5285737597"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 21562,
+    "lines": 396,
+    "path": "target-bar-xiv/init.lua",
+    "sha256": "7774f8ec4d6b15645d12aa9597ef6a088ff04983edc9443b3c14641a1de9c8fa"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3958,
+    "lines": 30,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_000.lua",
+    "sha256": "40a43dfc400214b17f8e8bac98ef55a2d9fa7418e80e6d188f77bfb9f7d4b2df"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3924,
+    "lines": 29,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_001.lua",
+    "sha256": "72e5d331294f3af6b137b119ae93cab6f9cf7894d3ffcec30c93f1343612bc60"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4040,
+    "lines": 26,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_002.lua",
+    "sha256": "f688c8143b9f22e9b5f022f7bf5fd9fd2b952a6f13f70297874c86227a6a32e0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4037,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_003.lua",
+    "sha256": "ba0b6bc83612a51a3b193fed248a512954e7ef8461a616f20ac9c4bbdc40785b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4011,
+    "lines": 30,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_004.lua",
+    "sha256": "c8cd607a028c0c26ee4d9be1299d87cb3dc9b6f6c5d13723f164b69b10a753ec"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4081,
+    "lines": 31,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_005.lua",
+    "sha256": "e811bd5cf9a567309943bbbd27c6c1a4e4dbecf3db489f9faacd5f30b23e8334"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3966,
+    "lines": 30,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_006.lua",
+    "sha256": "bc946cf31114bc83c5cf3fc9427f45fa8e403f8ac0743b81921b95a481e7e126"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4049,
+    "lines": 30,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_007.lua",
+    "sha256": "19c4e3a5b2253abc5e75baaff5675d2e0dd5af29c10f921cd15856ed19e75251"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4008,
+    "lines": 30,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_008.lua",
+    "sha256": "2ff0afe55885ce3a96fa8571e7540fa05b4abf59b3fa40bbb8932218ad90dfaa"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3974,
+    "lines": 24,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_009.lua",
+    "sha256": "a3e8c65110c65db2539ee80758dbcde1db14ff50db08a007d4801f0b0932cedf"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4058,
+    "lines": 22,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_010.lua",
+    "sha256": "1fafa34177d0c4b911313b929fe31b35de2a60a6f2fb01dcff2947a55f10eab0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4071,
+    "lines": 29,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_011.lua",
+    "sha256": "2667448adb64700dc44a9fda72f6f3d7fb63cfbbafbea5576043252d3717f1d7"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3885,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_012.lua",
+    "sha256": "e5ad13f719516f581e74db0a7ae1069f234e26cbed13e874837ec2ffd1e2be8a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3956,
+    "lines": 27,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_013.lua",
+    "sha256": "2a09ce61e3be588cd1abb1ae6af4bf936ffc751f4dfa97f213466c4106fa61b0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4011,
+    "lines": 29,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_014.lua",
+    "sha256": "0a5d1a400a1c92718943125b8733f74368817dc6bb9fa0bdf3b8bac2a1bc028c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3960,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_015.lua",
+    "sha256": "43c63629ff143e240d9c5d3cfa5140e013114cbcc11260f960b2ee2e36a4889a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4044,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_016.lua",
+    "sha256": "14321d1fba4669f2ee45cbd3f665bd882a558eff7a4ae7faa742febb05925a84"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4042,
+    "lines": 25,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_017.lua",
+    "sha256": "aab2069edacb9a94f852445d70bb17867e63e72e2eb72d7c20ec5619fdde9b7b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3941,
+    "lines": 26,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_018.lua",
+    "sha256": "0781bb6223a24c9a40f53ef6213dff532426ba736feeb50abb506f4118264508"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3968,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_019.lua",
+    "sha256": "ddadd3347ec8ce6a60863b52bfb7607836925d08a22c52909d1149fc106e6a78"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4057,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_020.lua",
+    "sha256": "e8e200491e5a73a8a04b02f5813faaa0f6e556525578a98a0f62c59abb7cc59d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4045,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_021.lua",
+    "sha256": "0601a81656503b81d2330505897ea00d7c138066c22bd9ab73d67f9cbc0be8cb"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4023,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_022.lua",
+    "sha256": "f2b7a334ab31c7774279629eae3454529c17a16e872a7f3ffa263cb6d4d90198"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3870,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_023.lua",
+    "sha256": "636466796eb9370ce347c189241061c612b4d78a6e2a8a02dfc146dcab28f6d8"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4000,
+    "lines": 23,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_024.lua",
+    "sha256": "2321923597833a60a3e26571c5add305732da5e11463e2727fb4966cb132e212"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3942,
+    "lines": 23,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_025.lua",
+    "sha256": "d4db4f33b04a49b874cc4a7ea61d44c18560be4ab4bacc7ff65ad283cbfd8bf6"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3981,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_026.lua",
+    "sha256": "e9bb30e1abb6f6a1787ae1ea07951e5be472fe9c5be187bdf76c25ce02b0f01b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3955,
+    "lines": 29,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_027.lua",
+    "sha256": "53437a72ac4d92a4233d77032031bc5dc85bf9929a3b30becbedd9ddeceabd87"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4080,
+    "lines": 30,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_028.lua",
+    "sha256": "6867ec937c5280c6aa92cccc33d474ea3fed91b10e741693b82ee53ac30d00a5"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3684,
+    "lines": 25,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_029.lua",
+    "sha256": "f2093fc06db35146b8f3344d48234c6ba2c6a992cf26efd81ecf322b47fa268a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4084,
+    "lines": 26,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_030.lua",
+    "sha256": "c08de88707e642699d538d3be7ddf191cfddda12765dfcaec9cd745892efb5b6"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4059,
+    "lines": 28,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_031.lua",
+    "sha256": "e515845cfc4e47f347faced51d536f7ad636d90bf2eb433e0b97b6bf99e5fe27"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4082,
+    "lines": 57,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_032.lua",
+    "sha256": "81d4524129e994f3092550edfadfd2a216448f7f1e6c7775745f3afae96b1e62"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4082,
+    "lines": 56,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_033.lua",
+    "sha256": "903903538733b4fdc62422bb5d276f1e2f8bf7c15d879ce9c12e34b77dae2cd5"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3181,
+    "lines": 35,
+    "path": "target-bar-xiv/src/budget_data/src_status_map_034.lua",
+    "sha256": "0bd21d612a4e36a1b6d868a0a1ca9f3a5e42d81133c32d7e33bd41169f03602f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10461,
+    "lines": 227,
+    "path": "target-bar-xiv/src/combat.lua",
+    "sha256": "f9c41c32790f27e4bc1a2ccbf62daccd6b613193a2dd97257bb6260915538e47"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 846,
+    "lines": 9,
+    "path": "target-bar-xiv/src/config_schema.lua",
+    "sha256": "280adef1aa3ab2278fa19c80003eb9bfb6695f830fa26c24f9fee6478d429fd4"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5533,
+    "lines": 38,
+    "path": "target-bar-xiv/src/status_map.lua",
+    "sha256": "c38d71b243424a71ecde3b1e9030b3c196786d2d757e3cfd69517087e09702ce"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1814,
+    "lines": 40,
+    "path": "target-bar-xiv/src/status_observer.lua",
+    "sha256": "5a5929c14ea03f0151d45912699f86f6bb758491a8e26b0eae8ec9b99d8bda37"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 8184,
+    "lines": 103,
+    "path": "target-bar-xiv/src/status_png.lua",
+    "sha256": "281270cf52795b495b6abfd12e1c50a330ee9d717db76fa95ceda233db4cb88b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1075,
+    "lines": 51,
+    "path": "target-bar-xiv/src/style.lua",
+    "sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 948,
+    "lines": 14,
+    "path": "target-bar-xiv/src/target_palette.lua",
+    "sha256": "f278ea82e5900dc4be199fcd003f3d3ebf3cc92693655b0c58e86d66d8d4426c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4791,
+    "lines": 143,
+    "path": "target-bar-xiv/src/tooltip.lua",
+    "sha256": "dfbbfe8d5fe9ca4b2a92dc3c8d3161b037e1f3556fac54a7ef011481de4502f0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 19397,
+    "lines": 399,
+    "path": "target-bar-xiv/src/xiv.lua",
+    "sha256": "de87b068116d09221c4c27063b455e5026e98ca3daf18a4d6545e73726f8e3ca"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 11080,
+    "lines": 332,
+    "path": "target-cycle-xiv/init.lua",
+    "sha256": "46083da7870f27395528a420ba44911013a9bb20f0623fb149e2482291da3762"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 22211,
+    "lines": 591,
+    "path": "timers/_m18_00.lua",
+    "sha256": "270f74bcd68ac31e431be3b18a739dd969edd0e1a2f2d3734e4fa5dcda320e53"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 21870,
+    "lines": 635,
+    "path": "timers/_m18_01.lua",
+    "sha256": "1a1ccbbf8a5b0267cb8d46c07a9f312aa020441989d4564744179b1dc39cb99d"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 11689,
+    "lines": 328,
+    "path": "timers/_m18_02.lua",
+    "sha256": "03c327929d63704bb5205b868606278ee49be22049cb1e8636439d80b3d91f6f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 22111,
+    "lines": 586,
+    "path": "timers/durations.lua",
+    "sha256": "d0f1ea803f7da1505dea52c3e1afc09a13126d59046b819d8687855a7ae105a2"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 21773,
+    "lines": 630,
+    "path": "timers/engine.lua",
+    "sha256": "931ba4c46f9e9e3538d213bab95e2382f13da105e3d1661e88191826749eda6e"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6859,
+    "lines": 176,
+    "path": "timers/init.lua",
+    "sha256": "6ee16b5a2ad4e18624267bbb765d260bf0f062a364c49d2de86608ffa720b02f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 11594,
+    "lines": 323,
+    "path": "timers/rows.lua",
+    "sha256": "f8ddb02e349a70ccfba020552e4374da0ccf10911c631e6c8909d789fdc46089"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 13283,
+    "lines": 262,
+    "path": "xiv-aggro/_m18_00.lua",
+    "sha256": "3549e4d03e57003edb25dff793b1a372b9b695ac27b7fbcfe332bc1d9bf3cddd"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10956,
+    "lines": 219,
+    "path": "xiv-aggro/_m18_01.lua",
+    "sha256": "7c6ed463ad60222551a6a1a517bc06d05c1de5b4f9c1904679152b8578c9f406"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 11772,
+    "lines": 251,
+    "path": "xiv-aggro/init.lua",
+    "sha256": "536fc702f7ceec2e42345d2b38985e7f41ffed1af3c026ca404f199b493f6626"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 776,
+    "lines": 9,
+    "path": "xiv-aggro/src/config_schema.lua",
+    "sha256": "852e94c1b96208ec20cdd8c454d9c6851870af5652866bd04b3fd11108299e6f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "xiv-aggro/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3755,
+    "lines": 83,
+    "path": "xiv-aggro/src/observer.lua",
+    "sha256": "5613981378c34de3a3459f197b88a47ab837cd77c3d59ef64f1c4f4445531015"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1075,
+    "lines": 51,
+    "path": "xiv-aggro/src/style.lua",
+    "sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10858,
+    "lines": 214,
+    "path": "xiv-aggro/src/xiv.lua",
+    "sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1775,
+    "lines": 41,
+    "path": "xiv-buff-bar/init.lua",
+    "sha256": "46b8058d5d1d69ee3796c7346eaec257c1cb12295e2c35d41b62f4e0fd18f995"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 16432,
+    "lines": 408,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "sha256": "505f0a944783f4cd98d780158c37b7f78363e5f346291ca000e2494895aecee5"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6239,
+    "lines": 73,
+    "path": "xiv-buff-bar/src/status_png.lua",
+    "sha256": "08e91a60ad4437d3b1e6b58aa294ce0cfc685b98e3057e2a662e3a42202f905d"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 9727,
+    "lines": 179,
+    "path": "xiv-cast-bar/_m18_00.lua",
+    "sha256": "a84e2211e7fb5fbbc44bdd65675442ebe3655c846526c93116f1c57e273b3409"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10956,
+    "lines": 219,
+    "path": "xiv-cast-bar/_m18_01.lua",
+    "sha256": "7c6ed463ad60222551a6a1a517bc06d05c1de5b4f9c1904679152b8578c9f406"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 13621,
+    "lines": 279,
+    "path": "xiv-cast-bar/init.lua",
+    "sha256": "27ffae53979220890fb01b7b765dab73b84aa85163e7eae5015287c113d2392a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1001,
+    "lines": 11,
+    "path": "xiv-cast-bar/src/config_schema.lua",
+    "sha256": "5c2b1ca8a973bf603e72525f31d22a64da5294bf015831843f0c491f362e1d15"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "xiv-cast-bar/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10858,
+    "lines": 214,
+    "path": "xiv-cast-bar/src/xiv.lua",
+    "sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 903,
+    "lines": 21,
+    "path": "xiv-config/_m18_00.lua",
+    "sha256": "906137b71178d8225eb402cccb55a8f74a27c9f65b7853643370fd5ad15158cf"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 16854,
+    "lines": 326,
+    "path": "xiv-config/init.lua",
+    "sha256": "4ff332cbe709f6676093ef405c41b028b4acb6a8464433a21f6f6362ab5acf7b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 801,
+    "lines": 16,
+    "path": "xiv-config/src/catalog.lua",
+    "sha256": "9e716281351bc55f1aeb9638e1389cb6c92fe6775ce0386f2fc21b26659ee61c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6837,
+    "lines": 126,
+    "path": "xiv-config/src/hud_config.lua",
+    "sha256": "e06ef37557d8863056c91b614f9e7e1ac9f69b74a11f0cda5820b40a79917bf9"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 24902,
+    "lines": 595,
+    "path": "xiv-enemy-info/init.lua",
+    "sha256": "307142057c12f0edb1d1935a38127800f7304f606e1b258d09a6155aa909d212"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 2965,
+    "lines": 65,
+    "path": "xiv-enemy-info/src/hud_cache.lua",
+    "sha256": "9f26fa6b3f711bd3b08603d39668104c2359ec4e4d6d2c9ae8f35f9c2d89f61b"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6048,
+    "lines": 183,
+    "path": "xiv-enemy-info/src/hud_diff.lua",
+    "sha256": "73761e331ad6a6d80934a6ff3aa0d69202c2d7aaa2af7b4c50a604a5ab4570cb"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1075,
+    "lines": 51,
+    "path": "xiv-enemy-info/src/style.lua",
+    "sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4935,
+    "lines": 149,
+    "path": "xiv-enemy-info/src/tooltip.lua",
+    "sha256": "9f1f69b1876026d599c974a74f3d61359b3572cb183a7c3a6dd82a585f2e86bd"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 7513,
+    "lines": 151,
+    "path": "xiv-enemy-info/src/xiv.lua",
+    "sha256": "288e238b8c1956937c645f28cef2845fc91a9f3942204acad61def2fa7f59cba"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 13108,
+    "lines": 247,
+    "path": "xiv-exp-bar/_m18_00.lua",
+    "sha256": "e501eeff10f4a85ecb158581e6b21766c8d07f04bc6201af8c3951fc3e6aec4f"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10514,
+    "lines": 211,
+    "path": "xiv-exp-bar/_m18_01.lua",
+    "sha256": "67a622fee711f47109a512dcc99588235c7e676c8690b8e4c99bfa05310d1210"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 15388,
+    "lines": 294,
+    "path": "xiv-exp-bar/init.lua",
+    "sha256": "782a52e5f676f54c125ee5ee9491c48108d40be2699f4bc057a5e29209aa9654"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1074,
+    "lines": 12,
+    "path": "xiv-exp-bar/src/config_schema.lua",
+    "sha256": "c8824091dfa440ac26b6b691dad5d73618358f5bea6c1d10e65bb112c4fdb404"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "xiv-exp-bar/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3284,
+    "lines": 65,
+    "path": "xiv-exp-bar/src/points.lua",
+    "sha256": "bb7b7036788c36fde42f7356e12c38c2b6dd5bbcf66a8408647cb692a07bc916"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10416,
+    "lines": 206,
+    "path": "xiv-exp-bar/src/xiv.lua",
+    "sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10957,
+    "lines": 255,
+    "path": "xiv-hud-toggles/init.lua",
+    "sha256": "5d07948522137e9ecf69a6c8e089821376e05d238c3c2243f53824eb9e3e3618"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 11081,
+    "lines": 209,
+    "path": "xiv-notify/_m18_00.lua",
+    "sha256": "a957fd8885d086dba41bcfb9c17c547e5944be7b39db0b95d0c737d7b1487002"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16596,
+    "lines": 320,
+    "path": "xiv-notify/_m18_01.lua",
+    "sha256": "748c8f9a26ba87c4f225fbba0d88be327e3b2395cffba6e14b7a07cd0ad5266d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 9941,
+    "lines": 217,
+    "path": "xiv-notify/init.lua",
+    "sha256": "07ce10c6b81073025a5ea7e1eb1337ae0a3a284c86e6809e58b3471419790c3e"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1223,
+    "lines": 12,
+    "path": "xiv-notify/src/config_schema.lua",
+    "sha256": "c1b4ed6bd244d655565a142285c57175d95d7964f8144fa17ca69a74ab61508a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-notify/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 2712,
+    "lines": 61,
+    "path": "xiv-notify/src/inventory.lua",
+    "sha256": "7ac9bc73c2acf37fbf2cf1114f3e3812d63e9a8517a2bf2d6a54dc851449f9b0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5614,
+    "lines": 99,
+    "path": "xiv-notify/src/requests.lua",
+    "sha256": "aaf5a14f94563dd292ed603e5f40283a148c2621c3402fec27cdf0b4b1be50e6"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1075,
+    "lines": 51,
+    "path": "xiv-notify/src/style.lua",
+    "sha256": "d9c2a852e158d1f29b53259372416f9fec572ad0c6a89642a815a613c617833d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10858,
+    "lines": 214,
+    "path": "xiv-notify/src/xiv.lua",
+    "sha256": "ea148ba849338e4b9df2d6b44e2158f84abe8609c9837e7913c51455047112db"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 15392,
+    "lines": 329,
+    "path": "xiv-parser/_m18_00.lua",
+    "sha256": "a4948a6b2211f5b747068972e80f9906aecf78024f3bc7d99b32c777eec7afc5"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10752,
+    "lines": 182,
+    "path": "xiv-parser/_m18_01.lua",
+    "sha256": "ce2bb88e77062adbcd8e4bfca36bb736c2038985ab864ebe9b7ce2f66671bbd3"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10514,
+    "lines": 211,
+    "path": "xiv-parser/_m18_02.lua",
+    "sha256": "67a622fee711f47109a512dcc99588235c7e676c8690b8e4c99bfa05310d1210"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 20999,
+    "lines": 357,
+    "path": "xiv-parser/init.lua",
+    "sha256": "01111a61da3d90e7003fe5f993f32afe1117a8f4b2b273dcc50fd734fc773b21"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1898,
+    "lines": 18,
+    "path": "xiv-parser/src/config_schema.lua",
+    "sha256": "0b4818de0b3fd56b21dffccc32e6b0e84fb2629a928ec66ccbe2aadc344bbbe3"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1712,
+    "lines": 44,
+    "path": "xiv-parser/src/context.lua",
+    "sha256": "ae5ea2e94f04031068fde6673fb7504d5cde4d8f5c9d1b7558865f8487fc12f6"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-parser/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "xiv-parser/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3005,
+    "lines": 95,
+    "path": "xiv-parser/src/messages.lua",
+    "sha256": "1f50fc32fc5b194b9929fe3a5f361780d908162156b77d3190169d022818c141"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10651,
+    "lines": 177,
+    "path": "xiv-parser/src/parser.lua",
+    "sha256": "f9c0c0f6eeff8511395878577fbdfbbaf03a92468843833209b62d770f44ea87"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10416,
+    "lines": 206,
+    "path": "xiv-parser/src/xiv.lua",
+    "sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 15274,
+    "lines": 311,
+    "path": "xiv-party-list/_m18_00.lua",
+    "sha256": "13df083ed9948b24c8a8a06be979b7fd05de378cdfab8d3ae8cf24b6f1a9f1cb"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 19191,
+    "lines": 396,
+    "path": "xiv-party-list/_m18_01.lua",
+    "sha256": "e95b209dcf35d869a58b96921c77a2cf6188aea1dba5307ed1dcec07b09009e2"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 6331,
+    "lines": 78,
+    "path": "xiv-party-list/_m18_02.lua",
+    "sha256": "41ad74514c2b63c68b2d0be3d9c22d722b1ca513e03839e1acbbea9fac5e2c57"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 52012,
+    "lines": 1099,
+    "path": "xiv-party-list/init.lua",
+    "sha256": "ae14ff1fca03b5777d619f8c746652c421fbc889a751f4e5c5066a45afa027a7"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1374,
+    "lines": 16,
+    "path": "xiv-party-list/src/config_schema.lua",
+    "sha256": "9905190e0a83b07d1309b2638e55d7dc80af930f1ecd852e2caeee8813686706"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "xiv-party-list/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6239,
+    "lines": 73,
+    "path": "xiv-party-list/src/status_png.lua",
+    "sha256": "08e91a60ad4437d3b1e6b58aa294ce0cfc685b98e3057e2a662e3a42202f905d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 5150,
+    "lines": 125,
+    "path": "xiv-party-list/src/trusts.lua",
+    "sha256": "e5415b92b639a82eeb5aefb193db30005916dea3b61e9e0705c87029dc088b4f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 19093,
+    "lines": 391,
+    "path": "xiv-party-list/src/xiv.lua",
+    "sha256": "79426ab6833911232613411a60ac81a1d0ad14e1977de9381fa58e9b9719dfff"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 12566,
+    "lines": 328,
+    "path": "xiv-rdm-buffs/init.lua",
+    "sha256": "52fa59408422c63d1d62b7e80d9157ed1c05340237b163a42fb989faacd1ec3d"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16325,
+    "lines": 187,
+    "path": "xiv-skillchain/_m18_00.lua",
+    "sha256": "26cf2b6d21eb1f11c68f5991ae6dec2d1dd2acaca940b139a44908e758ca5e7d"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16486,
+    "lines": 213,
+    "path": "xiv-skillchain/_m18_01.lua",
+    "sha256": "c764587eeaab98524e2f7a52aa66c47094909eeb2e3ed31fa7e3a39f40c76352"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 16393,
+    "lines": 217,
+    "path": "xiv-skillchain/_m18_02.lua",
+    "sha256": "9e7174956a219d9bd4136a42c808deb05f897b7af0132b52d582b7fabebf6ffb"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 15702,
+    "lines": 296,
+    "path": "xiv-skillchain/_m18_03.lua",
+    "sha256": "0529ee4d4b34b31a67dbecd6d5a8ece299597dd3dcdb5b1fb00967bbb39606a5"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 8695,
+    "lines": 166,
+    "path": "xiv-skillchain/_m18_04.lua",
+    "sha256": "501e7037753a6a59fdd611e807f03fe3a53a75e2c9f14870a0808dad933a8b37"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 10514,
+    "lines": 211,
+    "path": "xiv-skillchain/_m18_05.lua",
+    "sha256": "67a622fee711f47109a512dcc99588235c7e676c8690b8e4c99bfa05310d1210"
+  },
+  {
+    "bundle_candidate": true,
+    "bytes": 14159,
+    "lines": 385,
+    "path": "xiv-skillchain/_m18_06.lua",
+    "sha256": "d88a83eadac67be8ae3098b75327948ce892af24db06eafc6b460a5dddf406c9"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 15162,
+    "lines": 293,
+    "path": "xiv-skillchain/init.lua",
+    "sha256": "89a5706f7c0dea38908ab26fde997b8f1d053a1297a7ea3288c1755612b1c4a1"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4562,
+    "lines": 122,
+    "path": "xiv-skillchain/sc.lua",
+    "sha256": "3c7edbcecf04e88cff1a9d5491503d523c0e7a8bad3ef901036c0e5f009d2909"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4033,
+    "lines": 44,
+    "path": "xiv-skillchain/src/budget_data/sc_000.lua",
+    "sha256": "fb184e515d4eb725e88866b11dae1b38b7835b7da21316e011234cc6d59c8016"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3997,
+    "lines": 44,
+    "path": "xiv-skillchain/src/budget_data/sc_001.lua",
+    "sha256": "866b86bcf1a7d90bf255a4beeb36ef6b9b6eb2befbdfe7de5186771721a62cd9"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4047,
+    "lines": 44,
+    "path": "xiv-skillchain/src/budget_data/sc_002.lua",
+    "sha256": "e77f2ee446841664286e802972d44a8411c6c54414e0a93b3c63adf5d979c3c2"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4027,
+    "lines": 44,
+    "path": "xiv-skillchain/src/budget_data/sc_003.lua",
+    "sha256": "09c64238df1dee2c9e29edb875b4de3f08e87aaacc1eb81db9ae0a5bb90bf8c2"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4057,
+    "lines": 44,
+    "path": "xiv-skillchain/src/budget_data/sc_004.lua",
+    "sha256": "79111fbbf600b29442f5bbe3b9db75d5487ee07df044b634a026e9d1e9e2c677"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4080,
+    "lines": 52,
+    "path": "xiv-skillchain/src/budget_data/sc_005.lua",
+    "sha256": "4125389b927ac01cd1c1d0e22bc282335158182c000d5f1399b66dc27f004b5c"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4046,
+    "lines": 53,
+    "path": "xiv-skillchain/src/budget_data/sc_006.lua",
+    "sha256": "aeeca75080014df587dc72fc6d82ab4ca54f5f9997583d115cb291515f46a7cf"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4082,
+    "lines": 53,
+    "path": "xiv-skillchain/src/budget_data/sc_007.lua",
+    "sha256": "8ab22952b1f9956f6ebf97e84bdd32e5e8355e73685f5ae1669ea5cd2dc9aba0"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4033,
+    "lines": 52,
+    "path": "xiv-skillchain/src/budget_data/sc_008.lua",
+    "sha256": "8ae0ec17121987c3718dba83b7703c67bb0c52eb15b9238c3b2dbe2579926056"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4028,
+    "lines": 52,
+    "path": "xiv-skillchain/src/budget_data/sc_009.lua",
+    "sha256": "a02fd9f1c5825bd156d118eb92f6815c0b4331c90d67a2355dd3d9a83a887a2a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4040,
+    "lines": 51,
+    "path": "xiv-skillchain/src/budget_data/sc_010.lua",
+    "sha256": "a5ecc05e576cfe3da205c6dffe4ef4f729585b519d0a58aff8d0afdd24f8ce24"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4071,
+    "lines": 51,
+    "path": "xiv-skillchain/src/budget_data/sc_011.lua",
+    "sha256": "f70c06c11955574464c9e90b27a3707ba278509f3c3ce5d8d7e81bfd0d509ff6"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4056,
+    "lines": 56,
+    "path": "xiv-skillchain/src/budget_data/sc_012.lua",
+    "sha256": "afbf5d9950576a0ebbcea5471f12d133edcbd08f17b56dbe6a0e36d32e23a991"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 4066,
+    "lines": 62,
+    "path": "xiv-skillchain/src/budget_data/sc_013.lua",
+    "sha256": "640f6fc332356fe34e5f3f98ff59c6844e9bc2363d9078d93d9b2d14170913f8"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 851,
+    "lines": 15,
+    "path": "xiv-skillchain/src/budget_data/sc_014.lua",
+    "sha256": "3802154364d3a99a73de38228831a9e843d64239ef9e8df43d83e82e8efc8485"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 568,
+    "lines": 8,
+    "path": "xiv-skillchain/src/config_schema.lua",
+    "sha256": "3577652aa0feb5548b8d97596d497e1ab5ad6d299f45a90a49c0cdf4bb5e694f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 6983,
+    "lines": 127,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "sha256": "5cd6a43b379d383b23d83b483f6046b96d0250850dd9baea4648f0613aeeac5d"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1581,
+    "lines": 32,
+    "path": "xiv-skillchain/src/hud_drag.lua",
+    "sha256": "729ce7571a8b590254ca4c7c7c74f8fde627d2538d4e47c17738b94977b7c373"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1342,
+    "lines": 18,
+    "path": "xiv-skillchain/src/sc_data.lua",
+    "sha256": "0afc8ade2d9d0f8ccf80d683045fddf19619895290134f4813fcf7906bbdbcb1"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 10416,
+    "lines": 206,
+    "path": "xiv-skillchain/src/xiv.lua",
+    "sha256": "a60323fd50cb545dac6078e48c2c0c385d9d8873a39f7ebfa55b0b2bff581e13"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 14061,
+    "lines": 380,
+    "path": "xiv-skillchain/tracker.lua",
+    "sha256": "1b7165ce812008b79c2e8efe734a5d3c5bbc3e65822f8222898234c2d15f71a6"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 7656,
+    "lines": 222,
+    "path": "xiv-spell-groups/filter.lua",
+    "sha256": "afb27093c791bb0e1bfb46466a8114a1e88b1a84b135c4a3ef0f406a9bd0fa9e"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 8987,
+    "lines": 151,
+    "path": "xiv-spell-groups/groups.lua",
+    "sha256": "d656140eb0e4a4d2a97e20988d430840e31bb67a004b1649f1e9a4938ead7426"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1229,
+    "lines": 41,
+    "path": "xiv-spell-groups/main.lua",
+    "sha256": "65f64a865b36cef3ba7e98d4decd8bb2e6071ec7b1e10f480aa195be7a250b08"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 1595,
+    "lines": 60,
+    "path": "xiv-spell-groups/prune.lua",
+    "sha256": "2de0bb2150812c29ea6aa121fba6ed517ee232c71f53bb72ca94dddb23a22599"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 2824,
+    "lines": 102,
+    "path": "xiv-spell-groups/sort.lua",
+    "sha256": "9088ee37840b219f5008568811a5dffdd80afabae774793cf6e8444e265c23ab"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 8370,
+    "lines": 238,
+    "path": "xiv-spell-groups/window.lua",
+    "sha256": "3c1ec7b987c735df4c03430c218f1c3c8868e9461b25d4926eb2bb601fb9198a"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 836,
+    "lines": 23,
+    "path": "xiv-status-art/init.lua",
+    "sha256": "783fa67ba631fe4cf59d2e969ee5130a38b8aafd8952281b1eca20dd66035cda"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 3108,
+    "lines": 184,
+    "path": "xiv-status-art/src/art_map.lua",
+    "sha256": "7924c8ce10ca77d57d10bb7765cc0767d7217ddcabb301974bff98a562e2113f"
+  },
+  {
+    "bundle_candidate": false,
+    "bytes": 8252,
+    "lines": 203,
+    "path": "xiv-ui-skin/init.lua",
+    "sha256": "343624dd73d58a161fd0723abed05098cb4dbf4d7985f9f7c4704595f7cb315a"
+  }
+]

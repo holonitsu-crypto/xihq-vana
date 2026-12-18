@@ -1,0 +1,254 @@
+[
+  {
+    "kind": "literal_registration",
+    "line": 211,
+    "name": "xft",
+    "path": "focus-target-xiv/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 176,
+    "name": "hbx",
+    "path": "hotbars-xiv/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 727,
+    "name": "padbars",
+    "path": "pad-bars/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 210,
+    "name": "xpb",
+    "path": "player-bars-xiv/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 379,
+    "name": "xtb",
+    "path": "target-bar-xiv/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 323,
+    "name": "tcx",
+    "path": "target-cycle-xiv/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 243,
+    "name": "xa",
+    "path": "xiv-aggro/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 27,
+    "name": "xbb",
+    "path": "xiv-buff-bar/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 267,
+    "name": "xcb",
+    "path": "xiv-cast-bar/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 324,
+    "name": "xui",
+    "path": "xiv-config/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 588,
+    "name": "ei",
+    "path": "xiv-enemy-info/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 285,
+    "name": "xxp",
+    "path": "xiv-exp-bar/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 238,
+    "name": "xht",
+    "path": "xiv-hud-toggles/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 205,
+    "name": "xn",
+    "path": "xiv-notify/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 348,
+    "name": "xdp",
+    "path": "xiv-parser/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 1072,
+    "name": "xpl",
+    "path": "xiv-party-list/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 307,
+    "name": "buffs",
+    "path": "xiv-rdm-buffs/init.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 285,
+    "name": "xsc",
+    "path": "xiv-skillchain/init.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 77,
+    "name": "tele",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 81,
+    "name": "summon",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 86,
+    "name": "roll",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 94,
+    "name": "rune",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 97,
+    "name": "bar",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 98,
+    "name": "barra",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 100,
+    "name": "barstatus",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 105,
+    "name": "gain",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 106,
+    "name": "boost",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 108,
+    "name": "carol",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 111,
+    "name": "etude",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 114,
+    "name": "mazurka",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 116,
+    "name": "ninbuff",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 120,
+    "name": "indi",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 125,
+    "name": "en",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 129,
+    "name": "trust",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 131,
+    "name": "spikes",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 133,
+    "name": "storm",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 138,
+    "name": "debuffs",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 141,
+    "name": "buffs",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 146,
+    "name": "custom1",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 147,
+    "name": "custom2",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "dynamic_group_candidate",
+    "line": 148,
+    "name": "custom3",
+    "path": "xiv-spell-groups/groups.lua"
+  },
+  {
+    "kind": "literal_registration",
+    "line": 167,
+    "name": "xskin",
+    "path": "xiv-ui-skin/init.lua"
+  }
+]

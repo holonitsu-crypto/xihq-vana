@@ -21,7 +21,7 @@ Scope is **Vana Client only**. The XIHQ gameplay behavior to implement is specif
 ## Plan summary — steps and status
 
 Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not started, 🔒 not authorized yet.
-**Continue from the first ⏳ step.** When you finish or start a step, update its status here and in `PROJECT-STATE.md` in the same commit as your work.
+**Continue from the first 🔄 step if one exists; otherwise continue from the first ⏳ step.** When you finish or start a step, update its status here and in `PROJECT-STATE.md` in the same commit as your work.
 
 0. ✅ **Preparation** — finished 2026-12-18
    - ✅ Plan written and reviewed (plan v1.0 + Astra response in `chat history/`)
@@ -29,9 +29,12 @@ Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
    - ✅ Repository created with `port/`, `other mods/`, `chat history/`, `PROJECT-STATE.md`, this file
    - ✅ Reference screenshots of current setup stored in `port/reference-screenshots/`
    - ✅ Confirmations recorded: newest Vana Client, installed mods match GitHub, CatsEyeXI permission obtained
-1. ⏳ **Phase 0A — Complete source and dependency audit** ← **CONTINUE HERE**
-   - Audit all 24 XIV mods at pinned commit `e698ed5`: manifests, entry points, embedded Lua modules, controller filters, pointer interactions, commands/collisions, settings schemas, inter-mod dependencies, timers/per-frame work, native visibility/resource ownership, assets, permissions.
-   - Output: audit documents in this repo (suggested `port/phase-0/`), updating `PROJECT-STATE.md`.
+1. 🔄 **Phase 0A — Complete source and dependency audit** ← **CONTINUE HERE**
+   - Started 2026-12-18. Part 1: all 24 expected manifest headers located; versions and requested permissions recorded; selected controller filters, command dispatch, provider identities and M18 catalogue execution inspected against pinned source.
+   - Audit material: `port/phase-0/`.
+   - Latest response: `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md`.
+   - Remaining: exhaustive tracked-file, Lua, embedded-module, asset, settings, dependency, pointer, keyboard, native ownership, recurring-work and packaging audit; offline collector execution and validation.
+   - Do not start Phase 0B until Phase 0A is complete.
 2. ⏳ **Phase 0B — Passive integration probe** (`xihq-vana-0.1.0-probe1.zip`, first milestone)
    - Passive diagnostics only: controller availability/transitions, native UI mode, installed/loaded mods and providers, known input conflicts, performance, Lua errors, memory. Must not take over gameplay, disable mods, change bindings/settings, or execute actions.
 3. ⏳ **Phase 0C — Minimal crossbar proof**
@@ -56,7 +59,7 @@ Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
 12. 🔒 **Phase 7 — Validation and release** (not authorized yet)
     - Full regression + extended combat tests, thermal/performance validation, CatsEyeXI compatibility, controller disconnect/reconnect, mod recovery, package upgrades, settings migration, production archive, rollback documentation.
 
-Nothing beyond preparation has been started: no audit documents, no probe build, no code, no Android validation yet.
+Phase 0A is in progress. Initial manifest and conflict audit material has been prepared. Complete recursive source verification and offline validation are pending. No probe package, runtime gameplay implementation or Android validation exists yet.
 
 ## Read these next (in order)
 
@@ -67,13 +70,18 @@ Nothing beyond preparation has been started: no audit documents, no probe build,
    - Repo path: `chat history/xihq-vana-port-plan-v1.0.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/xihq-vana-port-plan-v1.0.md
 3. **Astra response (2026-12-18)** — independent review/preparation of the plan, Phase 0 sequence, remaining questions:
-   - Repo path: `chat history/xihq-vana-astra-response-2026-12-18.md`
-   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/xihq-vana-astra-response-2026-12-18.md
-4. **Reference screenshots** of Adam's current setup (commands menu + chat views):
+   - Repo path: `chat history/001-astra-response-2026-12-18-preparation.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/001-astra-response-2026-12-18-preparation.md
+5. **Phase 0A Part 1 response (2026-12-18)** — initial manifest inventory, source-confirmed controller and dependency findings, additional findings A01–A06, offline collector and remaining audit work:
+   - Repo path: `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md`
+   - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`
+   - Read the existing audit documents and regression fixtures before continuing the audit.
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/002-astra-response-2026-12-18-phase-0a-part-1.md
+5. **Reference screenshots** of Adam's current setup (commands menu + chat views):
    - Repo path: `port/reference-screenshots/` (read its `README.md` too)
    - https://github.com/holonitsu-crypto/xihq-vana/tree/main/port/reference-screenshots
 
-Also check `chat history/` for any newer AI response .md files added after 2026-12-18 — future response files are uploaded there:
+Also check `chat history/` for any newer AI response .md files — response files are numbered (001, 002, ...) in chronological order; read them in numeric order:
 https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
 
 ## This repository
@@ -102,9 +110,9 @@ https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
 
 ## Current status and next task
 
-Phase 0 preparation. Architecture and mod ownership are established; full source audit is pending; probe not yet built; no Android validation yet.
+Phase 0A is in progress. Preparation and architectural ownership decisions remain complete. The first audit installment records the expected 24-package inventory, selected source-confirmed conflicts, host command resolution, identity-dependent storage and initial scheduling findings.
 
-Next task: **Phase 0A — complete source and dependency audit** of the 24 XIV mods (see plan section 21 and Astra response section 11).
+Next task: continue Phase 0A Part 2 with exhaustive source-tree, Lua module, M18 bundle, manifest schema, asset and packaging enumeration. Read `port/phase-0/AUDIT-PROGRESS.md` and `chat history/002-astra-response-2026-12-18-phase-0a-part-1.md` before continuing.
 
 Still useful later (not blocking): saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any.
 

@@ -1,0 +1,373 @@
+{
+  "bar": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "barra": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "barstatus": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "boost": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "buffs": {
+    "collision_candidate": true,
+    "manifest_owners": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ]
+  },
+  "carol": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "custom1": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "custom2": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "custom3": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "debuffs": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "ei": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-enemy-info"
+    ],
+    "source_candidates": [
+      "xiv-enemy-info"
+    ]
+  },
+  "en": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "etude": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "gain": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "hbx": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "hotbars-xiv"
+    ],
+    "source_candidates": [
+      "hotbars-xiv"
+    ]
+  },
+  "indi": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "mazurka": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "ninbuff": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "padbars": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "pad-bars"
+    ],
+    "source_candidates": [
+      "pad-bars"
+    ]
+  },
+  "roll": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "rune": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "spikes": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "storm": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "summon": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "tcx": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "target-cycle-xiv"
+    ],
+    "source_candidates": [
+      "target-cycle-xiv"
+    ]
+  },
+  "tele": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "trust": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-spell-groups"
+    ],
+    "source_candidates": [
+      "xiv-spell-groups"
+    ]
+  },
+  "xa": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-aggro"
+    ],
+    "source_candidates": [
+      "xiv-aggro"
+    ]
+  },
+  "xbb": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-buff-bar"
+    ],
+    "source_candidates": [
+      "xiv-buff-bar"
+    ]
+  },
+  "xcb": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-cast-bar"
+    ],
+    "source_candidates": [
+      "xiv-cast-bar"
+    ]
+  },
+  "xdp": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-parser"
+    ],
+    "source_candidates": [
+      "xiv-parser"
+    ]
+  },
+  "xft": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "focus-target-xiv"
+    ],
+    "source_candidates": [
+      "focus-target-xiv"
+    ]
+  },
+  "xht": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-hud-toggles"
+    ],
+    "source_candidates": [
+      "xiv-hud-toggles"
+    ]
+  },
+  "xn": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-notify"
+    ],
+    "source_candidates": [
+      "xiv-notify"
+    ]
+  },
+  "xpb": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "player-bars-xiv"
+    ],
+    "source_candidates": [
+      "player-bars-xiv"
+    ]
+  },
+  "xpl": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-party-list"
+    ],
+    "source_candidates": [
+      "xiv-party-list"
+    ]
+  },
+  "xsc": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-skillchain"
+    ],
+    "source_candidates": [
+      "xiv-skillchain"
+    ]
+  },
+  "xskin": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-ui-skin"
+    ],
+    "source_candidates": [
+      "xiv-ui-skin"
+    ]
+  },
+  "xtb": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "target-bar-xiv"
+    ],
+    "source_candidates": [
+      "target-bar-xiv"
+    ]
+  },
+  "xui": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-config"
+    ],
+    "source_candidates": [
+      "xiv-config"
+    ]
+  },
+  "xxp": {
+    "collision_candidate": false,
+    "manifest_owners": [
+      "xiv-exp-bar"
+    ],
+    "source_candidates": [
+      "xiv-exp-bar"
+    ]
+  }
+}

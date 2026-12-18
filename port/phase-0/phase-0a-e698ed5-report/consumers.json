@@ -1,0 +1,134 @@
+[
+  {
+    "line": 161,
+    "path": "focus-target-xiv/init.lua",
+    "provider": "target-bar-xiv",
+    "service": "layout"
+  },
+  {
+    "line": 125,
+    "path": "player-bars-xiv/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 144,
+    "path": "player-bars-xiv/init.lua",
+    "provider": "xiv-cast-bar",
+    "service": "layout"
+  },
+  {
+    "line": 16,
+    "path": "suggestions/init.lua",
+    "provider": "skillchain",
+    "service": "rules"
+  },
+  {
+    "line": 104,
+    "path": "target-bar-xiv/_m18_11.lua::src.combat",
+    "provider": "timers",
+    "service": "effects_on"
+  },
+  {
+    "line": 101,
+    "path": "target-bar-xiv/init.lua",
+    "provider": "xiv-enemy-info",
+    "service": "icon_units"
+  },
+  {
+    "line": 112,
+    "path": "target-bar-xiv/init.lua",
+    "provider": "xiv-enemy-info",
+    "service": "row_extent"
+  },
+  {
+    "line": 258,
+    "path": "target-bar-xiv/init.lua",
+    "provider": "xiv-enemy-info",
+    "service": "bag_extent"
+  },
+  {
+    "line": 114,
+    "path": "target-bar-xiv/src/combat.lua",
+    "provider": "timers",
+    "service": "effects_on"
+  },
+  {
+    "line": 142,
+    "path": "xiv-aggro/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 162,
+    "path": "xiv-aggro/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 212,
+    "path": "xiv-config/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 354,
+    "path": "xiv-enemy-info/init.lua",
+    "provider": "target-bar-xiv",
+    "service": "layout"
+  },
+  {
+    "line": 549,
+    "path": "xiv-enemy-info/init.lua",
+    "provider": "target-bar-xiv",
+    "service": "layout"
+  },
+  {
+    "line": 172,
+    "path": "xiv-exp-bar/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 197,
+    "path": "xiv-exp-bar/init.lua",
+    "provider": "player-bars-xiv",
+    "service": "layout"
+  },
+  {
+    "line": 37,
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 37,
+    "path": "xiv-notify/src/requests.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 255,
+    "path": "xiv-parser/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  },
+  {
+    "line": 438,
+    "path": "xiv-party-list/init.lua",
+    "provider": "target-bar-xiv",
+    "service": "effects"
+  },
+  {
+    "line": 545,
+    "path": "xiv-party-list/init.lua",
+    "provider": "target-bar-xiv",
+    "service": "cast"
+  },
+  {
+    "line": 230,
+    "path": "xiv-skillchain/init.lua",
+    "provider": "pad-bars-expanded",
+    "service": "editing"
+  }
+]

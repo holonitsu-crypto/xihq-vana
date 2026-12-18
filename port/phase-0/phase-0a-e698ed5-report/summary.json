@@ -1,0 +1,56 @@
+{
+  "android_tested": false,
+  "asset_candidate_count": 3937,
+  "candidate_counts": {
+    "action_candidate": 68,
+    "asset_candidate": 2828,
+    "command_registration": 20,
+    "deferred_timer": 14,
+    "dynamic_lua": 46,
+    "frame_candidate": 15,
+    "gamepad_filter": 7,
+    "gamepad_snapshot": 4,
+    "hud_candidate": 271,
+    "intermod_event": 2,
+    "module_load": 365,
+    "native_skin": 8,
+    "native_ui": 65,
+    "pointer_candidate": 368,
+    "provider_consumer": 93,
+    "provider_registration": 65,
+    "recurring_timer": 47,
+    "settings_candidate": 205,
+    "storage_candidate": 345
+  },
+  "capture_folders": [
+    "pad-bars",
+    "target-cycle-xiv",
+    "xiv-enemy-info",
+    "xiv-hud-toggles"
+  ],
+  "embedded_module_candidates": 125,
+  "errors": [],
+  "expected_pin": "e698ed5",
+  "lua_executed": false,
+  "lua_file_count": 230,
+  "manifest_count": 24,
+  "mechanical_checks_passed": true,
+  "requested_permission_counts": {
+    "actions": 10,
+    "automation": 1,
+    "input.capture": 4,
+    "packets.read": 1,
+    "ui.native": 11
+  },
+  "revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd",
+  "schema": 1,
+  "semantic_audit_complete": false,
+  "tracked_objects": 4201,
+  "warnings": [
+    "Bundle comparison DIFFERENT: focus-target-xiv/_m18_01.lua:src.xiv",
+    "Bundle comparison DIFFERENT: target-bar-xiv/_m18_10.lua:src.xiv",
+    "Bundle comparison DIFFERENT: target-bar-xiv/_m18_11.lua:src.combat",
+    "Bundle comparison DIFFERENT: target-bar-xiv/_m18_12.lua:src.status_png",
+    "Bundle comparison DIFFERENT: xiv-party-list/_m18_02.lua:src.status_png"
+  ]
+}

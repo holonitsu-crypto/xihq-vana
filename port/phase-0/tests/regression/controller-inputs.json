@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "revision": "e698ed5",
+  "audit_complete": false,
+  "expected_capture_manifests": [
+    "pad-bars",
+    "target-cycle-xiv",
+    "xiv-enemy-info",
+    "xiv-hud-toggles"
+  ],
+  "verified_handlers": [
+    {
+      "owner": "xiv-enemy-info",
+      "path": "xiv-enemy-info/init.lua",
+      "context": "enemy_information_available",
+      "buttons": ["start", "menu", "options"],
+      "checks_blocked": true,
+      "tracks_release": true,
+      "conflicts": ["C01", "C03"]
+    },
+    {
+      "owner": "xiv-hud-toggles",
+      "path": "xiv-hud-toggles/init.lua",
+      "context": "configured_chat_shortcut",
+      "default_button": "back",
+      "checks_blocked": true,
+      "tracks_release": true,
+      "conflicts": ["C02", "C03"]
+    },
+    {
+      "owner": "pad-bars",
+      "path": "pad-bars/init.lua",
+      "context": "controller_crossbar",
+      "buttons": [
+        "lb", "rb", "lt", "rt",
+        "up", "right", "down", "left",
+        "y", "b", "a", "x"
+      ],
+      "checks_blocked": true,
+      "deferred_execution": true,
+      "conflicts": ["C04", "C05", "C10", "C13"]
+    },
+    {
+      "owner": "pad-bars",
+      "path": "pad-bars/src/icon_picker.lua",
+      "context": "icon_picker",
+      "buttons": [
+        "up", "down", "left", "right",
+        "a", "b", "x", "y",
+        "lb", "rb", "lt", "rt"
+      ],
+      "checks_blocked": false,
+      "frame_repeat": true,
+      "conflicts": ["C04", "C05", "C15", "A03"]
+    },
+    {
+      "owner": "target-cycle-xiv",
+      "path": "target-cycle-xiv/init.lua",
+      "context": "engaged_or_recent_hostile",
+      "buttons": ["left", "right"],
+      "checks_blocked": true,
+      "ignores_modifiers": true,
+      "can_request_attack": true,
+      "conflicts": ["C06", "A04"]
+    }
+  ],
+  "future_invariants": {
+    "one_owner_per_input": true,
+    "duplicate_action_requests_allowed": 0,
+    "duplicate_renderer_count_allowed": 0,
+    "target_cycle_default": "select_only",
+    "modal_navigation_requires_exclusive_context": true,
+    "handoff_requires_neutral_input": true,
+    "probe_must_not_capture_gameplay": true
+  }
+}

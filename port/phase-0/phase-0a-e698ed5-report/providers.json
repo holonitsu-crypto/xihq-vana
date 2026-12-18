@@ -1,0 +1,327 @@
+[
+  {
+    "line": 117,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "focus-target-xiv/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 94,
+    "path": "focus-target-xiv/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 117,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "hotbars-xiv/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 117,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "player-bars-xiv/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 134,
+    "path": "player-bars-xiv/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 135,
+    "path": "player-bars-xiv/init.lua",
+    "service": "layout"
+  },
+  {
+    "line": 117,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 117,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "target-bar-xiv/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 166,
+    "path": "target-bar-xiv/init.lua",
+    "service": "layout"
+  },
+  {
+    "line": 167,
+    "path": "target-bar-xiv/init.lua",
+    "service": "cast"
+  },
+  {
+    "line": 168,
+    "path": "target-bar-xiv/init.lua",
+    "service": "casts_for"
+  },
+  {
+    "line": 169,
+    "path": "target-bar-xiv/init.lua",
+    "service": "effects"
+  },
+  {
+    "line": 170,
+    "path": "target-bar-xiv/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 117,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "timers/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 170,
+    "path": "timers/init.lua",
+    "service": "add"
+  },
+  {
+    "line": 171,
+    "path": "timers/init.lua",
+    "service": "remove"
+  },
+  {
+    "line": 172,
+    "path": "timers/init.lua",
+    "service": "clear"
+  },
+  {
+    "line": 174,
+    "path": "timers/init.lua",
+    "service": "effects_on"
+  },
+  {
+    "line": 117,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-aggro/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 177,
+    "path": "xiv-aggro/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 178,
+    "path": "xiv-aggro/init.lua",
+    "service": "rows"
+  },
+  {
+    "line": 117,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 117,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-cast-bar/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 91,
+    "path": "xiv-cast-bar/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 107,
+    "path": "xiv-cast-bar/init.lua",
+    "service": "layout"
+  },
+  {
+    "line": 117,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-config/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 314,
+    "path": "xiv-config/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 116,
+    "path": "xiv-config/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 38,
+    "path": "xiv-enemy-info/init.lua",
+    "service": "icon_units"
+  },
+  {
+    "line": 44,
+    "path": "xiv-enemy-info/init.lua",
+    "service": "row_extent"
+  },
+  {
+    "line": 45,
+    "path": "xiv-enemy-info/init.lua",
+    "service": "bag_extent"
+  },
+  {
+    "line": 117,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-exp-bar/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 189,
+    "path": "xiv-exp-bar/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 190,
+    "path": "xiv-exp-bar/init.lua",
+    "service": "points"
+  },
+  {
+    "line": 117,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 117,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-notify/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 214,
+    "path": "xiv-notify/init.lua",
+    "service": "status"
+  },
+  {
+    "line": 215,
+    "path": "xiv-notify/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 117,
+    "path": "xiv-notify/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 117,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-parser/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 297,
+    "path": "xiv-parser/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 298,
+    "path": "xiv-parser/init.lua",
+    "service": "summary"
+  },
+  {
+    "line": 117,
+    "path": "xiv-parser/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 117,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-party-list/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 580,
+    "path": "xiv-party-list/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 117,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 117,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "service": "xiv_config"
+  },
+  {
+    "line": 4,
+    "path": "xiv-skillchain/init.lua",
+    "service": "startup_status"
+  },
+  {
+    "line": 211,
+    "path": "xiv-skillchain/init.lua",
+    "service": "facts"
+  },
+  {
+    "line": 212,
+    "path": "xiv-skillchain/init.lua",
+    "service": "rules"
+  },
+  {
+    "line": 217,
+    "path": "xiv-skillchain/init.lua",
+    "service": "busy"
+  },
+  {
+    "line": 117,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "service": "xiv_config"
+  },
+  {
+    "line": 165,
+    "path": "xiv-ui-skin/init.lua",
+    "service": "status"
+  }
+]

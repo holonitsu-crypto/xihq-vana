@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "revision": "e698ed5",
+  "expected_count": 24,
+  "mods": [
+    {
+      "folder": "focus-target-xiv",
+      "version": "1.2.8",
+      "permissions": ["ui.native", "actions"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "hotbars-xiv",
+      "version": "1.0.5",
+      "permissions": ["actions", "ui.native"],
+      "decision": "OFF_AFTER_MIGRATION"
+    },
+    {
+      "folder": "pad-bars",
+      "version": "2.0.1+icons.4.shadow.3",
+      "permissions": ["automation", "input.capture"],
+      "decision": "MERGE"
+    },
+    {
+      "folder": "pending-actions-xiv",
+      "version": "0.1.0",
+      "permissions": ["packets.read"],
+      "decision": "OPTIONAL"
+    },
+    {
+      "folder": "player-bars-xiv",
+      "version": "1.2.8",
+      "permissions": [],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "suggestions",
+      "version": "2.0.2",
+      "permissions": ["ui.native"],
+      "decision": "OPTIONAL"
+    },
+    {
+      "folder": "target-bar-xiv",
+      "version": "1.2.16",
+      "permissions": ["ui.native", "actions"],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "target-cycle-xiv",
+      "version": "0.1.0",
+      "permissions": ["actions", "input.capture"],
+      "decision": "MERGE"
+    },
+    {
+      "folder": "timers",
+      "version": "2.0.7",
+      "permissions": [],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-aggro",
+      "version": "1.2.11",
+      "permissions": ["actions"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-buff-bar",
+      "version": "0.1.9",
+      "permissions": ["ui.native", "actions"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-cast-bar",
+      "version": "1.2.8",
+      "permissions": ["ui.native"],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "xiv-config",
+      "version": "1.0.3",
+      "permissions": [],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-enemy-info",
+      "version": "1.0.8",
+      "permissions": ["input.capture"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-exp-bar",
+      "version": "1.1.9",
+      "permissions": ["ui.native"],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "xiv-hud-toggles",
+      "version": "0.1.8",
+      "permissions": ["ui.native", "input.capture"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-notify",
+      "version": "1.2.8",
+      "permissions": ["actions"],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "xiv-parser",
+      "version": "1.1.10",
+      "permissions": [],
+      "decision": "OPTIONAL"
+    },
+    {
+      "folder": "xiv-party-list",
+      "version": "1.2.19",
+      "permissions": ["ui.native", "actions"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-rdm-buffs",
+      "version": "1.2.0",
+      "permissions": ["actions"],
+      "decision": "REWORK_OPTIONAL"
+    },
+    {
+      "folder": "xiv-skillchain",
+      "version": "1.1.8",
+      "permissions": [],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "xiv-spell-groups",
+      "version": "0.4.3",
+      "permissions": ["actions"],
+      "decision": "ADAPT"
+    },
+    {
+      "folder": "xiv-status-art",
+      "version": "0.1.0",
+      "permissions": ["ui.native"],
+      "decision": "KEEP"
+    },
+    {
+      "folder": "xiv-ui-skin",
+      "version": "1.1.7",
+      "permissions": ["ui.native"],
+      "decision": "KEEP"
+    }
+  ]
+}
