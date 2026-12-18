@@ -18,6 +18,46 @@ One controller input should have one owner.
 
 Scope is **Vana Client only**. The XIHQ gameplay behavior to implement is specified in the plan; there is no other client or external XIHQ source involved.
 
+## Plan summary — steps and status
+
+Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not started, 🔒 not authorized yet.
+**Continue from the first ⏳ step.** When you finish or start a step, update its status here and in `PROJECT-STATE.md` in the same commit as your work.
+
+0. ✅ **Preparation** — finished 2026-12-18
+   - ✅ Plan written and reviewed (plan v1.0 + Astra response in `chat history/`)
+   - ✅ Architecture and ownership decisions for all 24 existing mods; conflicts C01-C18 registered
+   - ✅ Repository created with `port/`, `other mods/`, `chat history/`, `PROJECT-STATE.md`, this file
+   - ✅ Reference screenshots of current setup stored in `port/reference-screenshots/`
+   - ✅ Confirmations recorded: newest Vana Client, installed mods match GitHub, CatsEyeXI permission obtained
+1. ⏳ **Phase 0A — Complete source and dependency audit** ← **CONTINUE HERE**
+   - Audit all 24 XIV mods at pinned commit `e698ed5`: manifests, entry points, embedded Lua modules, controller filters, pointer interactions, commands/collisions, settings schemas, inter-mod dependencies, timers/per-frame work, native visibility/resource ownership, assets, permissions.
+   - Output: audit documents in this repo (suggested `port/phase-0/`), updating `PROJECT-STATE.md`.
+2. ⏳ **Phase 0B — Passive integration probe** (`xihq-vana-0.1.0-probe1.zip`, first milestone)
+   - Passive diagnostics only: controller availability/transitions, native UI mode, installed/loaded mods and providers, known input conflicts, performance, Lua errors, memory. Must not take over gameplay, disable mods, change bindings/settings, or execute actions.
+3. ⏳ **Phase 0C — Minimal crossbar proof**
+   - Reuse Pad Mode visuals; ordered dual triggers, double-tap proof, direct set selection, controller recovery, supported player-requested actions, no duplicate execution.
+4. ⏳ **Phase 0D — Native integration proof**
+   - Start opens launcher, Back opens HUD focus, Enemy Info/chat do not interfere, Player/Target Bar details, Spell Groups, XIV Config and native Inventory reachable, all windows close safely, gameplay resumes.
+5. ⏳ **Phase 0E — Performance comparison**
+   - Measure Stock Modern vs current XIV setup vs integrated setup on Adam's device; minimap assessment, server compatibility assessment, rollback proof.
+   - Phase 0 exit: modular integration demonstrated technically feasible. **Stop and get Adam's authorization before Phase 1.**
+6. 🔒 **Phase 1 — Controller and targeting** (not authorized yet)
+   - Central router, trigger behavior, native context detection, Enemy Info/chat shortcut handoff, integrated Target Cycle, correct target selection, shortcuts, recovery.
+7. 🔒 **Phase 2 — Complete preferred crossbar** (not authorized yet)
+   - Pad Bars visuals/icon mapping/label geometry preserved; 8 job sets, 48 logical positions, double taps, pet bars, controller editor, binding migration, full action categories.
+8. 🔒 **Phase 3 — Launcher and HUD focus** (not authorized yet)
+   - Main launcher, detail-window access, native menu shortcuts, HUD outlines/tooltips/action menus, party/focus selection, buff management, enemy info, Spell Groups access — no pointer required.
+9. 🔒 **Phase 4 — Companion adaptations** (not authorized yet)
+   - Extended XIV Config catalogue, compatible identities, controller-accessible Buff Bar/RDM Buffs/Timers, visual adapters, command-conflict fixes, layout integration.
+10. 🔒 **Phase 5 — Android presentation and minimap** (not authorized yet)
+    - Screen-safe/alliance/compact layouts, minimap controller operation (alternative minimap only if needed), text-entry solutions, performance improvements.
+11. 🔒 **Phase 6 — Additional XIHQ functionality** (not authorized yet)
+    - Review missing XIHQ features individually; implement only meaningful gaps (contextual actions, advanced targeting, job workflows, equipment/inventory shortcuts, presentation refinements).
+12. 🔒 **Phase 7 — Validation and release** (not authorized yet)
+    - Full regression + extended combat tests, thermal/performance validation, CatsEyeXI compatibility, controller disconnect/reconnect, mod recovery, package upgrades, settings migration, production archive, rollback documentation.
+
+Nothing beyond preparation has been started: no audit documents, no probe build, no code, no Android validation yet.
+
 ## Read these next (in order)
 
 1. **Project state** — current status, decisions, what is still needed, next task:
