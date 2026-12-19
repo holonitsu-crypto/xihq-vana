@@ -1,0 +1,43 @@
+Project revision:
+1036bdc3f6164f7f0bc27926b6fe0d339994619c
+
+Vana Client source:
+de46e1bda5281aa517f2bc3fcc7e24f96da3c668
+
+Existing XIV mod source:
+e698ed5
+
+Phase:
+0D — native integration proof
+
+Response:
+017
+
+Prepared:
+2026-12-19
+
+Source documents consulted:
+START-HERE.md
+PROJECT-STATE.md
+chat history/SUMMARY.md
+chat history/016-astra-response-2026-12-19-phase-0c-acceptance.md
+chat history/xihq-vana-port-plan-v1.0.md
+port/phase-0c/DEVICE-TEST-2026-12-19.md
+port/phase-0c/minimal-crossbar/router.lua
+port/phase-0c/minimal-crossbar/crossbar.lua
+port/phase-0c/minimal-crossbar/TEST-PLAN.md
+
+Pinned Vana API documents consulted:
+docs/modding/reference/ui.native.md
+docs/modding/reference/input.md
+docs/modding/reference/actions.md
+docs/modding/reference/hud.md
+docs/modding/reference/mods.md
+docs/modding/reference/commands.md
+docs/modding/reference/events.md
+docs/modding/reference/globals.md
+
+No APK replacement performed.
+No existing mod disabled.
+No bundle regenerated.
+No B01-B05 baseline modified.

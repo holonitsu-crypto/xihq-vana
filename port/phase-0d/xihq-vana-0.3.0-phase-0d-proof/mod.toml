@@ -1,0 +1,28 @@
+id = "xihq-vana"
+name = "XIHQ Vana"
+author = "XIHQ Vana project"
+version = "0.3.0-phase-0d-proof"
+description = "Reversible Phase 0D native integration proof for XIHQ Vana."
+entry = "init.lua"
+
+permissions = [
+    "input.capture",
+    "actions",
+    "ui.native"
+]
+
+[commands.xihq0d]
+help = "Show XIHQ Vana Phase 0D diagnostics."
+usage = "//xihq0d"
+
+[commands.xihqfocus]
+help = "Enter XIHQ Vana HUD focus."
+usage = "//xihqfocus"
+
+[commands.xihqlauncher]
+help = "Open XIHQ Vana launcher."
+usage = "//xihqlauncher"
+
+[commands.xihqclose]
+help = "Close XIHQ Vana launcher or HUD focus."
+usage = "//xihqclose"
