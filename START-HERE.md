@@ -41,9 +41,8 @@ Last updated: 2026-12-19. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
    - Part 2 and Part 2A offline validation executed PASS on 2026-12-18 (see SUMMARY.md / AUDIT-PROGRESS.md for exact results).
    - Part 3A done 2026-12-19; Part 3B + completion review 008 + final static reconciliation 009 done 2026-12-19: S01-S06 PASS, PHASE_0A_STATIC_ACCEPTED, R01-R15 runtime VERIFY retained (PART-3B-CLOSURE.md; runtime execution/dynamic providers/archive-root/cost remain VERIFY, Phase 0A closure review next): findings A16–A27; 87 unresolved asset occurrences categorized (52 Pad Bars icon-map fragments, 34 conditional status-background, 1 Player Bars dynamic template); semantic verifier executed PASS (self-test 24 tests OK, exit 0, mechanical_collection_passed true, review queue 75, installer SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED), report `port/phase-0/phase-0a-e698ed5-part3-report/`.
    - Latest response (newest, intact): `chat history/011-astra-response-2026-12-19-phase-0b-identity-fix.md`. Responses 001-010 archived under `chat history/archive/`, summarized in `chat history/SUMMARY.md` (regenerated from archived originals).
-   - Remaining: Phase 0A completion review — resolve or explicitly retain runtime-only VERIFY items, finish avoidable source review, closure decision. Do not begin Phase 0B until Phase 0A complete and explicitly authorized.
-   - Do not start Phase 0B until Phase 0A is complete.
-2. ⏳ **Phase 0B — Passive integration probe** (`xihq-vana-0.1.0-probe1.zip`, first milestone)
+   - Runtime-only VERIFY items R01-R15 explicitly retained for Phase 0B probe/device evidence.
+2. 🔄 **Phase 0B — Passive integration probe** (`xihq-vana-0.1.1-probe1.zip`, first milestone; authorized 2026-12-19, device test + identity retest PASS, acceptance decision = response 012; do not start Phase 0C without Adam's authorization)
    - Passive diagnostics only: controller availability/transitions, native UI mode, installed/loaded mods and providers, known input conflicts, performance, Lua errors, memory. Must not take over gameplay, disable mods, change bindings/settings, or execute actions.
 3. ⏳ **Phase 0C — Minimal crossbar proof**
    - Reuse Pad Mode visuals; ordered dual triggers, double-tap proof, direct set selection, controller recovery, supported player-requested actions, no duplicate execution.
@@ -67,7 +66,7 @@ Last updated: 2026-12-19. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
 12. 🔒 **Phase 7 — Validation and release** (not authorized yet)
     - Full regression + extended combat tests, thermal/performance validation, CatsEyeXI compatibility, controller disconnect/reconnect, mod recovery, package upgrades, settings migration, production archive, rollback documentation.
 
-Phase 0A is in progress. Parts 1, 2 and 2A are done and their offline validation has been executed PASS. Five loose-versus-embedded source discrepancies (B01-B05) must be preserved as compatibility baselines until deliberately reconciled; do not auto-regenerate bundles. Part 3A is done (A16–A27, 87 assets categorized, verifier PASS); Part 3B semantic closure is pending. No probe package, runtime gameplay implementation or Android validation exists yet.
+Phase 0A is complete (static acceptance, response 009). Phase 0B is in progress: probe 0.1.1-probe1 built, offline-validated, device-tested and identity-retested PASS on 2026-12-19 (actual runtime IDs xiv-party-list, xiv-cast-bar, xiv-aggro, xiv-spell-groups). Five loose-versus-embedded source discrepancies (B01-B05) must be preserved as compatibility baselines until deliberately reconciled; do not auto-regenerate bundles. No runtime gameplay implementation exists yet; do not start Phase 0C without Adam's authorization.
 
 ## Read these next (in order)
 
@@ -80,11 +79,11 @@ Phase 0A is in progress. Parts 1, 2 and 2A are done and their offline validation
 3. **Response summary** — authoritative summary of archived responses 001-010 (decisions, conflicts C01-C18, findings A01-A15, B01-B05, executed validation results). Read this instead of the archived originals; fetch `chat history/archive/...` only for exact detail if needed:
    - Repo path: `chat history/SUMMARY.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/SUMMARY.md
-4. **Newest response, intact (Phase 0A Part 2A, 2026-12-18)** — parallel Part 2 variant, findings A07-A12, supplementary verifier (executed PASS):
-   - Repo path: `chat history/005-astra-response-2026-12-18-phase-0a-part-2a.md`
-   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/005-astra-response-2026-12-18-phase-0a-part-2a.md
+4. **Newest response, intact (Phase 0B identity fix, 2026-12-19)** — identity fallback implemented, retest PASS:
+   - Repo path: `chat history/011-astra-response-2026-12-19-phase-0b-identity-fix.md`
+   - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/011-astra-response-2026-12-19-phase-0b-identity-fix.md
    - Also read the audit documents in `port/phase-0/` (AUDIT-PROGRESS.md first, then MOD-INVENTORY, MOD-OWNERSHIP, CONTROLLER-CONFLICTS, COMMAND-CONFLICTS, MOD-DEPENDENCIES, PERFORMANCE-AUDIT, BUNDLE-DIVERGENCES, BUNDLE-AUDIT, PACKAGING-AUDIT, ASSET-AUDIT, HUD-CONFLICTS, PART-2-VALIDATION, OFFLINE-VALIDATION) and the generated reports `phase-0a-e698ed5-report/`, `phase-0a-e698ed5-part2-report/`, `phase-0a-e698ed5-verification-01/`.
-5. **Archived responses 001-004 (only if needed)** — do not read these in full by default; SUMMARY.md covers them. Fetch an original from `chat history/archive/` only when you need exact wording/detail the summary points to.
+5. **Archived responses 001-010 (only if needed)** — do not read these in full by default; SUMMARY.md covers them. Fetch an original from `chat history/archive/` only when you need exact wording/detail the summary points to.
 6. **Reference screenshots** of Adam's current setup (commands menu + chat views):
    - Repo path: `port/reference-screenshots/` (read its `README.md` too)
    - https://github.com/holonitsu-crypto/xihq-vana/tree/main/port/reference-screenshots
@@ -102,6 +101,10 @@ Current `chat history/` contents (verified 2026-12-18; if directory enumeration 
 - `archive/004-astra-response-2026-12-18-phase-0a-part-2.md`
 - `archive/005-astra-response-2026-12-18-phase-0a-part-2a.md`
 - `archive/006-astra-response-2026-12-19-phase-0a-part-3a.md`
+- `archive/007-astra-response-2026-12-19-phase-0a-part-3b.md`
+- `archive/008-astra-response-2026-12-19-phase-0a-completion-review.md`
+- `archive/009-astra-response-2026-12-19-phase-0a-final-static-reconciliation.md`
+- `archive/010-astra-response-2026-12-19-phase-0b-probe-design.md`
 - `011-astra-response-2026-12-19-phase-0b-identity-fix.md` (newest, intact)
 
 Phase 0A audit material (read before continuing with Part 3B): Part 3 material: `port/phase-0/PART-3-SEMANTIC-AUDIT.md`, `ASSET-RECONCILIATION-PART3.md`, `MIGRATION-SCHEMAS.md`, `PART-3-VALIDATION.md`, `tools/verify_part3.py`, `tests/regression/part3-baseline.json`, generated `phase-0a-e698ed5-part3-report/`. Earlier material: `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
@@ -132,11 +135,11 @@ Phase 0A audit material (read before continuing with Part 3B): Part 3 material: 
 
 ## Current status and next task
 
-Phase 0A is in progress; Parts 1, 2 and 2A are done. Part 2 identified five behaviorally significant M18 bundle discrepancies (B01-B05, protected baselines — do not auto-regenerate bundles) and corrected the requested `ui.native` permission count to 11.
+Phase 0A is complete; Phase 0B probe device test + identity retest PASS 2026-12-19. Part 2 identified five behaviorally significant M18 bundle discrepancies (B01-B05, protected baselines — do not auto-regenerate bundles) and corrected the requested `ui.native` permission count to 11.
 
 Executed offline validation (2026-12-18, all PASS): Part 1 collector; Part 2 validator `verify_part2.py` (self-test PASS, regression 24 tests OK, full run exit 0, mechanical checks passed, Lua 5.4 syntax 355/355, PNG structure 3,667 checks, 0 unresolved literal imports, 87 unresolved literal asset candidates, only command collision `buffs`; report `port/phase-0/phase-0a-e698ed5-part2-report/`, source-containing diffs withheld); Part 2A supplementary verifier `verify_inventory.py` (self-test PASS, full run exit 0, Lua syntax 355 passed, PNG failures 0, bundle differences 5, duplicate asset groups 612; report `port/phase-0/phase-0a-e698ed5-verification-01/`, source diffs withheld).
 
-Next task: **Phase 0B identity-fix retest** — install `xihq-vana-0.1.1-probe1.zip`, toggle OFF/ON, check Party List/Cast Bar/Aggro/Spell Groups rows. Next AI response number: **012**.
+Next task: **Phase 0B acceptance decision** — analyze device-test/retest observations (all four identity rows loaded via id tokens); do not start Phase 0C without Adam's authorization. Next AI response number: **012**.
 
 Still useful later (not blocking): saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any.
 
