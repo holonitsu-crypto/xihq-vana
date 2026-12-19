@@ -1,12 +1,12 @@
 # XIHQ Vana — Response summary (archived responses)
 
 Last regenerated: 2026-12-19, from the archived response files themselves
-(001–007). This file is regenerated from the archived .md files each time a
+(001–008). This file is regenerated from the archived .md files each time a
 new response is archived — never by summarizing a previous summary.
 
 ## How to use this file (for the next AI session)
 
-- This summary is authoritative for archived responses 001–007. You do not
+- This summary is authoritative for archived responses 001–008. You do not
   need to read them in full.
 - The newest response(s) stay intact in `chat history/` — read those in full.
 - Archived originals live in `chat history/archive/`. Fetch one only when you
@@ -43,7 +43,7 @@ new response is archived — never by summarizing a previous summary.
 
 ## Status
 
-- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Parts 1, 2, 2A, 3A, 3B + completion review done; S01-S06 final static reconciliation next).
+- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Phase 0A complete (static acceptance 009); Phase 0B next pending Adam authorization).
   Steps 2–5 (Phase 0B–0E) ⏳. Steps 6–12 (Phase 1–7) 🔒 not authorized.
 - Phase 0B has not started. No probe, runtime code, or Android validation yet.
 
@@ -69,9 +69,9 @@ new response is archived — never by summarizing a previous summary.
   findings A16–A27, 87 asset occurrences categorized 52/34/1,
   verify_part3.py executed PASS, review queue 75, migration schemas.
 - `archive/007-astra-response-2026-12-19-phase-0a-part-3b.md` — Part 3B static review/closure.
-- Newest intact response: `008-astra-response-2026-12-19-phase-0a-completion-review.md`
-  (completion review: A28-A44, S01-S06 remain, R01-R15 runtime VERIFY,
-  verify_completion_008.py executed PASS). Read it in full.
+- `archive/008-astra-response-2026-12-19-phase-0a-completion-review.md` — completion review A28-A44.
+- Newest intact response: `009-astra-response-2026-12-19-phase-0a-final-static-reconciliation.md`
+  (S01-S06 PASS, PHASE_0A_STATIC_ACCEPTED, R01-R15 retained). Read it in full.
 
 ## Key decisions and specifications (from 001)
 

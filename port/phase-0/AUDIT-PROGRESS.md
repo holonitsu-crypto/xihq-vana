@@ -402,3 +402,16 @@ Latest response:
 chat history/008-astra-response-2026-12-19-phase-0a-completion-review.md
 
 Next response: 009
+
+## 2026-12-19 — Phase 0A final static reconciliation, response 009
+Status: PHASE_0A_STATIC_ACCEPTED
+
+Parts 1, 2, 2A, 3A and 3B remain completed. Completion review 008 remains accepted.
+Final static reconciliation:
+- S01 effective-source reachability: PASS_WITH_RUNTIME_ACTIVATION_VERIFY.- S02 provider caller graph: PASS_WITH_DYNAMIC_PROVIDER_VERIFY.- S03 pointer and keyboard interaction matrix: PASS_WITH_RUNTIME_HANDOFF_VERIFY.- S04 native visibility and skin mapping: PASS_WITH_NATIVE_RUNTIME_VERIFY.- S05 persistent-data formats: PASS_WITH_NO_MIGRATION_WRITTEN.- S06 evidence completion: PASS.
+Protected baselines:
+- B01–B05 remain protected embedded compatibility baselines.- No automatic bundle regeneration is allowed.- Historical generated reports remain immutable.
+Runtime-only register:
+- R01–R15 remain explicitly retained for later authorized runtime work.
+No runtime code, Android installation, migration write, archive creation, bundle regeneration, shortcut change, settings change, saved-layout change or APK replacement occurred.
+Phase 0B has not started and requires explicit authorization.
