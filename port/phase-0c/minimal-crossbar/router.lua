@@ -326,7 +326,7 @@ function M.init(crossbar_module, recovery_module)
       return nil
     end
 
-    if start_back_recovery(button, pad) then
+    if start_back_recovery(pad) then
       return true
     end
 
@@ -359,7 +359,7 @@ function M.init(crossbar_module, recovery_module)
   events.on("frame", function()
     local pad = pad_state()
 
-    if start_back_recovery("frame", pad) then
+    if start_back_recovery(pad) then
       crossbar.refresh()
     end
 
