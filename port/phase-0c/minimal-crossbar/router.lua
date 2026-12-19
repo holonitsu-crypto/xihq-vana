@@ -378,9 +378,31 @@ function M.init(crossbar_module, recovery_module)
       state.trigger_order = "none"
     end
 
+    local rb = pad.buttons.rb == true
+    if not recovery.is_suspended() then
+      if rb and not state.previous_rb and not state.rb_down_seen then
+        state.rb_down_seen = true
+        state.direct_set_used = false
+      elseif not rb and state.previous_rb and state.rb_down_seen then
+        if not state.direct_set_used then
+          crossbar.cycle_set()
+        end
+        state.direct_set_used = false
+        state.rb_down_seen = false
+      end
+      if rb then
+        for button in pairs(DIRECT_SETS) do
+          local held = pad.buttons[button] == true
+          if held and not state["prev_" .. button] then
+            direct_set(button, pad)
+          end
+          state["prev_" .. button] = held
+        end
+      end
+    end
     state.previous_lt = lt
     state.previous_rt = rt
-    state.previous_rb = pad.buttons.rb == true
+    state.previous_rb = rb
     state.previous_start = pad.buttons.start == true
     state.previous_back = pad.buttons.back == true
     state.last_frame = now_ms()
