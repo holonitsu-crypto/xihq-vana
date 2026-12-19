@@ -1,0 +1,9 @@
+name = "XIHQ Vana — Source Integration Probe"
+version = "0.1.0-probe1"
+description = "Passive diagnostics for XIHQ/Vana integration. Observes controller delivery, loaded mods, providers, conflicts, UI mode, and probe cost without owning gameplay."
+authors = ["XIHQ Vana"]
+permissions = []
+
+[commands.xihqprobe]
+help = "Open or close the passive XIHQ Vana source-integration probe dashboard."
+args = ""

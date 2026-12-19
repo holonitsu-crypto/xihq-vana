@@ -1,0 +1,5 @@
+xihq-vana probe package: 0.1.0-probe1project response: 010date: 2026-12-19scope: Phase 0B passive integration probe only
+vana-xiv-mods:  repository: https://github.com/erburnhot4-commits/vana-xiv-mods  revision: e698ed53f7feb0cad7ebc08cda7871ea42eb88fd
+vana-client:  repository: https://github.com/arusiasotto/vana-client  revision: de46e1bda5281aa517f2bc3fcc7e24f96da3c668
+protected baselines:  B01  B02  B03  B04  B05
+phase boundary:  Phase 0A accepted statically in response 009.  Phase 0B authorized by Adam's continuation message.  Phase 0C and later phases not started.
