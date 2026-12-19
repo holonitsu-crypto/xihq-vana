@@ -218,6 +218,7 @@ local function start_back_recovery(pad)
   end
 
   state.recovery_pair_seen = false
+  recovery.end_hold()
   return false
 end
 
