@@ -20,3 +20,11 @@ First install: `//xihqprobe` failed with `no window "xihq_vana_probe"` — init.
 
 ## Fix 2: ui_mode API
 `ui.native.config("modern_ui")` was wrong: that API takes a numeric config id (u16 error). Correct source is `game.info().modern_ui`. After fix + toggling mod OFF/ON to reload (reinstall alone does not reload an enabled mod): UI mode MODERN, last probe error none, controller CONNECTED, pad events flowing, FPS 60.
+
+## Identity-fix retest (0.1.1-probe1)
+All four previously "not found" rows now resolve loaded via id tokens, revealing actual runtime IDs:
+- Party List: loaded (xiv-party-list, id tokens)
+- Cast Bar: loaded (xiv-cast-bar, id tokens)
+- Aggro: loaded (xiv-aggro, id tokens)
+- Spell Groups: loaded (xiv-spell-groups, id tokens)
+UI mode MODERN, controller CONNECTED, pad events 44 (down 22/up 22/repeat 0/blocked 1), FPS 60, last probe error none.
