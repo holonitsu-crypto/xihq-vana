@@ -4,7 +4,7 @@ Last updated: 2026-12-19
 
 ## Current phase
 
-Phase 0C — Minimal crossbar proof (🔄 in progress, authorized by Adam 2026-12-19; Phase 0A complete, Phase 0B accepted 2026-12-19 in response 012; responses 013-015 processed). Only Phase 0 is authorized. Phase 0D is not authorized and must not start without Adam's explicit authorization.
+Phase 0C accepted (016) with VERIFY: 2s recovery timing, RB single-owner. Phase 0D not authorized.
 
 ## Specification
 Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
@@ -26,7 +26,7 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - vana-client: de46e1bda5281aa517f2bc3fcc7e24f96da3c668 (`arusiasotto/vana-client`)
 
 ## Repository layout
-- `chat history/` — plan, `SUMMARY.md`, and the newest numbered AI response .md intact (001, 002, ... chronological; newest is 015, next is 016); older responses move to `chat history/archive/` and are summarized in `SUMMARY.md` (regenerated from the archived originals each time, never summary-of-summary). An LLM may fetch `chat history/archive/...` for exact detail if needed.
+- `chat history/` — plan, `SUMMARY.md`, and the newest numbered AI response .md intact (001, 002, ... chronological; newest is 016, next is 017); older responses move to `chat history/archive/` and are summarized in `SUMMARY.md` (regenerated from the archived originals each time, never summary-of-summary). An LLM may fetch `chat history/archive/...` for exact detail if needed.
 - `port/` — port work, including `port/reference-screenshots/`
 - `other mods/` — other mods
 
@@ -50,7 +50,7 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - Extended offline validation executed PASS 2026-12-18: Part 2 validator (regression 24 tests OK, full run exit 0, Lua 5.4 syntax 355/355, 87 unresolved literal asset candidates for Part 3, only command collision `buffs`; report `port/phase-0/phase-0a-e698ed5-part2-report/`) and Part 2A supplementary verifier (exit 0, Lua syntax 355 passed, PNG failures 0, duplicate asset groups 612; report `port/phase-0/phase-0a-e698ed5-verification-01/`). Source-containing diffs withheld in both reports.
 - Exhaustive effective-source, asset, settings, dependency, controller, native ownership, migration and performance review remains incomplete.
 - Part 3A findings A16–A27; 87 asset occurrences categorized (52/34/1); verify_part3.py executed PASS (24 tests OK, exit 0, review queue 75), report `port/phase-0/phase-0a-e698ed5-part3-report/`.
-- Latest response (newest, intact): `chat history/015-astra-response-2026-12-19-phase-0c-targeted-retest.md`. Responses 001-014 archived, summarized in `chat history/SUMMARY.md`.
+- Latest response (newest, intact): `chat history/016-astra-response-2026-12-19-phase-0c-acceptance.md`. Responses 001-015 archived, summarized in `chat history/SUMMARY.md`.
 - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`.
 - Probe built: `xihq-vana-0.1.1-probe1.zip` (identity fallback from response 011; validator + identity regression PASS).
 - Android device validation done 2026-12-19 (probe dashboard + identity retest PASS; see `port/phase-0b/DEVICE-TEST-2026-12-19.md`).
@@ -64,7 +64,7 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 
 Do not begin Phase 0D without Adam's separate authorization. No additional Phase 0B device test is required unless a later regression or new evidence specifically invalidates the acceptance record.
 
-Next AI response number: **016**.
+Next AI response number: **017**.
 
 ## Protected setup
 Do not disable or replace the existing working configuration
