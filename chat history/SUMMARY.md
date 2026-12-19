@@ -1,12 +1,12 @@
 # XIHQ Vana — Response summary (archived responses)
 
 Last regenerated: 2026-12-19, from the archived response files themselves
-(001–011). This file is regenerated from the archived .md files each time a
+(001–012). This file is regenerated from the archived .md files each time a
 new response is archived — never by summarizing a previous summary.
 
 ## How to use this file (for the next AI session)
 
-- This summary is authoritative for archived responses 001–011. You do not
+- This summary is authoritative for archived responses 001–012. You do not
   need to read them in full.
 - The newest response(s) stay intact in `chat history/` — read those in full.
 - Archived originals live in `chat history/archive/`. Fetch one only when you
@@ -80,7 +80,8 @@ new response is archived — never by summarizing a previous summary.
   name/token fallback implemented, validator + identity regression PASS,
   `xihq-vana-0.1.1-probe1.zip` built, retest PASS (44 pad events, 1 blocked,
   UI MODERN, FPS 60, no probe error).
-- Newest intact response: `012-astra-response-2026-12-19-phase-0b-acceptance.md`
+- `archive/012-astra-response-2026-12-19-phase-0b-acceptance.md` — Phase 0B acceptance.
+- Newest intact response: `013-astra-response-2026-12-19-phase-0c-start.md`
   (Phase 0B accepted/closed; R01–R15 dispositions with later VERIFY items
   retained; Phase 0C not authorized). Read it in full.
 

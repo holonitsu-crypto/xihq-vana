@@ -1,0 +1,31 @@
+Project:
+xihq-vana
+
+Phase:
+0C — Minimal crossbar proof
+
+Project revision:
+10387b13ad30ef5070792d2df9235d1c614a7a5c
+
+Reference XIV mods revision:
+e698ed53f7feb0cad7ebc08cda7871ea42eb88fd
+
+Reference Vana Client revision:
+de46e1bda5281aa517f2bc3fcc7e24f96da3c668
+
+Response:
+013
+
+Date:
+2026-12-19
+
+Pinned source facts used:
+- Vana mod folders contain mod.toml and init.lua.
+- input.on_pad receives button, down, blocked.
+- input.pad exposes buttons, trigger values, connected state, and configured map.
+- returning true from a pad filter claims the press and requires input.capture.
+- actions functions can act from a player's input handler with actions permission.
+- hud elements persist until removed and do not require a per-frame redraw.
+- existing Pad Bars physical button order is:
+  up, right, down, left, y, b, a, x.
+- existing Pad Bars uses automation and deferred macro execution; this proof intentionally does not reuse that path.
