@@ -1,12 +1,12 @@
 # XIHQ Vana — Response summary (archived responses)
 
 Last regenerated: 2026-12-19, from the archived response files themselves
-(001–010). This file is regenerated from the archived .md files each time a
+(001–011). This file is regenerated from the archived .md files each time a
 new response is archived — never by summarizing a previous summary.
 
 ## How to use this file (for the next AI session)
 
-- This summary is authoritative for archived responses 001–010. You do not
+- This summary is authoritative for archived responses 001–011. You do not
   need to read them in full.
 - The newest response(s) stay intact in `chat history/` — read those in full.
 - Archived originals live in `chat history/archive/`. Fetch one only when you
@@ -43,9 +43,10 @@ new response is archived — never by summarizing a previous summary.
 
 ## Status
 
-- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Phase 0A complete; Phase 0B probe1 device-tested, identity-fix 0.1.1 retest next).
-  Steps 2–5 (Phase 0B–0E) ⏳. Steps 6–12 (Phase 1–7) 🔒 not authorized.
-- Phase 0B in progress (authorized 2026-12-19): probe 0.1.1-probe1 built, device-tested, identity retest PASS; acceptance decision = response 012.
+- Phase 0A ✅ complete (static acceptance, response 009). Phase 0B ✅ accepted
+  2026-12-19 in response 012 (newest intact response; not archived).
+  Phase 0C–0E ⏳, Phase 0C not authorized — wait for Adam's explicit
+  authorization. Steps 6–12 (Phase 1–7) 🔒 not authorized.
 
 ## Archived response index
 
@@ -72,8 +73,16 @@ new response is archived — never by summarizing a previous summary.
 - `archive/008-astra-response-2026-12-19-phase-0a-completion-review.md` — completion review A28-A44.
 - `archive/009-astra-response-2026-12-19-phase-0a-final-static-reconciliation.md` — Phase 0A static acceptance.
 - `archive/010-astra-response-2026-12-19-phase-0b-probe-design.md` — Phase 0B probe design.
-- Newest intact response: `011-astra-response-2026-12-19-phase-0b-identity-fix.md`
-  (identity fallback fix, 0.1.1-probe1 built, retest PASS). Read it in full.
+- `archive/011-astra-response-2026-12-19-phase-0b-identity-fix.md` — Phase 0B
+  device-observation analysis and identity-lookup fix: probe looked for
+  party-list-xiv-style IDs; actual runtime IDs are `xiv-party-list`,
+  `xiv-cast-bar`, `xiv-aggro`, `xiv-spell-groups`; exact-ID then
+  name/token fallback implemented, validator + identity regression PASS,
+  `xihq-vana-0.1.1-probe1.zip` built, retest PASS (44 pad events, 1 blocked,
+  UI MODERN, FPS 60, no probe error).
+- Newest intact response: `012-astra-response-2026-12-19-phase-0b-acceptance.md`
+  (Phase 0B accepted/closed; R01–R15 dispositions with later VERIFY items
+  retained; Phase 0C not authorized). Read it in full.
 
 ## Key decisions and specifications (from 001)
 
@@ -187,15 +196,10 @@ PART-2-VALIDATION, OFFLINE-VALIDATION, SOURCE-REVISION.txt, tools/
 (audit.py, verify_part2.py, verify_inventory.py), tests/regression/, and the
 three generated report directories above.
 
-## Remaining Phase 0A work / next step
+## Next step
 
-Part 3B onward: review Part 3 evidence (review queue 75), close effective-module
-and asset reconciliation, finish saved-data/migration schemas, provider/input
-ownership, native/recurring-work review, exact pinned Android installer
-verification, performance audit, final acceptance. The 87 asset occurrences are
-categorized (52 Pad Bars icon-map fragments, 34 guarded status-background with
-native fallback, 1 Player Bars dynamic fill family complete; verify count 0).
-Do not begin Phase 0B until Phase 0A passes its static audit gates.
+Wait for Adam's explicit authorization to begin Phase 0C — Minimal crossbar
+proof. Do not begin Phase 0C automatically. Next AI response number: 013.
 
 ## Process notes
 
