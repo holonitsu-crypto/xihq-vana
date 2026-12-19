@@ -1,12 +1,12 @@
 # XIHQ Vana — Response summary (archived responses)
 
 Last regenerated: 2026-12-19, from the archived response files themselves
-(001–012). This file is regenerated from the archived .md files each time a
+(001–013). This file is regenerated from the archived .md files each time a
 new response is archived — never by summarizing a previous summary.
 
 ## How to use this file (for the next AI session)
 
-- This summary is authoritative for archived responses 001–012. You do not
+- This summary is authoritative for archived responses 001–013. You do not
   need to read them in full.
 - The newest response(s) stay intact in `chat history/` — read those in full.
 - Archived originals live in `chat history/archive/`. Fetch one only when you

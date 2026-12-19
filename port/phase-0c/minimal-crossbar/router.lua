@@ -28,6 +28,7 @@ local state = {
   previous_lt = false,
   previous_rt = false,
   previous_rb = false,
+  rb_down_seen = false,
   previous_start = false,
   previous_back = false,
   first_trigger = nil,
@@ -221,7 +222,8 @@ local function start_back_recovery(pad)
 end
 
 local function direct_set(button, pad)
-  if not pad.buttons.rb or not DIRECT_SETS[button] then
+  local rb_held = pad.buttons.rb == true or state.rb_down_seen
+  if not rb_held or not DIRECT_SETS[button] then
     return false
   end
 
@@ -236,6 +238,7 @@ local function handle_rb(button, down, pad)
   end
 
   if down then
+    state.rb_down_seen = true
     state.direct_set_used = false
     crossbar.set_side("none")
     return true
@@ -246,6 +249,7 @@ local function handle_rb(button, down, pad)
   end
 
   state.direct_set_used = false
+  state.rb_down_seen = false
   return true
 end
 
