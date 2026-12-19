@@ -182,16 +182,18 @@ local function controller_snapshot()
 end
 
 local function ui_mode()
-  local ok, modern = safe_call(ui.native.config, "modern_ui")
-  if not ok then
+  -- ui.native.config(id) takes a numeric game-config id, not a name;
+  -- the Modern/Classic flag is game.info().modern_ui.
+  local ok, info = safe_call(game.info)
+  if not ok or type(info) ~= "table" then
     return "VERIFY"
   end
 
-  if modern == true then
+  if info.modern_ui == true then
     return "MODERN"
   end
 
-  if modern == false then
+  if info.modern_ui == false then
     return "CLASSIC"
   end
 
@@ -348,6 +350,8 @@ local function refresh_window()
     ui.update(WINDOW, id, { text = value })
   end
 end
+
+define_window()
 
 ui.on(WINDOW, function(_, event)
   if event.kind == "press" and event.id == "buttons" then
