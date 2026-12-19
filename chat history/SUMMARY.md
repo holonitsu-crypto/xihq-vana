@@ -26,7 +26,7 @@ new response is archived — never by summarizing a previous summary.
 - Vana Client installed is the newest release (do not ask version). Installed
   mods match GitHub collection. Plan v1.0 only; old versions outdated.
 - Authorized scope: Phase 0 only. Do not progress beyond Phase 0 without
-  Adam's authorization. First milestone: `xihq-vana-0.1.0-probe1.zip`.
+  Adam's authorization. First milestone: `xihq-vana-0.1.1-probe1.zip`.
 - Pinned sources: XIV mods `erburnhot4-commits/vana-xiv-mods` @
   `e698ed53f7feb0cad7ebc08cda7871ea42eb88fd` (short `e698ed5`); Vana Client
   `arusiasotto/vana-client` @ `de46e1bda5281aa517f2bc3fcc7e24f96da3c668`.
@@ -45,7 +45,7 @@ new response is archived — never by summarizing a previous summary.
 
 - Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Phase 0A complete; Phase 0B probe1 device-tested, identity-fix 0.1.1 retest next).
   Steps 2–5 (Phase 0B–0E) ⏳. Steps 6–12 (Phase 1–7) 🔒 not authorized.
-- Phase 0B has not started. No probe, runtime code, or Android validation yet.
+- Phase 0B in progress (authorized 2026-12-19): probe 0.1.1-probe1 built, device-tested, identity retest PASS; acceptance decision = response 012.
 
 ## Archived response index
 
@@ -73,7 +73,7 @@ new response is archived — never by summarizing a previous summary.
 - `archive/009-astra-response-2026-12-19-phase-0a-final-static-reconciliation.md` — Phase 0A static acceptance.
 - `archive/010-astra-response-2026-12-19-phase-0b-probe-design.md` — Phase 0B probe design.
 - Newest intact response: `011-astra-response-2026-12-19-phase-0b-identity-fix.md`
-  (identity fallback fix, 0.1.1-probe1 built, retest pending). Read it in full.
+  (identity fallback fix, 0.1.1-probe1 built, retest PASS). Read it in full.
 
 ## Key decisions and specifications (from 001)
 

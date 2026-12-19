@@ -7,7 +7,7 @@ Before installing the probe:
 Expected result:
 ```textExisting setup unchanged before probe installation.```
 ## Test 1 — package installation
-1. Install `xihq-vana-0.1.0-probe1.zip`.2. Confirm only the new probe package was added.3. Confirm no permission grant is requested.4. Do not alter any existing mod.
+1. Install `xihq-vana-0.1.1-probe1.zip`.2. Confirm only the new probe package was added.3. Confirm no permission grant is requested.4. Do not alter any existing mod.
 Expected result:
 ```textProbe installed with zero requested permissions.Existing mod enablement and permissions unchanged.```
 ## Test 2 — dashboard opening

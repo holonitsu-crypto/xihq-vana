@@ -1,5 +1,5 @@
 # XIHQ Vana — Passive Integration Probe 1
-Version: `0.1.0-probe1`
+Version: `0.1.1-probe1`
 This is the first Phase 0B development package for `xihq-vana`.
 ## Purpose
 The probe observes the runtime environment without taking over gameplay:

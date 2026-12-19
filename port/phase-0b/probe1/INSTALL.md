@@ -5,10 +5,10 @@
 From the repository root:
 ```shsh port/phase-0b/tools/package_probe1.sh```
 Expected output:
-```textdist/xihq-vana-0.1.0-probe1.zip```
+```textdist/xihq-vana-0.1.1-probe1.zip```
 The script runs the offline validator before creating the archive.
 ## Android transfer
-1. Copy `dist/xihq-vana-0.1.0-probe1.zip` to the Android device's `Download` folder.2. Open Vana Client.3. Open the existing Mods window.4. Choose `Get mods`.5. Choose `Install from File...`.6. Select `xihq-vana-0.1.0-probe1.zip`.7. Confirm installation.8. In the Installed list, enable only `XIHQ Vana — Source Integration Probe`.9. Do not change any existing mod's enabled state or permissions.10. Load the mod using the Mods window or:   ```text   /lua load xihq-vana   ```11. If the client reports that the mod has no permissions, this is expected. The package requests none.12. Open the dashboard:   ```text   /xihqprobe   ```
+1. Copy `dist/xihq-vana-0.1.1-probe1.zip` to the Android device's `Download` folder.2. Open Vana Client.3. Open the existing Mods window.4. Choose `Get mods`.5. Choose `Install from File...`.6. Select `xihq-vana-0.1.1-probe1.zip`.7. Confirm installation.8. In the Installed list, enable only `XIHQ Vana — Source Integration Probe`.9. Do not change any existing mod's enabled state or permissions.10. Load the mod using the Mods window or:   ```text   /lua load xihq-vana   ```11. If the client reports that the mod has no permissions, this is expected. The package requests none.12. Open the dashboard:   ```text   /xihqprobe   ```
 ## Minimal device test
 Perform the tests in `TEST-PLAN.md` in order.
 Do not execute:

@@ -39,7 +39,7 @@ Last updated: 2026-12-19. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
    - Preserve the effective embedded behavior of divergent modules. Do not automatically regenerate the existing bundles from loose sources.
    - Audit material: `port/phase-0/`.
    - Part 2 and Part 2A offline validation executed PASS on 2026-12-18 (see SUMMARY.md / AUDIT-PROGRESS.md for exact results).
-   - Part 3A done 2026-12-19; Part 3B + completion review 008 + final static reconciliation 009 done 2026-12-19: S01-S06 PASS, PHASE_0A_STATIC_ACCEPTED, R01-R15 runtime VERIFY retained (PART-3B-CLOSURE.md; runtime execution/dynamic providers/archive-root/cost remain VERIFY, Phase 0A closure review next): findings A16–A27; 87 unresolved asset occurrences categorized (52 Pad Bars icon-map fragments, 34 conditional status-background, 1 Player Bars dynamic template); semantic verifier executed PASS (self-test 24 tests OK, exit 0, mechanical_collection_passed true, review queue 75, installer SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED), report `port/phase-0/phase-0a-e698ed5-part3-report/`.
+   - Part 3A done 2026-12-19; Part 3B + completion review 008 + final static reconciliation 009 done 2026-12-19: S01-S06 PASS, PHASE_0A_STATIC_ACCEPTED, R01-R15 runtime VERIFY retained (PART-3B-CLOSURE.md; runtime execution/dynamic providers/archive-root/cost remain VERIFY): findings A16–A27; 87 unresolved asset occurrences categorized (52 Pad Bars icon-map fragments, 34 conditional status-background, 1 Player Bars dynamic template); semantic verifier executed PASS (self-test 24 tests OK, exit 0, mechanical_collection_passed true, review queue 75, installer SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED), report `port/phase-0/phase-0a-e698ed5-part3-report/`.
    - Latest response (newest, intact): `chat history/011-astra-response-2026-12-19-phase-0b-identity-fix.md`. Responses 001-010 archived under `chat history/archive/`, summarized in `chat history/SUMMARY.md` (regenerated from archived originals).
    - Runtime-only VERIFY items R01-R15 explicitly retained for Phase 0B probe/device evidence.
 2. 🔄 **Phase 0B — Passive integration probe** (`xihq-vana-0.1.1-probe1.zip`, first milestone; authorized 2026-12-19, device test + identity retest PASS, acceptance decision = response 012; do not start Phase 0C without Adam's authorization)
@@ -92,7 +92,6 @@ Also check `chat history/` for any newer AI response .md files — response file
 https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
 
 Current `chat history/` contents (verified 2026-12-18; if directory enumeration fails, trust this list and do not block on it). Older responses are archived under `chat history/archive/` and summarized in `chat history/SUMMARY.md` — read SUMMARY.md instead of the archived originals; fetch an archived file only for exact detail:
-- `README.md`
 - `SUMMARY.md` (summary of archived responses 001-010, regenerated from the archived files)
 - `xihq-vana-port-plan-v1.0.md`
 - `archive/001-astra-response-2026-12-18-preparation.md`
@@ -128,7 +127,7 @@ Phase 0A audit material (read before continuing with Part 3B): Part 3 material: 
 - Installed mods **match** the GitHub XIV collection (confirmed 2026-12-18).
 - Old plan versions are outdated and not needed. The current plan is **v1.0**; do not ask for older versions.
 - Currently authorized scope is **Phase 0 only**. Do not progress beyond Phase 0 without Adam's authorization.
-- First milestone: `xihq-vana-0.1.0-probe1.zip` (passive integration probe).
+- First milestone: `xihq-vana-0.1.1-probe1.zip` (passive integration probe).
 - Protect the existing working setup: do not uninstall/disable mods, change Enemy Info/HUD Toggles shortcuts, reset controller settings, or replace the working APK.
 - No Vana APK modification, no custom client fork, no native injection/memory patching, no mandatory DAT pack.
 - Performance target: sustained ~60 FPS; stock reported 60-70 FPS.
