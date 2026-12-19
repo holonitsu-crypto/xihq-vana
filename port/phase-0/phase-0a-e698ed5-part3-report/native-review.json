@@ -1,0 +1,324 @@
+[
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 57,
+    "operation": "ui.native.hide",
+    "path": "focus-target-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 124,
+    "operation": "ui.native.hide",
+    "path": "hotbars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 161,
+    "operation": "ui.native.rect",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "player-bars-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 53,
+    "operation": "ui.native.slot",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 60,
+    "operation": "ui.native.battle_menu",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 94,
+    "operation": "ui.native.slot",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 101,
+    "operation": "ui.native.slot",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 48,
+    "operation": "ui.native.hide",
+    "path": "target-bar-xiv/_m18_10.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 58,
+    "operation": "ui.native.hide",
+    "path": "target-bar-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-aggro/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-aggro/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 7,
+    "operation": "ui.native.hide",
+    "path": "xiv-buff-bar/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 382,
+    "operation": "ui.native.hide",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "protected_call": true,
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 394,
+    "operation": "ui.native.hide",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "protected_call": true,
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-cast-bar/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 494,
+    "operation": "ui.native.rect",
+    "path": "xiv-enemy-info/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 33,
+    "operation": "ui.native.hide",
+    "path": "xiv-enemy-info/src/xiv.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-exp-bar/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 28,
+    "operation": "ui.native.hide",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 30,
+    "operation": "ui.native.hide",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 65,
+    "operation": "ui.native.hide",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 66,
+    "operation": "ui.native.hide",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 70,
+    "operation": "ui.native.hide",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 71,
+    "operation": "ui.native.hide",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 110,
+    "operation": "ui.native.config",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 118,
+    "operation": "ui.native.set_config",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 147,
+    "operation": "ui.native.set_config",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 149,
+    "operation": "ui.native.set_config",
+    "path": "xiv-hud-toggles/init.lua",
+    "protected_call": true,
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-notify/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-notify/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-parser/_m18_02.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-parser/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 48,
+    "operation": "ui.native.hide",
+    "path": "xiv-party-list/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 48,
+    "operation": "ui.native.hide",
+    "path": "xiv-party-list/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "native_call",
+    "line": 47,
+    "operation": "ui.native.hide",
+    "path": "xiv-skillchain/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "skin_call",
+    "line": 9,
+    "operation": "ui.skin.reset",
+    "path": "xiv-status-art/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "skin_call",
+    "line": 13,
+    "operation": "ui.skin.list",
+    "path": "xiv-status-art/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "skin_call",
+    "line": 17,
+    "operation": "ui.skin.sprite",
+    "path": "xiv-status-art/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  }
+]

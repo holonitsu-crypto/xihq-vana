@@ -1,0 +1,292 @@
+{
+  "commands_executed": false,
+  "declaration_owner_relationships": 42,
+  "declared": {
+    "bar": [
+      "xiv-spell-groups"
+    ],
+    "barra": [
+      "xiv-spell-groups"
+    ],
+    "barstatus": [
+      "xiv-spell-groups"
+    ],
+    "boost": [
+      "xiv-spell-groups"
+    ],
+    "buffs": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ],
+    "carol": [
+      "xiv-spell-groups"
+    ],
+    "custom1": [
+      "xiv-spell-groups"
+    ],
+    "custom2": [
+      "xiv-spell-groups"
+    ],
+    "custom3": [
+      "xiv-spell-groups"
+    ],
+    "debuffs": [
+      "xiv-spell-groups"
+    ],
+    "ei": [
+      "xiv-enemy-info"
+    ],
+    "en": [
+      "xiv-spell-groups"
+    ],
+    "etude": [
+      "xiv-spell-groups"
+    ],
+    "gain": [
+      "xiv-spell-groups"
+    ],
+    "hbx": [
+      "hotbars-xiv"
+    ],
+    "indi": [
+      "xiv-spell-groups"
+    ],
+    "mazurka": [
+      "xiv-spell-groups"
+    ],
+    "ninbuff": [
+      "xiv-spell-groups"
+    ],
+    "padbars": [
+      "pad-bars"
+    ],
+    "roll": [
+      "xiv-spell-groups"
+    ],
+    "rune": [
+      "xiv-spell-groups"
+    ],
+    "spikes": [
+      "xiv-spell-groups"
+    ],
+    "storm": [
+      "xiv-spell-groups"
+    ],
+    "summon": [
+      "xiv-spell-groups"
+    ],
+    "tcx": [
+      "target-cycle-xiv"
+    ],
+    "tele": [
+      "xiv-spell-groups"
+    ],
+    "trust": [
+      "xiv-spell-groups"
+    ],
+    "xa": [
+      "xiv-aggro"
+    ],
+    "xbb": [
+      "xiv-buff-bar"
+    ],
+    "xcb": [
+      "xiv-cast-bar"
+    ],
+    "xdp": [
+      "xiv-parser"
+    ],
+    "xft": [
+      "focus-target-xiv"
+    ],
+    "xht": [
+      "xiv-hud-toggles"
+    ],
+    "xn": [
+      "xiv-notify"
+    ],
+    "xpb": [
+      "player-bars-xiv"
+    ],
+    "xpl": [
+      "xiv-party-list"
+    ],
+    "xsc": [
+      "xiv-skillchain"
+    ],
+    "xskin": [
+      "xiv-ui-skin"
+    ],
+    "xtb": [
+      "target-bar-xiv"
+    ],
+    "xui": [
+      "xiv-config"
+    ],
+    "xxp": [
+      "xiv-exp-bar"
+    ]
+  },
+  "declared_collisions": {
+    "buffs": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ]
+  },
+  "distinct_declared_names": 41,
+  "registration_candidates": [
+    {
+      "category": "command_registration",
+      "command": "xft",
+      "dynamic": false,
+      "line": 211,
+      "path": "focus-target-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "hbx",
+      "dynamic": false,
+      "line": 176,
+      "path": "hotbars-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "padbars",
+      "dynamic": false,
+      "line": 727,
+      "path": "pad-bars/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xpb",
+      "dynamic": false,
+      "line": 210,
+      "path": "player-bars-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xtb",
+      "dynamic": false,
+      "line": 379,
+      "path": "target-bar-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "tcx",
+      "dynamic": false,
+      "line": 323,
+      "path": "target-cycle-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xa",
+      "dynamic": false,
+      "line": 243,
+      "path": "xiv-aggro/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xbb",
+      "dynamic": false,
+      "line": 27,
+      "path": "xiv-buff-bar/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xcb",
+      "dynamic": false,
+      "line": 267,
+      "path": "xiv-cast-bar/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xui",
+      "dynamic": false,
+      "line": 324,
+      "path": "xiv-config/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "ei",
+      "dynamic": false,
+      "line": 588,
+      "path": "xiv-enemy-info/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xxp",
+      "dynamic": false,
+      "line": 285,
+      "path": "xiv-exp-bar/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xht",
+      "dynamic": false,
+      "line": 238,
+      "path": "xiv-hud-toggles/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xn",
+      "dynamic": false,
+      "line": 205,
+      "path": "xiv-notify/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xdp",
+      "dynamic": false,
+      "line": 348,
+      "path": "xiv-parser/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xpl",
+      "dynamic": false,
+      "line": 1072,
+      "path": "xiv-party-list/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "buffs",
+      "dynamic": false,
+      "line": 307,
+      "path": "xiv-rdm-buffs/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xsc",
+      "dynamic": false,
+      "line": 285,
+      "path": "xiv-skillchain/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "command_registration",
+      "command": "xskin",
+      "dynamic": false,
+      "line": 167,
+      "path": "xiv-ui-skin/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    }
+  ],
+  "runtime_owner_confirmed": false
+}

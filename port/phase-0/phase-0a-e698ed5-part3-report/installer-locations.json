@@ -1,0 +1,162 @@
+{
+  "archive_layout_confirmed": false,
+  "candidates": [
+    {
+      "matching_line_numbers": {
+        "archive_extension": [
+          426,
+          720,
+          721
+        ],
+        "manifest": [
+          77,
+          387,
+          396,
+          444,
+          445,
+          450,
+          453,
+          456,
+          459,
+          520,
+          617,
+          653,
+          667,
+          674
+        ]
+      },
+      "path": "crates/vana-client/src/client/catalogue.rs",
+      "sha256": "4b9946f6be3fa664921f389c08a11134da22ec80542aad19de9445ed325d5189"
+    },
+    {
+      "matching_line_numbers": {
+        "local_installer": [
+          1280,
+          1301
+        ]
+      },
+      "path": "crates/vana-client/src/client/modern/config.rs",
+      "sha256": "3f0de17797b14db09f4e9168966f2787efc53427d50736f022b4450054ca41fd"
+    },
+    {
+      "matching_line_numbers": {
+        "local_installer": [
+          1096
+        ]
+      },
+      "path": "crates/vana-client/src/client/modern/modmgr.rs",
+      "sha256": "a5a48c86ae9277bb47e6e318fb55b44598c0ab06714ce9b7b1f33b316ab1c6ff"
+    },
+    {
+      "matching_line_numbers": {
+        "archive_extension": [
+          772
+        ],
+        "download_location": [
+          744,
+          752
+        ],
+        "manifest": [
+          736,
+          769
+        ]
+      },
+      "path": "crates/vana-client/src/client/modsui.rs",
+      "sha256": "37eb9f27525df78f15ef426f012114b296a78e00b1a5855855f88a6ae144246f"
+    },
+    {
+      "matching_line_numbers": {
+        "local_installer": [
+          2560
+        ],
+        "manifest": [
+          2509
+        ]
+      },
+      "path": "crates/vana-client/src/client/settings.rs",
+      "sha256": "7d6545c4505e66e4a7e0bbeaf3a610c95ae9808d51147b9000c497134ab2e51e"
+    },
+    {
+      "matching_line_numbers": {
+        "download_location": [
+          42,
+          55
+        ]
+      },
+      "path": "crates/vana-client/src/config.rs",
+      "sha256": "93e92ab3b1b0302c014229b9efc7c42ec9cc69be9989055e9e1401fd8505159e"
+    },
+    {
+      "matching_line_numbers": {
+        "local_installer": [
+          318,
+          2424
+        ]
+      },
+      "path": "crates/vana-client/src/entry.rs",
+      "sha256": "554128fc31e32327fc88ac44c4b0ed84d3d3cb70128a2286bf1076968fbd450d"
+    },
+    {
+      "matching_line_numbers": {
+        "archive_extension": [
+          217,
+          218,
+          219,
+          734,
+          825
+        ],
+        "archive_reader": [
+          211,
+          218,
+          335,
+          337,
+          338,
+          351,
+          367,
+          375,
+          376,
+          381,
+          544,
+          554,
+          556,
+          581,
+          853,
+          854
+        ],
+        "download_location": [
+          409
+        ],
+        "manifest": [
+          4,
+          27,
+          54,
+          137,
+          149,
+          152,
+          234,
+          242,
+          247,
+          251,
+          256,
+          275,
+          283,
+          306,
+          309,
+          686,
+          690,
+          862,
+          863,
+          871,
+          876,
+          887,
+          893,
+          900
+        ]
+      },
+      "path": "crates/vana-client/src/modpack.rs",
+      "sha256": "7c63ab16db8f51675799dbaf59a324abca8aac98044d58c511b4a7a18ea9e061"
+    }
+  ],
+  "revision": "de46e1bda5281aa517f2bc3fcc7e24f96da3c668",
+  "status": "SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED"
+}

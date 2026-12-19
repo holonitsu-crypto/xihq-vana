@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "phase": "0A",
+  "part": "3A",
+  "xiv_revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd",
+  "vana_revision": "de46e1bda5281aa517f2bc3fcc7e24f96da3c668",
+  "manifest_count": 24,
+  "physical_lua": 230,
+  "embedded_candidates": 125,
+  "bundle_containers": 49,
+  "protected_bundle_differences": 5,
+  "asset_occurrences": 87,
+  "asset_groups": {
+    "PAD_ICON_FRAGMENT": 52,
+    "STATUS_BACKGROUND": 34,
+    "PLAYER_FILL_TEMPLATE": 1
+  },
+  "status_background_packages": {
+    "focus-target-xiv": 4,
+    "player-bars-xiv": 4,
+    "xiv-aggro": 4,
+    "xiv-cast-bar": 4,
+    "xiv-enemy-info": 2,
+    "xiv-exp-bar": 4,
+    "xiv-notify": 4,
+    "xiv-parser": 4,
+    "xiv-skillchain": 4
+  },
+  "player_art": {
+    "styles": [
+      "normal",
+      "compact"
+    ],
+    "gauges": [
+      "hp",
+      "mp",
+      "tp"
+    ],
+    "percent_min": 1,
+    "percent_max": 100,
+    "fill_count": 600,
+    "track_count": 4
+  },
+  "declared_command_names": 41,
+  "declaration_owner_relationships": 42,
+  "declared_collisions": {
+    "buffs": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ]
+  },
+  "legacy_pad_sides": [
+    "l1",
+    "r1",
+    "lt",
+    "rt",
+    "l1r1",
+    "l2r2"
+  ],
+  "legacy_pad_buttons": [
+    "up",
+    "right",
+    "down",
+    "left",
+    "y",
+    "b",
+    "a",
+    "x"
+  ],
+  "activation_settings": [
+    "l1_mask",
+    "r1_mask",
+    "l2_mask",
+    "r2_mask",
+    "l1r1_mask",
+    "l2r2_mask"
+  ],
+  "legacy_slot_fields": [
+    "name",
+    "lines",
+    "icon_style",
+    "pbe_icon",
+    "pbe_generated"
+  ],
+  "known_provider_identity_risks": [
+    {
+      "consumer": "xiv-config",
+      "requested": "pad-bars-expanded",
+      "repository_candidate": "pad-bars"
+    },
+    {
+      "consumer": "xiv-skillchain",
+      "requested": "pad-bars-expanded",
+      "repository_candidate": "pad-bars"
+    },
+    {
+      "consumer": "player-bars-xiv",
+      "requested": "pad-bars-expanded",
+      "repository_candidate": "pad-bars"
+    },
+    {
+      "consumer": "suggestions",
+      "requested": "skillchain",
+      "repository_candidate": "xiv-skillchain"
+    }
+  ],
+  "numeric_choice_increment_limit": 200,
+  "protected_divergences": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05"
+  ],
+  "runtime_changes_permitted": false,
+  "automatic_bundle_regeneration": false,
+  "migration_writes_permitted": false,
+  "phase_0b_started": false
+}

@@ -1,0 +1,1381 @@
+[
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 124,
+    "operation": "hud.on",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 126,
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "focus-target-xiv/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 148,
+    "operation": "R.grip",
+    "path": "focus-target-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 152,
+    "operation": "hud.on",
+    "path": "focus-target-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 73,
+    "path": "hotbars-xiv/_m18_02.lua::src.chooser",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 89,
+    "path": "hotbars-xiv/_m18_02.lua::src.chooser",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 68,
+    "path": "hotbars-xiv/_m18_03.lua::src.ghost",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 87,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 106,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 160,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 88,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 109,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 161,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 551,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 560,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 482,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 483,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 492,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 514,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 759,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 762,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 853,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 207,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 208,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 213,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 234,
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 34,
+    "path": "hotbars-xiv/_m18_06.lua::src.menu",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 47,
+    "path": "hotbars-xiv/_m18_06.lua::src.menu",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 551,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 560,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 482,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 483,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 492,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 514,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 73,
+    "path": "hotbars-xiv/src/chooser.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 89,
+    "path": "hotbars-xiv/src/chooser.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 68,
+    "path": "hotbars-xiv/src/ghost.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 759,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 762,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 853,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 207,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 208,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 213,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 234,
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 34,
+    "path": "hotbars-xiv/src/menu.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 47,
+    "path": "hotbars-xiv/src/menu.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "pointer_registration",
+    "line": 87,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 106,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 160,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 88,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 109,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 161,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 123,
+    "operation": "hud.on",
+    "path": "hotbars-xiv/src/tooltip.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "gamepad_filter",
+    "line": 130,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "gamepad_snapshot",
+    "line": 133,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "gamepad_snapshot",
+    "line": 184,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "window_registration",
+    "line": 505,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 528,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 613,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 634,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "synthetic_key",
+    "key": "escape",
+    "line": 741,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 143,
+    "operation": "hud.on",
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 253,
+    "operation": "hud.on",
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "gamepad_filter",
+    "line": 484,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "gamepad_snapshot",
+    "line": 502,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 524,
+    "operation": "input.on_mouse",
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 144,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 254,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "wheel",
+    "line": 529,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 546,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 70,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 83,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 102,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 116,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 205,
+    "path": "pending-actions-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 127,
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 133,
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 204,
+    "operation": "R.grip",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 204,
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "player-bars-xiv/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 123,
+    "operation": "hud.on",
+    "path": "player-bars-xiv/src/tooltip.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "player-bars-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "player-bars-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 299,
+    "operation": "R.grip",
+    "path": "target-bar-xiv/_m18_10.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 187,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 196,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 289,
+    "operation": "R.grip",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 360,
+    "operation": "R.grip",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 294,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 299,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 364,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 123,
+    "operation": "hud.on",
+    "path": "target-bar-xiv/src/tooltip.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 309,
+    "operation": "R.grip",
+    "path": "target-bar-xiv/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "gamepad_filter",
+    "line": 249,
+    "path": "target-cycle-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "gamepad_snapshot",
+    "line": 254,
+    "path": "target-cycle-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "window_registration",
+    "line": 116,
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "xiv-aggro/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "xiv-aggro/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 164,
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 170,
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 217,
+    "operation": "R.grip",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 221,
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-aggro/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "xiv-aggro/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "xiv-aggro/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 190,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 210,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 246,
+    "operation": "R.grip",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-cast-bar/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "xiv-cast-bar/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "xiv-cast-bar/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 141,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 149,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 205,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 215,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 221,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 230,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 255,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 307,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "pointer_registration",
+    "line": 166,
+    "operation": "hud.on",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 167,
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 128,
+    "operation": "hud.on",
+    "path": "xiv-enemy-info/src/tooltip.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 89,
+    "operation": "R.grip",
+    "path": "xiv-enemy-info/src/xiv.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 93,
+    "operation": "hud.on",
+    "path": "xiv-enemy-info/src/xiv.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 130,
+    "operation": "R.grip",
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 134,
+    "operation": "hud.on",
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 175,
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 181,
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 256,
+    "operation": "R.grip",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 256,
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-exp-bar/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 130,
+    "operation": "R.grip",
+    "path": "xiv-exp-bar/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 134,
+    "operation": "hud.on",
+    "path": "xiv-exp-bar/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 42,
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 49,
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 88,
+    "operation": "R.grip",
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 90,
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "xiv-notify/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "xiv-notify/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 42,
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 49,
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 88,
+    "operation": "R.grip",
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 90,
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 138,
+    "operation": "R.grip",
+    "path": "xiv-notify/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 142,
+    "operation": "hud.on",
+    "path": "xiv-notify/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-parser/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 130,
+    "operation": "R.grip",
+    "path": "xiv-parser/_m18_02.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 134,
+    "operation": "hud.on",
+    "path": "xiv-parser/_m18_02.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 214,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 237,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 243,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 257,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 265,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_registration",
+    "line": 274,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 295,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 296,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 335,
+    "operation": "R.grip",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 335,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-parser/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 130,
+    "operation": "R.grip",
+    "path": "xiv-parser/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 134,
+    "operation": "hud.on",
+    "path": "xiv-parser/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 301,
+    "operation": "R.grip",
+    "path": "xiv-party-list/_m18_01.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 553,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 563,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 582,
+    "operation": "R.grip",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 583,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-party-list/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 301,
+    "operation": "R.grip",
+    "path": "xiv-party-list/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 271,
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": "buffs"
+  },
+  {
+    "category": "window_handler",
+    "line": 276,
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": "buffs"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 282,
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 290,
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "hover",
+    "line": 291,
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_drag",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 130,
+    "operation": "R.grip",
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 134,
+    "operation": "hud.on",
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 231,
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 237,
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY",
+    "window": null
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 275,
+    "operation": "R.grip",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "click",
+    "line": 275,
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "pointer_event_candidate",
+    "event": "drag",
+    "line": 14,
+    "path": "xiv-skillchain/src/hud_drag.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "hud_grip_candidate",
+    "line": 130,
+    "operation": "R.grip",
+    "path": "xiv-skillchain/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "pointer_registration",
+    "line": 134,
+    "operation": "hud.on",
+    "path": "xiv-skillchain/src/xiv.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "window_registration",
+    "line": 84,
+    "path": "xiv-spell-groups/window.lua",
+    "source_class": "PHYSICAL_CANDIDATE",
+    "window": null
+  },
+  {
+    "category": "window_handler",
+    "line": 219,
+    "path": "xiv-spell-groups/window.lua",
+    "source_class": "PHYSICAL_CANDIDATE",
+    "window": null
+  }
+]

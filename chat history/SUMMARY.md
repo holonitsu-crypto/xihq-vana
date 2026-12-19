@@ -1,12 +1,12 @@
 # XIHQ Vana — Response summary (archived responses)
 
-Last regenerated: 2026-12-18, from the archived response files themselves
-(001–004). This file is regenerated from the archived .md files each time a
+Last regenerated: 2026-12-19, from the archived response files themselves
+(001–005). This file is regenerated from the archived .md files each time a
 new response is archived — never by summarizing a previous summary.
 
 ## How to use this file (for the next AI session)
 
-- This summary is authoritative for archived responses 001–004. You do not
+- This summary is authoritative for archived responses 001–005. You do not
   need to read them in full.
 - The newest response(s) stay intact in `chat history/` — read those in full.
 - Archived originals live in `chat history/archive/`. Fetch one only when you
@@ -43,7 +43,7 @@ new response is archived — never by summarizing a previous summary.
 
 ## Status
 
-- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Parts 1, 2, 2A done).
+- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Parts 1, 2, 2A, 3A done; Part 3B next).
   Steps 2–5 (Phase 0B–0E) ⏳. Steps 6–12 (Phase 1–7) 🔒 not authorized.
 - Phase 0B has not started. No probe, runtime code, or Android validation yet.
 
@@ -61,8 +61,13 @@ new response is archived — never by summarizing a previous summary.
 - `archive/004-astra-response-2026-12-18-phase-0a-part-2.md` — Phase 0A
   Part 2: M18 divergences B01–B05, ui.native correction, findings A07–A15,
   extended validator `verify_part2.py`, bundle/asset/packaging/HUD audits.
-- Newest intact response: see `chat history/` listing in START-HERE.md
-  (005 Part 2A at time of writing).
+- `archive/005-astra-response-2026-12-18-phase-0a-part-2a.md` — parallel Part 2
+  variant: findings A07–A12, supplementary verifier verify_inventory.py
+  executed PASS (Lua syntax 355, PNG failures 0, duplicate asset groups 612),
+  report `phase-0a-e698ed5-verification-01/`.
+- Newest intact response: `006-astra-response-2026-12-19-phase-0a-part-3a.md`
+  (Part 3A: findings A16–A27, 87 asset occurrences categorized 52/34/1,
+  verify_part3.py executed PASS, review queue 75). Read it in full.
 
 ## Key decisions and specifications (from 001)
 
@@ -178,12 +183,13 @@ three generated report directories above.
 
 ## Remaining Phase 0A work / next step
 
-Part 3 / 2B onward: effective Lua module resolution, startup dependencies,
-dynamic imports, complete command/service ownership, controller registrations,
-keyboard bindings, pointer interactions, settings/saved-data schemas, native
-ownership, recurring work, packaging vs pinned installer, performance audit,
-final acceptance. Review 87 unresolved asset candidates. Do not begin
-Phase 0B until Phase 0A passes its static audit gates.
+Part 3B onward: review Part 3 evidence (review queue 75), close effective-module
+and asset reconciliation, finish saved-data/migration schemas, provider/input
+ownership, native/recurring-work review, exact pinned Android installer
+verification, performance audit, final acceptance. The 87 asset occurrences are
+categorized (52 Pad Bars icon-map fragments, 34 guarded status-background with
+native fallback, 1 Player Bars dynamic fill family complete; verify count 0).
+Do not begin Phase 0B until Phase 0A passes its static audit gates.
 
 ## Process notes
 

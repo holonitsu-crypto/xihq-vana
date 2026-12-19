@@ -1,0 +1,1684 @@
+[
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -400,
+    "key": "last_x",
+    "mathematical_choices": 601,
+    "maximum": 1200,
+    "minimum": -1200,
+    "package": "focus-target-xiv",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 0,
+    "key": "last_y",
+    "mathematical_choices": 401,
+    "maximum": 800,
+    "minimum": -800,
+    "package": "focus-target-xiv",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -400,
+    "key": "offset_x",
+    "mathematical_choices": 601,
+    "maximum": 1200,
+    "minimum": -1200,
+    "package": "focus-target-xiv",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 0,
+    "key": "offset_y",
+    "mathematical_choices": 401,
+    "maximum": 800,
+    "minimum": -800,
+    "package": "focus-target-xiv",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "focus-target-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "focus-target-xiv",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "show_focus",
+    "package": "focus-target-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "show_last",
+    "package": "focus-target-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 300,
+    "default_present": true,
+    "host_choice_count": 23,
+    "host_last_choice": 600,
+    "key": "width",
+    "mathematical_choices": 23,
+    "maximum": 600,
+    "minimum": 160,
+    "package": "focus-target-xiv",
+    "review": [],
+    "step": 20,
+    "type": "int"
+  },
+  {
+    "declared_default": 3,
+    "default_present": true,
+    "host_choice_count": 3,
+    "host_last_choice": 3,
+    "key": "bars",
+    "mathematical_choices": 3,
+    "maximum": 3,
+    "minimum": 1,
+    "package": "hotbars-xiv",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 4,
+    "default_present": true,
+    "host_choice_count": 17,
+    "host_last_choice": 16,
+    "key": "gap",
+    "mathematical_choices": 17,
+    "maximum": 16,
+    "minimum": 0,
+    "package": "hotbars-xiv",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "hide_stock",
+    "package": "hotbars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "on",
+    "package": "hotbars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "show_keys",
+    "package": "hotbars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 52,
+    "default_present": true,
+    "host_choice_count": 29,
+    "host_last_choice": 80,
+    "key": "size",
+    "mathematical_choices": 29,
+    "maximum": 80,
+    "minimum": 24,
+    "package": "hotbars-xiv",
+    "review": [],
+    "step": 2,
+    "type": "int"
+  },
+  {
+    "declared_default": 10,
+    "default_present": true,
+    "host_choice_count": 12,
+    "host_last_choice": 12,
+    "key": "slots",
+    "mathematical_choices": 12,
+    "maximum": 12,
+    "minimum": 1,
+    "package": "hotbars-xiv",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "visible",
+    "package": "hotbars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": "chat",
+    "default_present": true,
+    "key": "bottom_anchor",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "l1",
+    "default_present": true,
+    "key": "l1_mask",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "l1r1",
+    "default_present": true,
+    "key": "l1r1_mask",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "l2",
+    "default_present": true,
+    "key": "l2_mask",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "l2r2",
+    "default_present": true,
+    "key": "l2r2_mask",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "blue",
+    "default_present": true,
+    "key": "name_shadow",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": 12,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 200,
+    "key": "offset_y",
+    "mathematical_choices": 301,
+    "maximum": 600,
+    "minimum": -600,
+    "package": "pad-bars",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "on",
+    "package": "pad-bars",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": "r1",
+    "default_present": true,
+    "key": "r1_mask",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "r2",
+    "default_present": true,
+    "key": "r2_mask",
+    "package": "pad-bars",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": 46,
+    "default_present": true,
+    "host_choice_count": 22,
+    "host_last_choice": 72,
+    "key": "size",
+    "mathematical_choices": 22,
+    "maximum": 72,
+    "minimum": 30,
+    "package": "pad-bars",
+    "review": [],
+    "step": 2,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "pending-actions-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "avoid_cast",
+    "package": "player-bars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "compact",
+    "package": "player-bars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 161,
+    "host_last_choice": 800,
+    "key": "offset_x",
+    "mathematical_choices": 161,
+    "maximum": 800,
+    "minimum": -800,
+    "package": "player-bars-xiv",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 81,
+    "host_last_choice": 400,
+    "key": "offset_y",
+    "mathematical_choices": 81,
+    "maximum": 400,
+    "minimum": -400,
+    "package": "player-bars-xiv",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "on",
+    "package": "player-bars-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "player-bars-xiv",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "suggestions",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "target-bar-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -1600,
+    "key": "place_x",
+    "mathematical_choices": 1201,
+    "maximum": 2400,
+    "minimum": -2400,
+    "package": "target-bar-xiv",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -800,
+    "key": "place_y",
+    "mathematical_choices": 801,
+    "maximum": 1600,
+    "minimum": -1600,
+    "package": "target-bar-xiv",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "target-bar-xiv",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 12,
+    "default_present": true,
+    "host_choice_count": 32,
+    "host_last_choice": 32,
+    "key": "status_count",
+    "mathematical_choices": 32,
+    "maximum": 32,
+    "minimum": 1,
+    "package": "target-bar-xiv",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 420,
+    "default_present": true,
+    "host_choice_count": 36,
+    "host_last_choice": 900,
+    "key": "width",
+    "mathematical_choices": 36,
+    "maximum": 900,
+    "minimum": 200,
+    "package": "target-bar-xiv",
+    "review": [],
+    "step": 20,
+    "type": "int"
+  },
+  {
+    "declared_default": 8,
+    "default_present": true,
+    "host_choice_count": 30,
+    "host_last_choice": 30,
+    "key": "aggro_window",
+    "mathematical_choices": 30,
+    "maximum": 30,
+    "minimum": 1,
+    "package": "target-cycle-xiv",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "filter_prompts",
+    "package": "target-cycle-xiv",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "buffs",
+    "package": "timers",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "debuffs",
+    "package": "timers",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "on",
+    "package": "timers",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "recasts",
+    "package": "timers",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 8,
+    "default_present": true,
+    "host_choice_count": 10,
+    "host_last_choice": 10,
+    "key": "max_rows",
+    "mathematical_choices": 10,
+    "maximum": 10,
+    "minimum": 1,
+    "package": "xiv-aggro",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": -210,
+    "default_present": true,
+    "host_choice_count": 181,
+    "host_last_choice": 900,
+    "key": "offset_x",
+    "mathematical_choices": 181,
+    "maximum": 900,
+    "minimum": -900,
+    "package": "xiv-aggro",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 180,
+    "default_present": true,
+    "host_choice_count": 121,
+    "host_last_choice": 1200,
+    "key": "offset_y",
+    "mathematical_choices": 121,
+    "maximum": 1200,
+    "minimum": 0,
+    "package": "xiv-aggro",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-aggro",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 50,
+    "default_present": true,
+    "host_choice_count": 20,
+    "host_last_choice": 100,
+    "key": "range",
+    "mathematical_choices": 20,
+    "maximum": 100,
+    "minimum": 5,
+    "package": "xiv-aggro",
+    "review": [],
+    "step": 5,
+    "type": "int"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "xiv-aggro",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "blink",
+    "package": "xiv-buff-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "cancel_click",
+    "package": "xiv-buff-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 9,
+    "default_present": true,
+    "host_choice_count": 18,
+    "host_last_choice": 18,
+    "key": "columns",
+    "mathematical_choices": 18,
+    "maximum": 18,
+    "minimum": 1,
+    "package": "xiv-buff-bar",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 4,
+    "default_present": true,
+    "host_choice_count": 21,
+    "host_last_choice": 20,
+    "key": "gap",
+    "mathematical_choices": 21,
+    "maximum": 20,
+    "minimum": 0,
+    "package": "xiv-buff-bar",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 8,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -1600,
+    "key": "offset_x",
+    "mathematical_choices": 2001,
+    "maximum": 2000,
+    "minimum": -2000,
+    "package": "xiv-buff-bar",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 2,
+    "type": "int"
+  },
+  {
+    "declared_default": 80,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -1600,
+    "key": "offset_y",
+    "mathematical_choices": 2001,
+    "maximum": 2000,
+    "minimum": -2000,
+    "package": "xiv-buff-bar",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 2,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-buff-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 32,
+    "default_present": true,
+    "host_choice_count": 57,
+    "host_last_choice": 72,
+    "key": "size",
+    "mathematical_choices": 57,
+    "maximum": 72,
+    "minimum": 16,
+    "package": "xiv-buff-bar",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "timers",
+    "package": "xiv-buff-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "cast",
+    "package": "xiv-cast-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": -400,
+    "key": "offset_x",
+    "mathematical_choices": 601,
+    "maximum": 1200,
+    "minimum": -1200,
+    "package": "xiv-cast-bar",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 400,
+    "key": "offset_y",
+    "mathematical_choices": 201,
+    "maximum": 400,
+    "minimum": -400,
+    "package": "xiv-cast-bar",
+    "review": [],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-cast-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "ranged",
+    "package": "xiv-cast-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "swing",
+    "package": "xiv-cast-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "swing_text",
+    "package": "xiv-cast-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 180,
+    "default_present": true,
+    "host_choice_count": 41,
+    "host_last_choice": 500,
+    "key": "width",
+    "mathematical_choices": 41,
+    "maximum": 500,
+    "minimum": 100,
+    "package": "xiv-cast-bar",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-enemy-info",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "show_weak",
+    "package": "xiv-enemy-info",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 81,
+    "host_last_choice": 40,
+    "key": "weak_offset",
+    "mathematical_choices": 81,
+    "maximum": 40,
+    "minimum": -40,
+    "package": "xiv-enemy-info",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 133,
+    "default_present": true,
+    "host_choice_count": 41,
+    "host_last_choice": 250,
+    "key": "weak_size",
+    "mathematical_choices": 41,
+    "maximum": 250,
+    "minimum": 50,
+    "package": "xiv-enemy-info",
+    "review": [],
+    "step": 5,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "attach_below",
+    "package": "xiv-exp-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "attach_vitals",
+    "package": "xiv-exp-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "dark_thin",
+    "package": "xiv-exp-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 1,
+    "default_present": true,
+    "host_choice_count": 4,
+    "host_last_choice": 4,
+    "key": "mode",
+    "mathematical_choices": 4,
+    "maximum": 4,
+    "minimum": 1,
+    "package": "xiv-exp-bar",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 161,
+    "host_last_choice": 800,
+    "key": "offset_x",
+    "mathematical_choices": 161,
+    "maximum": 800,
+    "minimum": -800,
+    "package": "xiv-exp-bar",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 6,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 200,
+    "key": "offset_y",
+    "mathematical_choices": 801,
+    "maximum": 800,
+    "minimum": 0,
+    "package": "xiv-exp-bar",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-exp-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "xiv-exp-bar",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "stats_text",
+    "package": "xiv-exp-bar",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "chat_anywhere",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 6,
+    "host_last_choice": 5,
+    "key": "chat_button",
+    "mathematical_choices": 6,
+    "maximum": 5,
+    "minimum": 0,
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "chat_key",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 25,
+    "host_last_choice": 24,
+    "key": "chat_lines",
+    "mathematical_choices": 25,
+    "maximum": 24,
+    "minimum": 0,
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 25,
+    "host_last_choice": 24,
+    "key": "chat_lines2",
+    "mathematical_choices": 25,
+    "maximum": 24,
+    "minimum": 0,
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "clock",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "compass",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "location",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "network",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-hud-toggles",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "invite_reminders",
+    "package": "xiv-notify",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 121,
+    "host_last_choice": 600,
+    "key": "offset_x",
+    "mathematical_choices": 121,
+    "maximum": 600,
+    "minimum": -600,
+    "package": "xiv-notify",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 91,
+    "host_last_choice": 600,
+    "key": "offset_y",
+    "mathematical_choices": 91,
+    "maximum": 600,
+    "minimum": -300,
+    "package": "xiv-notify",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-notify",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "party_notices",
+    "package": "xiv-notify",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 161,
+    "host_last_choice": 800,
+    "key": "request_offset_x",
+    "mathematical_choices": 161,
+    "maximum": 800,
+    "minimum": -800,
+    "package": "xiv-notify",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 101,
+    "host_last_choice": 500,
+    "key": "request_offset_y",
+    "mathematical_choices": 101,
+    "maximum": 500,
+    "minimum": -500,
+    "package": "xiv-notify",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "xiv-notify",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 3,
+    "default_present": true,
+    "host_choice_count": 10,
+    "host_last_choice": 10,
+    "key": "seconds",
+    "mathematical_choices": 10,
+    "maximum": 10,
+    "minimum": 1,
+    "package": "xiv-notify",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "autoreset",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "combine_pets",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "healing",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "history",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "hps",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 15,
+    "default_present": true,
+    "host_choice_count": 24,
+    "host_last_choice": 120,
+    "key": "idle",
+    "mathematical_choices": 24,
+    "maximum": 120,
+    "minimum": 5,
+    "package": "xiv-parser",
+    "review": [],
+    "step": 5,
+    "type": "int"
+  },
+  {
+    "declared_default": 8,
+    "default_present": true,
+    "host_choice_count": 18,
+    "host_last_choice": 18,
+    "key": "max_rows",
+    "mathematical_choices": 18,
+    "maximum": 18,
+    "minimum": 1,
+    "package": "xiv-parser",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": 600,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 2000,
+    "key": "offset_x",
+    "mathematical_choices": 241,
+    "maximum": 2400,
+    "minimum": 0,
+    "package": "xiv-parser",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 200,
+    "default_present": true,
+    "host_choice_count": 161,
+    "host_last_choice": 1600,
+    "key": "offset_y",
+    "mathematical_choices": 161,
+    "maximum": 1600,
+    "minimum": 0,
+    "package": "xiv-parser",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "xiv-parser",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "self_only",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "separate_mb",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "separate_sc",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "target_only",
+    "package": "xiv-parser",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "align_bottom",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 6,
+    "default_present": true,
+    "host_choice_count": 32,
+    "host_last_choice": 32,
+    "key": "buff_count",
+    "mathematical_choices": 32,
+    "maximum": 32,
+    "minimum": 1,
+    "package": "xiv-party-list",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "filter_whitelist",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "hide_cutscene",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "hide_solo",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 16,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 800,
+    "key": "offset_x",
+    "mathematical_choices": 301,
+    "maximum": 1200,
+    "minimum": 0,
+    "package": "xiv-party-list",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": 120,
+    "default_present": true,
+    "host_choice_count": 201,
+    "host_last_choice": 800,
+    "key": "offset_y",
+    "mathematical_choices": 301,
+    "maximum": 1200,
+    "minimum": 0,
+    "package": "xiv-party-list",
+    "review": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ],
+    "step": 4,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "pets",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 21,
+    "default_present": true,
+    "host_choice_count": 26,
+    "host_last_choice": 30,
+    "key": "range",
+    "mathematical_choices": 26,
+    "maximum": 30,
+    "minimum": 5,
+    "package": "xiv-party-list",
+    "review": [],
+    "step": 1,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "range_numbers",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 11,
+    "host_last_choice": 150,
+    "key": "scale",
+    "mathematical_choices": 11,
+    "maximum": 150,
+    "minimum": 50,
+    "package": "xiv-party-list",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "single_alliance",
+    "package": "xiv-party-list",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "aquaveil",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "composure",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 20,
+    "default_present": true,
+    "host_choice_count": 25,
+    "host_last_choice": 120,
+    "key": "early",
+    "mathematical_choices": 25,
+    "maximum": 120,
+    "minimum": 0,
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "step": 5,
+    "type": "int"
+  },
+  {
+    "declared_default": "Fire",
+    "default_present": true,
+    "key": "enspell",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "STR",
+    "default_present": true,
+    "key": "gain",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "haste",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 28,
+    "default_present": true,
+    "host_choice_count": 17,
+    "host_last_choice": 48,
+    "key": "icon_size",
+    "mathematical_choices": 17,
+    "maximum": 48,
+    "minimum": 16,
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "step": 2,
+    "type": "int"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "phalanx",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "protect",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "refresh",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "regen",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "reraise",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "shadows",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": "Shock",
+    "default_present": true,
+    "key": "spikes",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "stoneskin",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "sublimation",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "temper",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "window",
+    "package": "xiv-rdm-buffs",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 0,
+    "default_present": true,
+    "host_choice_count": 161,
+    "host_last_choice": 800,
+    "key": "offset_x",
+    "mathematical_choices": 161,
+    "maximum": 800,
+    "minimum": -800,
+    "package": "xiv-skillchain",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": 230,
+    "default_present": true,
+    "host_choice_count": 121,
+    "host_last_choice": 1200,
+    "key": "offset_y",
+    "mathematical_choices": 121,
+    "maximum": 1200,
+    "minimum": 0,
+    "package": "xiv-skillchain",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": false,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-skillchain",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": 50,
+    "default_present": true,
+    "host_choice_count": 20,
+    "host_last_choice": 100,
+    "key": "range",
+    "mathematical_choices": 20,
+    "maximum": 100,
+    "minimum": 5,
+    "package": "xiv-skillchain",
+    "review": [],
+    "step": 5,
+    "type": "int"
+  },
+  {
+    "declared_default": 100,
+    "default_present": true,
+    "host_choice_count": 16,
+    "host_last_choice": 200,
+    "key": "scale",
+    "mathematical_choices": 16,
+    "maximum": 200,
+    "minimum": 50,
+    "package": "xiv-skillchain",
+    "review": [],
+    "step": 10,
+    "type": "int"
+  },
+  {
+    "declared_default": "default",
+    "default_present": true,
+    "key": "no_target",
+    "package": "xiv-spell-groups",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": "Fit",
+    "default_present": true,
+    "key": "fit",
+    "package": "xiv-status-art",
+    "review": [],
+    "type": "enum"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-status-art",
+    "review": [],
+    "type": "bool"
+  },
+  {
+    "declared_default": true,
+    "default_present": true,
+    "key": "on",
+    "package": "xiv-ui-skin",
+    "review": [],
+    "type": "bool"
+  }
+]

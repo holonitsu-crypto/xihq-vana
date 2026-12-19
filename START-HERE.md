@@ -20,7 +20,7 @@ Scope is **Vana Client only**. The XIHQ gameplay behavior to implement is specif
 
 ## Plan summary — steps and status
 
-Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not started, 🔒 not authorized yet.
+Last updated: 2026-12-19. Statuses: ✅ finished, 🔄 in progress, ⏳ not started, 🔒 not authorized yet.
 **Continue from the first 🔄 step if one exists; otherwise continue from the first ⏳ step.** When you finish or start a step, update its status here and in `PROJECT-STATE.md` in the same commit as your work.
 
 0. ✅ **Preparation** — finished 2026-12-18
@@ -39,8 +39,9 @@ Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
    - Preserve the effective embedded behavior of divergent modules. Do not automatically regenerate the existing bundles from loose sources.
    - Audit material: `port/phase-0/`.
    - Part 2 and Part 2A offline validation executed PASS on 2026-12-18 (see SUMMARY.md / AUDIT-PROGRESS.md for exact results).
-   - Latest response (newest, intact): `chat history/005-astra-response-2026-12-18-phase-0a-part-2a.md`. Responses 001-004 are archived under `chat history/archive/` and summarized in `chat history/SUMMARY.md`.
-   - Remaining (Part 3 next): finish effective module, asset, settings, dependency, pointer, keyboard, controller, native ownership, recurring-work and packaging audit, including the 87 unresolved literal asset candidates.
+   - Part 3A done 2026-12-19: findings A16–A27; 87 unresolved asset occurrences categorized (52 Pad Bars icon-map fragments, 34 conditional status-background, 1 Player Bars dynamic template); semantic verifier executed PASS (self-test 24 tests OK, exit 0, mechanical_collection_passed true, review queue 75, installer SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED), report `port/phase-0/phase-0a-e698ed5-part3-report/`.
+   - Latest response (newest, intact): `chat history/006-astra-response-2026-12-19-phase-0a-part-3a.md`. Responses 001-005 archived under `chat history/archive/`, summarized in `chat history/SUMMARY.md` (regenerated from archived originals).
+   - Remaining (Part 3B next): review Part 3 evidence (review queue 75), close effective-module/asset reconciliation, saved-data schemas, provider/input ownership, native/recurring-work, exact pinned Android installer.
    - Do not start Phase 0B until Phase 0A is complete.
 2. ⏳ **Phase 0B — Passive integration probe** (`xihq-vana-0.1.0-probe1.zip`, first milestone)
    - Passive diagnostics only: controller availability/transitions, native UI mode, installed/loaded mods and providers, known input conflicts, performance, Lua errors, memory. Must not take over gameplay, disable mods, change bindings/settings, or execute actions.
@@ -66,7 +67,7 @@ Last updated: 2026-12-18. Statuses: ✅ finished, 🔄 in progress, ⏳ not star
 12. 🔒 **Phase 7 — Validation and release** (not authorized yet)
     - Full regression + extended combat tests, thermal/performance validation, CatsEyeXI compatibility, controller disconnect/reconnect, mod recovery, package upgrades, settings migration, production archive, rollback documentation.
 
-Phase 0A is in progress. Parts 1, 2 and 2A are done and their offline validation has been executed PASS. Five loose-versus-embedded source discrepancies (B01-B05) must be preserved as compatibility baselines until deliberately reconciled; do not auto-regenerate bundles. The remaining semantic source audit (Part 3 next) is pending. No probe package, runtime gameplay implementation or Android validation exists yet.
+Phase 0A is in progress. Parts 1, 2 and 2A are done and their offline validation has been executed PASS. Five loose-versus-embedded source discrepancies (B01-B05) must be preserved as compatibility baselines until deliberately reconciled; do not auto-regenerate bundles. Part 3A is done (A16–A27, 87 assets categorized, verifier PASS); Part 3B semantic closure is pending. No probe package, runtime gameplay implementation or Android validation exists yet.
 
 ## Read these next (in order)
 
@@ -76,7 +77,7 @@ Phase 0A is in progress. Parts 1, 2 and 2A are done and their offline validation
 2. **The plan (controlling specification, v1.0)** — architecture, mod ownership for all 24 mods, conflicts, controller/crossbar spec, Phase 0 plan, source reference register:
    - Repo path: `chat history/xihq-vana-port-plan-v1.0.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/xihq-vana-port-plan-v1.0.md
-3. **Response summary** — authoritative summary of archived responses 001-004 (decisions, conflicts C01-C18, findings A01-A15, B01-B05, executed validation results). Read this instead of the archived originals; fetch `chat history/archive/...` only for exact detail if needed:
+3. **Response summary** — authoritative summary of archived responses 001-005 (decisions, conflicts C01-C18, findings A01-A15, B01-B05, executed validation results). Read this instead of the archived originals; fetch `chat history/archive/...` only for exact detail if needed:
    - Repo path: `chat history/SUMMARY.md`
    - Raw: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/chat%20history/SUMMARY.md
 4. **Newest response, intact (Phase 0A Part 2A, 2026-12-18)** — parallel Part 2 variant, findings A07-A12, supplementary verifier (executed PASS):
@@ -93,15 +94,16 @@ https://github.com/holonitsu-crypto/xihq-vana/tree/main/chat%20history
 
 Current `chat history/` contents (verified 2026-12-18; if directory enumeration fails, trust this list and do not block on it). Older responses are archived under `chat history/archive/` and summarized in `chat history/SUMMARY.md` — read SUMMARY.md instead of the archived originals; fetch an archived file only for exact detail:
 - `README.md`
-- `SUMMARY.md` (summary of archived responses 001-004, regenerated from the archived files)
+- `SUMMARY.md` (summary of archived responses 001-005, regenerated from the archived files)
 - `xihq-vana-port-plan-v1.0.md`
 - `archive/001-astra-response-2026-12-18-preparation.md`
 - `archive/002-astra-response-2026-12-18-phase-0a-part-1.md`
 - `archive/003-astra-response-2026-12-18-phase-0a-intake-blocked.md` (note: that session read a stale cached START-HERE.md and did not see Part 1; its blockers are already resolved — Part 1 is done, collector executed, generated report in `port/phase-0/phase-0a-e698ed5-report/`)
 - `archive/004-astra-response-2026-12-18-phase-0a-part-2.md`
-- `005-astra-response-2026-12-18-phase-0a-part-2a.md` (parallel Part 2 variant, findings A07-A12; supplementary verifier executed PASS, report in `port/phase-0/phase-0a-e698ed5-verification-01/`)
+- `archive/005-astra-response-2026-12-18-phase-0a-part-2a.md`
+- `006-astra-response-2026-12-19-phase-0a-part-3a.md` (newest, intact)
 
-Phase 0A audit material (read before continuing with Part 3): `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
+Phase 0A audit material (read before continuing with Part 3B): Part 3 material: `port/phase-0/PART-3-SEMANTIC-AUDIT.md`, `ASSET-RECONCILIATION-PART3.md`, `MIGRATION-SCHEMAS.md`, `PART-3-VALIDATION.md`, `tools/verify_part3.py`, `tests/regression/part3-baseline.json`, generated `phase-0a-e698ed5-part3-report/`. Earlier material: `port/phase-0/AUDIT-PROGRESS.md`, `MOD-INVENTORY.md`, `MOD-OWNERSHIP.md`, `CONTROLLER-CONFLICTS.md`, `COMMAND-CONFLICTS.md`, `MOD-DEPENDENCIES.md`, `PERFORMANCE-AUDIT.md`, `SOURCE-REVISION.txt`, `tools/audit.py`, `tests/regression/`, and generated report `port/phase-0/phase-0a-e698ed5-report/` (summary.json etc.). Raw base: https://raw.githubusercontent.com/holonitsu-crypto/xihq-vana/main/port/phase-0/
 
 ## This repository
 
@@ -133,7 +135,7 @@ Phase 0A is in progress; Parts 1, 2 and 2A are done. Part 2 identified five beha
 
 Executed offline validation (2026-12-18, all PASS): Part 1 collector; Part 2 validator `verify_part2.py` (self-test PASS, regression 24 tests OK, full run exit 0, mechanical checks passed, Lua 5.4 syntax 355/355, PNG structure 3,667 checks, 0 unresolved literal imports, 87 unresolved literal asset candidates, only command collision `buffs`; report `port/phase-0/phase-0a-e698ed5-part2-report/`, source-containing diffs withheld); Part 2A supplementary verifier `verify_inventory.py` (self-test PASS, full run exit 0, Lua syntax 355 passed, PNG failures 0, bundle differences 5, duplicate asset groups 612; report `port/phase-0/phase-0a-e698ed5-verification-01/`, source diffs withheld).
 
-Next task: **Phase 0A Part 3** — effective execution and semantic dependency audit (effective-module resolution, the 87 unresolved asset candidates, settings/saved-data schemas, controller/keyboard/pointer inventories, command/provider registries, native visibility/skin ownership, timer/frame-work review, packaging vs pinned Android installer, migration schemas), without changing the existing Android installation. Do not begin Phase 0B until Phase 0A is complete. The next AI response file is number **006**.
+Next task: **Phase 0A Part 3B** — review Part 3 offline evidence, close effective-source/asset reconciliation, finish saved-data/migration schemas, provider/input ownership, native/recurring-work review, exact pinned Android installer verification. Preserve B01–B05. Do not begin Phase 0B until Phase 0A is complete. Next AI response number: **007**.
 
 Still useful later (not blocking): saved Pad Bars bindings/settings, XIV Config layouts, mod config backups, existing build/test utilities if any.
 

@@ -233,3 +233,67 @@ exit 0, mechanical_checks_passed true, no errors/warnings, Lua syntax 355
 checks passed, PNG structural failures 0, bundle differences 5, duplicate
 asset groups 612. Report JSON in `port/phase-0/phase-0a-e698ed5-verification-01/`
 (source-containing bundle-diffs withheld).
+
+## 2026-12-19 — Phase 0A Part 3A
+
+Response:
+
+chat history/006-astra-response-2026-12-19-phase-0a-part-3a.md
+
+Status:
+
+Phase 0A remains in progress.
+
+Previous Parts 1, 2 and 2A remain completed with their executed
+validation results accepted.
+
+Part 3A supplied:
+
+- PART-3-SEMANTIC-AUDIT.md
+- ASSET-RECONCILIATION-PART3.md
+- MIGRATION-SCHEMAS.md
+- PART-3-VALIDATION.md
+- tools/verify_part3.py
+- tests/regression/part3-baseline.json
+
+New findings: A16–A27.
+
+The complete previous unresolved-assets report was categorized:
+
+- 52 Pad Bars icon-map fragment candidates.
+- 34 conditional status-background references.
+- One Player Bars dynamic fill template.
+
+The inspected source confirms the apostrophe-fragmentation mechanism,
+conditional status-rendering fallback variants, Player Bars dynamic
+fill domain and legacy Pad Bars data structures.
+
+Player Bars also checks the historical pad-bars-expanded editing
+provider.
+
+The existing Pad Bars editor-opening command can issue synthetic Escape
+requests against native Settings. Do not transplant this behavior into
+the integrated launcher.
+
+The inspected Vana settings presentation caps numeric choice generation
+at 200 increments.
+
+The new Part 3 verifier has been supplied but execution is not yet
+recorded.
+
+Remaining work:
+
+- Execute and review the new Part 3 evidence collection.
+- Complete effective-source and deferred-module reconciliation.
+- Complete pointer-only, keyboard and native ownership classifications.
+- Reconcile provider contracts and callbacks.
+- Complete saved-data schemas for remaining packages.
+- Inspect exact pinned Android installer implementation.
+- Close Phase 0A only after the remaining evidence is reviewed.
+
+B01–B05 remain protected.
+
+No source regeneration, installation changes, runtime implementation
+or Android testing occurred in this installment.
+
+Phase 0B has not started.

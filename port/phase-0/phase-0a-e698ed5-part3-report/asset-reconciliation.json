@@ -1,0 +1,1559 @@
+[
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 1,
+    "original": {
+      "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "focus-target-xiv/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 2,
+    "original": {
+      "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "focus-target-xiv/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      216,
+      217
+    ],
+    "occurrence": 3,
+    "original": {
+      "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 216,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "focus-target-xiv/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      216,
+      217
+    ],
+    "occurrence": 4,
+    "original": {
+      "candidate": "focus-target-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 217,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "focus-target-xiv/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 5,
+    "original": {
+      "candidate": "pad-bars/s_snack.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 65,
+      "literal": "s_snack.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/angel's_snack.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 6,
+    "original": {
+      "candidate": "pad-bars/s_paeon.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 84,
+      "literal": "s_paeon.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/army's_paeon.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 7,
+    "original": {
+      "candidate": "pad-bars/s_tour.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 140,
+      "literal": "s_tour.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/black_knight's_tour.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 8,
+    "original": {
+      "candidate": "pad-bars/s_paeon.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 641,
+      "literal": "s_paeon.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/army's_paeon.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 9,
+    "original": {
+      "candidate": "pad-bars/_thrust.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 661,
+      "literal": "_thrust.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/drg/heavens'_thrust.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 10,
+    "original": {
+      "candidate": "pad-bars/s_egress.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 664,
+      "literal": "s_egress.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/rpr/hell's_egress.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 11,
+    "original": {
+      "candidate": "pad-bars/s_ingress.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 665,
+      "literal": "s_ingress.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/rpr/hell's_ingress.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 12,
+    "original": {
+      "candidate": "pad-bars/s_Bite.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 697,
+      "literal": "s_Bite.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Hunter's_Bite.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 13,
+    "original": {
+      "candidate": "pad-bars/s_Coil.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 698,
+      "literal": "s_Coil.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Hunter's_Coil.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 14,
+    "original": {
+      "candidate": "pad-bars/s_Den.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 699,
+      "literal": "s_Den.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Hunter's_Den.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 15,
+    "original": {
+      "candidate": "pad-bars/s_Sting.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 701,
+      "literal": "s_Sting.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Hunter's_Sting.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 16,
+    "original": {
+      "candidate": "pad-bars/s_voice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 757,
+      "literal": "s_voice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/the_dragon's_voice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 17,
+    "original": {
+      "candidate": "pad-bars/s_scythe.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 794,
+      "literal": "s_scythe.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/rpr/lemure's_scythe.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 18,
+    "original": {
+      "candidate": "pad-bars/s_slice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 795,
+      "literal": "s_slice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/rpr/lemure's_slice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 19,
+    "original": {
+      "candidate": "pad-bars/s_ballad.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 853,
+      "literal": "s_ballad.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/mage's_ballad.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 20,
+    "original": {
+      "candidate": "pad-bars/s_minne.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 921,
+      "literal": "s_minne.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/nature's_minne.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 21,
+    "original": {
+      "candidate": "pad-bars/s_Ire.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1200,
+      "literal": "s_Ire.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Serpent's_Ire.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 22,
+    "original": {
+      "candidate": "pad-bars/s_Tail.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1201,
+      "literal": "s_Tail.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Serpent's_Tail.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 23,
+    "original": {
+      "candidate": "pad-bars/s_Bite.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1352,
+      "literal": "s_Bite.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Swiftskin's_Bite.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 24,
+    "original": {
+      "candidate": "pad-bars/s_Coil.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1353,
+      "literal": "s_Coil.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Swiftskin's_Coil.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 25,
+    "original": {
+      "candidate": "pad-bars/s_Den.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1354,
+      "literal": "s_Den.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Swiftskin's_Den.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 26,
+    "original": {
+      "candidate": "pad-bars/s_Sting.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1355,
+      "literal": "s_Sting.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Swiftskin's_Sting.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 27,
+    "original": {
+      "candidate": "pad-bars/s_voice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1392,
+      "literal": "s_voice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/the_dragon's_voice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 28,
+    "original": {
+      "candidate": "pad-bars/s_voice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1397,
+      "literal": "s_voice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/the_ram's_voice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 29,
+    "original": {
+      "candidate": "pad-bars/s_minuet.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1402,
+      "literal": "s_minuet.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/the_wanderer's_minuet.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 30,
+    "original": {
+      "candidate": "pad-bars/s_paean.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1403,
+      "literal": "s_paean.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/the_warden's_paean.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 31,
+    "original": {
+      "candidate": "pad-bars/s_tour.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1527,
+      "literal": "s_tour.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/white_knight's_tour.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 32,
+    "original": {
+      "candidate": "pad-bars/s_paeon.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1647,
+      "literal": "s_paeon.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/army's_paeon.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 33,
+    "original": {
+      "candidate": "pad-bars/s_voice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1745,
+      "literal": "s_voice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/the_ram's_voice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 34,
+    "original": {
+      "candidate": "pad-bars/s_voice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1792,
+      "literal": "s_voice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/the_ram's_voice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 35,
+    "original": {
+      "candidate": "pad-bars/s_voice.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1797,
+      "literal": "s_voice.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/the_dragon's_voice.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 36,
+    "original": {
+      "candidate": "pad-bars/s_length.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1834,
+      "literal": "s_length.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/pld/arm's_length.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 37,
+    "original": {
+      "candidate": "pad-bars/_thrust.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1854,
+      "literal": "_thrust.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/drg/heavens'_thrust.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 38,
+    "original": {
+      "candidate": "pad-bars/s_paeon.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1903,
+      "literal": "s_paeon.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/army's_paeon.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 39,
+    "original": {
+      "candidate": "pad-bars/s_paeon.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1945,
+      "literal": "s_paeon.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/army's_paeon.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 40,
+    "original": {
+      "candidate": "pad-bars/s_minuet.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1990,
+      "literal": "s_minuet.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/the_wanderer's_minuet.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 41,
+    "original": {
+      "candidate": "pad-bars/s_paeon.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 1998,
+      "literal": "s_paeon.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/army's_paeon.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 42,
+    "original": {
+      "candidate": "pad-bars/s_minne.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2124,
+      "literal": "s_minne.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/nature's_minne.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 43,
+    "original": {
+      "candidate": "pad-bars/s_ballad.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2169,
+      "literal": "s_ballad.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/mage's_ballad.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 44,
+    "original": {
+      "candidate": "pad-bars/s_snack.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2174,
+      "literal": "s_snack.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/angel's_snack.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 45,
+    "original": {
+      "candidate": "pad-bars/s_Sting.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2248,
+      "literal": "s_Sting.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Hunter's_Sting.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 46,
+    "original": {
+      "candidate": "pad-bars/s_Sting.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2249,
+      "literal": "s_Sting.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Swiftskin's_Sting.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 47,
+    "original": {
+      "candidate": "pad-bars/s_Den.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2256,
+      "literal": "s_Den.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/vpr/Hunter's_Den.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 48,
+    "original": {
+      "candidate": "pad-bars/s_tour.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2281,
+      "literal": "s_tour.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/white_knight's_tour.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 49,
+    "original": {
+      "candidate": "pad-bars/s_path.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2419,
+      "literal": "s_path.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/war/storm's_path.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 50,
+    "original": {
+      "candidate": "pad-bars/s_ingress.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2427,
+      "literal": "s_ingress.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/rpr/hell's_ingress.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 51,
+    "original": {
+      "candidate": "pad-bars/s_egress.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2429,
+      "literal": "s_egress.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/rpr/hell's_egress.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 52,
+    "original": {
+      "candidate": "pad-bars/s_tour.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2434,
+      "literal": "s_tour.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/blu/black_knight's_tour.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 53,
+    "original": {
+      "candidate": "pad-bars/s_minuet.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2475,
+      "literal": "s_minuet.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/brd/the_wanderer's_minuet.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 54,
+    "original": {
+      "candidate": "pad-bars/s_eye.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2528,
+      "literal": "s_eye.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/war/storm's_eye.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 55,
+    "original": {
+      "candidate": "pad-bars/s_eye.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2647,
+      "literal": "s_eye.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/war/storm's_eye.png"
+  },
+  {
+    "disposition": "SCANNER_FRAGMENT_RESOLVED",
+    "group": "PAD_ICON_FRAGMENT",
+    "occurrence": 56,
+    "original": {
+      "candidate": "pad-bars/s_path.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 2648,
+      "literal": "s_path.png",
+      "path": "pad-bars/src/icon_map.lua"
+    },
+    "path_state": "EXACT",
+    "recovered_path": "pad-bars/img/actions/ffxiv/war/storm's_path.png"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 57,
+    "original": {
+      "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "player-bars-xiv/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 58,
+    "original": {
+      "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "player-bars-xiv/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "disposition": "DYNAMIC_FAMILY_COMPLETE",
+    "group": "PLAYER_FILL_TEMPLATE",
+    "occurrence": 59,
+    "original": {
+      "candidate": "player-bars-xiv/img/m5_fills/%s_%s_%03d.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 194,
+      "literal": "img/m5_fills/%s_%s_%03d.png",
+      "path": "player-bars-xiv/init.lua"
+    },
+    "template_present": true
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 60,
+    "original": {
+      "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "player-bars-xiv/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 61,
+    "original": {
+      "candidate": "player-bars-xiv/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "player-bars-xiv/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 62,
+    "original": {
+      "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-aggro/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 63,
+    "original": {
+      "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-aggro/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 64,
+    "original": {
+      "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-aggro/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 65,
+    "original": {
+      "candidate": "xiv-aggro/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-aggro/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 66,
+    "original": {
+      "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-cast-bar/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 67,
+    "original": {
+      "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-cast-bar/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 68,
+    "original": {
+      "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-cast-bar/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 69,
+    "original": {
+      "candidate": "xiv-cast-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-cast-bar/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      143,
+      144
+    ],
+    "occurrence": 70,
+    "original": {
+      "candidate": "xiv-enemy-info/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 143,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-enemy-info/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      143,
+      144
+    ],
+    "occurrence": 71,
+    "original": {
+      "candidate": "xiv-enemy-info/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 144,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-enemy-info/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 72,
+    "original": {
+      "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 198,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-exp-bar/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 73,
+    "original": {
+      "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 199,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-exp-bar/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 74,
+    "original": {
+      "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 198,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-exp-bar/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 75,
+    "original": {
+      "candidate": "xiv-exp-bar/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 199,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-exp-bar/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 76,
+    "original": {
+      "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-notify/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 77,
+    "original": {
+      "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-notify/_m18_01.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 78,
+    "original": {
+      "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 206,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-notify/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      206,
+      207
+    ],
+    "occurrence": 79,
+    "original": {
+      "candidate": "xiv-notify/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 207,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-notify/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 80,
+    "original": {
+      "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 198,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-parser/_m18_02.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 81,
+    "original": {
+      "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 199,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-parser/_m18_02.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 82,
+    "original": {
+      "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 198,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-parser/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 83,
+    "original": {
+      "candidate": "xiv-parser/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 199,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-parser/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 84,
+    "original": {
+      "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 198,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-skillchain/_m18_05.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 85,
+    "original": {
+      "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 199,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-skillchain/_m18_05.lua::src.xiv"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 86,
+    "original": {
+      "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 198,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-skillchain/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  },
+  {
+    "behavior": {
+      "conditional_image_candidate": true,
+      "existence_guard_candidate": true,
+      "matching_pattern": true,
+      "native_fallback_candidate": true,
+      "status_renderer_candidate": true
+    },
+    "disposition": "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK",
+    "group": "STATUS_BACKGROUND",
+    "matching_literal_lines": [
+      198,
+      199
+    ],
+    "occurrence": 87,
+    "original": {
+      "candidate": "xiv-skillchain/img/debuff_icons/icon_bg.png",
+      "classification": "UNRESOLVED_VERIFY",
+      "line": 199,
+      "literal": "img/debuff_icons/icon_bg.png",
+      "path": "xiv-skillchain/src/xiv.lua"
+    },
+    "path_state": "MISSING"
+  }
+]

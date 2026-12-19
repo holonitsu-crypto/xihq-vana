@@ -1,0 +1,1237 @@
+{
+  "consumers": [
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 161,
+      "path": "focus-target-xiv/init.lua",
+      "requested_provider": "target-bar-xiv",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "focus-target-xiv/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "focus-target-xiv/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 125,
+      "path": "player-bars-xiv/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 144,
+      "path": "player-bars-xiv/init.lua",
+      "requested_provider": "xiv-cast-bar",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "player-bars-xiv/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "player-bars-xiv/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 91,
+      "path": "suggestions/facts.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "PHYSICAL_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 16,
+      "path": "suggestions/init.lua",
+      "requested_provider": "skillchain",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "rules",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 35,
+      "path": "target-bar-xiv/_m18_10.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 37,
+      "path": "target-bar-xiv/_m18_10.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 104,
+      "path": "target-bar-xiv/_m18_11.lua::src.combat",
+      "requested_provider": "timers",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "effects_on",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 101,
+      "path": "target-bar-xiv/init.lua",
+      "requested_provider": "xiv-enemy-info",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "icon_units",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 112,
+      "path": "target-bar-xiv/init.lua",
+      "requested_provider": "xiv-enemy-info",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "row_extent",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 258,
+      "path": "target-bar-xiv/init.lua",
+      "requested_provider": "xiv-enemy-info",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "bag_extent",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 114,
+      "path": "target-bar-xiv/src/combat.lua",
+      "requested_provider": "timers",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "effects_on",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 35,
+      "path": "target-bar-xiv/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 37,
+      "path": "target-bar-xiv/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-aggro/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-aggro/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 142,
+      "path": "xiv-aggro/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 162,
+      "path": "xiv-aggro/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-aggro/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-aggro/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-cast-bar/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-cast-bar/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 88,
+      "path": "xiv-config/init.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": "xiv_config",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 109,
+      "path": "xiv-config/init.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 134,
+      "path": "xiv-config/init.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 212,
+      "path": "xiv-config/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 354,
+      "path": "xiv-enemy-info/init.lua",
+      "requested_provider": "target-bar-xiv",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 549,
+      "path": "xiv-enemy-info/init.lua",
+      "requested_provider": "target-bar-xiv",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 25,
+      "path": "xiv-enemy-info/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "PHYSICAL_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 27,
+      "path": "xiv-enemy-info/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "PHYSICAL_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 172,
+      "path": "xiv-exp-bar/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 197,
+      "path": "xiv-exp-bar/init.lua",
+      "requested_provider": "player-bars-xiv",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-exp-bar/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-exp-bar/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-notify/_m18_01.lua::src.requests",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": "busy",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 37,
+      "path": "xiv-notify/_m18_01.lua::src.requests",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-notify/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-notify/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-notify/src/requests.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": "busy",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 37,
+      "path": "xiv-notify/src/requests.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-notify/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-notify/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-parser/_m18_02.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-parser/_m18_02.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 255,
+      "path": "xiv-parser/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-parser/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-parser/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 35,
+      "path": "xiv-party-list/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 37,
+      "path": "xiv-party-list/_m18_01.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 206,
+      "path": "xiv-party-list/init.lua",
+      "requested_provider": "target-bar-xiv",
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 438,
+      "path": "xiv-party-list/init.lua",
+      "requested_provider": "target-bar-xiv",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "effects",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 545,
+      "path": "xiv-party-list/init.lua",
+      "requested_provider": "target-bar-xiv",
+      "resolution": "STATIC_SERVICE_CANDIDATE",
+      "service": "cast",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 35,
+      "path": "xiv-party-list/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 37,
+      "path": "xiv-party-list/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE",
+      "wrapper": "pcall"
+    },
+    {
+      "category": "consumer",
+      "line": 230,
+      "path": "xiv-skillchain/init.lua",
+      "requested_provider": "pad-bars-expanded",
+      "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+      "service": "editing",
+      "source_class": "MANIFEST_ENTRY",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 34,
+      "path": "xiv-skillchain/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "X.call"
+    },
+    {
+      "category": "consumer",
+      "line": 36,
+      "path": "xiv-skillchain/src/xiv.lua",
+      "requested_provider": null,
+      "resolution": "DYNAMIC_OR_UNKNOWN",
+      "service": null,
+      "source_class": "SHADOWED_LOOSE_CANDIDATE",
+      "wrapper": "pcall"
+    }
+  ],
+  "providers": [
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+      "repository_owner": "focus-target-xiv",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "focus-target-xiv/init.lua",
+      "repository_owner": "focus-target-xiv",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 94,
+      "path": "focus-target-xiv/init.lua",
+      "repository_owner": "focus-target-xiv",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "focus-target-xiv/src/hud_config.lua",
+      "repository_owner": "focus-target-xiv",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "hotbars-xiv/init.lua",
+      "repository_owner": "hotbars-xiv",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+      "repository_owner": "player-bars-xiv",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "player-bars-xiv/init.lua",
+      "repository_owner": "player-bars-xiv",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 134,
+      "path": "player-bars-xiv/init.lua",
+      "repository_owner": "player-bars-xiv",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 135,
+      "path": "player-bars-xiv/init.lua",
+      "repository_owner": "player-bars-xiv",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "player-bars-xiv/src/hud_config.lua",
+      "repository_owner": "player-bars-xiv",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+      "repository_owner": "target-bar-xiv",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "target-bar-xiv/init.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 166,
+      "path": "target-bar-xiv/init.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 167,
+      "path": "target-bar-xiv/init.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "cast",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 168,
+      "path": "target-bar-xiv/init.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "casts_for",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 169,
+      "path": "target-bar-xiv/init.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "effects",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 170,
+      "path": "target-bar-xiv/init.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "target-bar-xiv/src/hud_config.lua",
+      "repository_owner": "target-bar-xiv",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "timers/init.lua",
+      "repository_owner": "timers",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 170,
+      "path": "timers/init.lua",
+      "repository_owner": "timers",
+      "service": "add",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 171,
+      "path": "timers/init.lua",
+      "repository_owner": "timers",
+      "service": "remove",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 172,
+      "path": "timers/init.lua",
+      "repository_owner": "timers",
+      "service": "clear",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 174,
+      "path": "timers/init.lua",
+      "repository_owner": "timers",
+      "service": "effects_on",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+      "repository_owner": "xiv-aggro",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-aggro/init.lua",
+      "repository_owner": "xiv-aggro",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 177,
+      "path": "xiv-aggro/init.lua",
+      "repository_owner": "xiv-aggro",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 178,
+      "path": "xiv-aggro/init.lua",
+      "repository_owner": "xiv-aggro",
+      "service": "rows",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-aggro/src/hud_config.lua",
+      "repository_owner": "xiv-aggro",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+      "repository_owner": "xiv-cast-bar",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-cast-bar/init.lua",
+      "repository_owner": "xiv-cast-bar",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 91,
+      "path": "xiv-cast-bar/init.lua",
+      "repository_owner": "xiv-cast-bar",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 107,
+      "path": "xiv-cast-bar/init.lua",
+      "repository_owner": "xiv-cast-bar",
+      "service": "layout",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-cast-bar/src/hud_config.lua",
+      "repository_owner": "xiv-cast-bar",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-config/init.lua",
+      "repository_owner": "xiv-config",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 314,
+      "path": "xiv-config/init.lua",
+      "repository_owner": "xiv-config",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 116,
+      "path": "xiv-config/src/hud_config.lua",
+      "repository_owner": "xiv-config",
+      "service": "xiv_config",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 38,
+      "path": "xiv-enemy-info/init.lua",
+      "repository_owner": "xiv-enemy-info",
+      "service": "icon_units",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 44,
+      "path": "xiv-enemy-info/init.lua",
+      "repository_owner": "xiv-enemy-info",
+      "service": "row_extent",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 45,
+      "path": "xiv-enemy-info/init.lua",
+      "repository_owner": "xiv-enemy-info",
+      "service": "bag_extent",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+      "repository_owner": "xiv-exp-bar",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-exp-bar/init.lua",
+      "repository_owner": "xiv-exp-bar",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 189,
+      "path": "xiv-exp-bar/init.lua",
+      "repository_owner": "xiv-exp-bar",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 190,
+      "path": "xiv-exp-bar/init.lua",
+      "repository_owner": "xiv-exp-bar",
+      "service": "points",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-exp-bar/src/hud_config.lua",
+      "repository_owner": "xiv-exp-bar",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-notify/_m18_00.lua::src.hud_config",
+      "repository_owner": "xiv-notify",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-notify/init.lua",
+      "repository_owner": "xiv-notify",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 214,
+      "path": "xiv-notify/init.lua",
+      "repository_owner": "xiv-notify",
+      "service": "status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 215,
+      "path": "xiv-notify/init.lua",
+      "repository_owner": "xiv-notify",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-notify/src/hud_config.lua",
+      "repository_owner": "xiv-notify",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-parser/_m18_00.lua::src.hud_config",
+      "repository_owner": "xiv-parser",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-parser/init.lua",
+      "repository_owner": "xiv-parser",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 297,
+      "path": "xiv-parser/init.lua",
+      "repository_owner": "xiv-parser",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 298,
+      "path": "xiv-parser/init.lua",
+      "repository_owner": "xiv-parser",
+      "service": "summary",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-parser/src/hud_config.lua",
+      "repository_owner": "xiv-parser",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+      "repository_owner": "xiv-party-list",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-party-list/init.lua",
+      "repository_owner": "xiv-party-list",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 580,
+      "path": "xiv-party-list/init.lua",
+      "repository_owner": "xiv-party-list",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-party-list/src/hud_config.lua",
+      "repository_owner": "xiv-party-list",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+      "repository_owner": "xiv-skillchain",
+      "service": "xiv_config",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 4,
+      "path": "xiv-skillchain/init.lua",
+      "repository_owner": "xiv-skillchain",
+      "service": "startup_status",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 211,
+      "path": "xiv-skillchain/init.lua",
+      "repository_owner": "xiv-skillchain",
+      "service": "facts",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 212,
+      "path": "xiv-skillchain/init.lua",
+      "repository_owner": "xiv-skillchain",
+      "service": "rules",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 217,
+      "path": "xiv-skillchain/init.lua",
+      "repository_owner": "xiv-skillchain",
+      "service": "busy",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "provider",
+      "line": 117,
+      "path": "xiv-skillchain/src/hud_config.lua",
+      "repository_owner": "xiv-skillchain",
+      "service": "xiv_config",
+      "source_class": "SHADOWED_LOOSE_CANDIDATE"
+    },
+    {
+      "category": "provider",
+      "line": 165,
+      "path": "xiv-ui-skin/init.lua",
+      "repository_owner": "xiv-ui-skin",
+      "service": "status",
+      "source_class": "MANIFEST_ENTRY"
+    }
+  ],
+  "runtime_providers_confirmed": false
+}

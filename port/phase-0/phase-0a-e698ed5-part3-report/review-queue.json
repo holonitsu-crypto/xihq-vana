@@ -1,0 +1,594 @@
+[
+  {
+    "category": "SETTING_REVIEW",
+    "key": "last_x",
+    "package": "focus-target-xiv",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "last_y",
+    "package": "focus-target-xiv",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_x",
+    "package": "focus-target-xiv",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_y",
+    "package": "focus-target-xiv",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_y",
+    "package": "pad-bars",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "place_x",
+    "package": "target-bar-xiv",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "place_y",
+    "package": "target-bar-xiv",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_x",
+    "package": "xiv-buff-bar",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_y",
+    "package": "xiv-buff-bar",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_x",
+    "package": "xiv-cast-bar",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_y",
+    "package": "xiv-exp-bar",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_x",
+    "package": "xiv-parser",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_x",
+    "package": "xiv-party-list",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "SETTING_REVIEW",
+    "key": "offset_y",
+    "package": "xiv-party-list",
+    "reasons": [
+      "HOST_NUMERIC_CHOICE_LIMIT"
+    ]
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "focus-target-xiv/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "focus-target-xiv/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "focus-target-xiv/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "player-bars-xiv/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 125,
+    "path": "player-bars-xiv/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "player-bars-xiv/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "player-bars-xiv/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 91,
+    "path": "suggestions/facts.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 16,
+    "path": "suggestions/init.lua",
+    "provider": "skillchain",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "rules"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 35,
+    "path": "target-bar-xiv/_m18_10.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 37,
+    "path": "target-bar-xiv/_m18_10.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 35,
+    "path": "target-bar-xiv/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 37,
+    "path": "target-bar-xiv/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-aggro/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-aggro/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 142,
+    "path": "xiv-aggro/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 162,
+    "path": "xiv-aggro/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-aggro/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-aggro/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-cast-bar/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-cast-bar/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-cast-bar/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 88,
+    "path": "xiv-config/init.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": "xiv_config"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 109,
+    "path": "xiv-config/init.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 134,
+    "path": "xiv-config/init.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 212,
+    "path": "xiv-config/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 25,
+    "path": "xiv-enemy-info/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 27,
+    "path": "xiv-enemy-info/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-exp-bar/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 172,
+    "path": "xiv-exp-bar/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-exp-bar/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-exp-bar/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": "busy"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 37,
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-notify/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-notify/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-notify/src/requests.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": "busy"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 37,
+    "path": "xiv-notify/src/requests.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-notify/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-notify/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-parser/_m18_02.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-parser/_m18_02.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 255,
+    "path": "xiv-parser/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-parser/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-parser/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 35,
+    "path": "xiv-party-list/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 37,
+    "path": "xiv-party-list/_m18_01.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 206,
+    "path": "xiv-party-list/init.lua",
+    "provider": "target-bar-xiv",
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 35,
+    "path": "xiv-party-list/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 37,
+    "path": "xiv-party-list/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-skillchain/_m18_05.lua::src.xiv",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 230,
+    "path": "xiv-skillchain/init.lua",
+    "provider": "pad-bars-expanded",
+    "resolution": "NO_EXACT_STATIC_MATCH_VERIFY",
+    "service": "editing"
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 34,
+    "path": "xiv-skillchain/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "PROVIDER_REVIEW",
+    "line": 36,
+    "path": "xiv-skillchain/src/xiv.lua",
+    "provider": null,
+    "resolution": "DYNAMIC_OR_UNKNOWN",
+    "service": null
+  },
+  {
+    "category": "ANDROID_INSTALLER_REVIEW",
+    "status": "SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED"
+  },
+  {
+    "category": "MANUAL_EFFECTIVE_SOURCE_REVIEW",
+    "status": "REQUIRED"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "android_tested": false,
+  "archive_created": false,
+  "asset_dispositions": {
+    "DYNAMIC_FAMILY_COMPLETE": 1,
+    "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK": 34,
+    "SCANNER_FRAGMENT_RESOLVED": 52
+  },
+  "asset_groups": {
+    "PAD_ICON_FRAGMENT": 52,
+    "PLAYER_FILL_TEMPLATE": 1,
+    "STATUS_BACKGROUND": 34
+  },
+  "asset_occurrences": 87,
+  "asset_verify_count": 0,
+  "bundle_containers": 49,
+  "bundles_regenerated": false,
+  "consumer_candidates": 71,
+  "declared_collisions": {
+    "buffs": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ]
+  },
+  "declared_command_names": 41,
+  "dynamic_player_art_complete": true,
+  "effective_runtime_execution_confirmed": false,
+  "embedded_candidates": 125,
+  "errors": [],
+  "installer_status": "SOURCE_LOCATIONS_FOUND_REVIEW_REQUIRED",
+  "lua_executed": false,
+  "manifest_count": 24,
+  "mechanical_collection_passed": true,
+  "migration_written": false,
+  "numeric_limit_candidates": 14,
+  "part": "3A",
+  "phase": "0A",
+  "phase_0b_started": false,
+  "physical_lua": 230,
+  "provider_candidates": 65,
+  "review_queue_count": 75,
+  "schema_version": 1,
+  "semantic_audit_complete": false,
+  "settings_count": 158,
+  "source_candidate_counts": {
+    "action_candidate": 36,
+    "command_registration": 19,
+    "consumer": 71,
+    "deferred_work": 25,
+    "dynamic_import": 52,
+    "event_registration": 127,
+    "frame_callback": 15,
+    "gamepad_filter": 3,
+    "gamepad_snapshot": 4,
+    "hud_grip_candidate": 32,
+    "literal_import": 303,
+    "native_call": 41,
+    "pointer_event_candidate": 62,
+    "pointer_registration": 32,
+    "provider": 65,
+    "recurring_timer": 47,
+    "settings_access": 240,
+    "skin_call": 3,
+    "storage_access": 432,
+    "storage_save": 17,
+    "synthetic_key": 1,
+    "window_handler": 30,
+    "window_registration": 34
+  },
+  "source_class_counts": {
+    "BUNDLE_CONTAINER": 49,
+    "EMBEDDED_INSTALLED_CANDIDATE": 2,
+    "EMBEDDED_STARTUP_CANDIDATE": 123,
+    "MANIFEST_ENTRY": 24,
+    "PHYSICAL_CANDIDATE": 32,
+    "SHADOWED_LOOSE_CANDIDATE": 125
+  },
+  "source_diffs_emitted": false,
+  "vana_revision": "de46e1bda5281aa517f2bc3fcc7e24f96da3c668",
+  "xiv_revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd"
+}

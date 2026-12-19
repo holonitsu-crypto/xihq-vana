@@ -1,0 +1,5048 @@
+[
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_focus",
+    "line": 100,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_last",
+    "line": 101,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 141,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "width",
+    "line": 163,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "last_x",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "last_y",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_focus",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_last",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 169,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "width",
+    "line": 172,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "last_x",
+    "line": 191,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 191,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "last_y",
+    "line": 192,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 192,
+    "operation": "settings.get",
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 287,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 287,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 287,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 294,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 294,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 295,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 295,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 297,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 298,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 304,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 304,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 304,
+    "path": "hotbars-xiv/_m18_01.lua::src.data",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 51,
+    "path": "hotbars-xiv/_m18_03.lua::src.keys",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.keys",
+    "line": 97,
+    "path": "hotbars-xiv/_m18_03.lua::src.keys",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 67,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 114,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_palette",
+    "line": 79,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_palette",
+    "line": 79,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_palette",
+    "line": 110,
+    "path": "hotbars-xiv/_m18_03.lua::src.palette",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 75,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "slots",
+    "line": 76,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 77,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "gap",
+    "line": 78,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_keys",
+    "line": 79,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 85,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 247,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "visible",
+    "line": 247,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 450,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 454,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 533,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "visible",
+    "line": 533,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 574,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "visible",
+    "line": 574,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 610,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_shown",
+    "line": 86,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_shown",
+    "line": 453,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 232,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 657,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "slots",
+    "line": 658,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/_m18_05.lua::src.manager",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 124,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "hide_stock",
+    "line": 124,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 75,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "slots",
+    "line": 76,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 77,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "gap",
+    "line": 78,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_keys",
+    "line": 79,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 85,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 247,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "visible",
+    "line": 247,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 450,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 454,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 533,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "visible",
+    "line": 533,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 574,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "visible",
+    "line": 574,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 610,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_shown",
+    "line": 86,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_shown",
+    "line": 453,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 287,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 287,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 287,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 294,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 294,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 295,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 295,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 297,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 298,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 304,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 304,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_last",
+    "line": 304,
+    "path": "hotbars-xiv/src/data.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 51,
+    "path": "hotbars-xiv/src/keys.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.keys",
+    "line": 97,
+    "path": "hotbars-xiv/src/keys.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 232,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "bars",
+    "line": 657,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "slots",
+    "line": 658,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/manager.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 67,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 114,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 165,
+    "operation": "settings.get",
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_palette",
+    "line": 79,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_palette",
+    "line": 79,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character.hbx_palette",
+    "line": 110,
+    "path": "hotbars-xiv/src/palette.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": null,
+    "line": 106,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 134,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 155,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 185,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "name_shadow",
+    "line": 195,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 213,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "bottom_anchor",
+    "line": 215,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 255,
+    "operation": "settings.get",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 713,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 66,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 109,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 18,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 23,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 150,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 150,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 150,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 151,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 182,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 182,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 182,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.bars",
+    "line": 183,
+    "path": "pad-bars/src/profile_ui.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 192,
+    "operation": "settings.get",
+    "path": "pending-actions-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 137,
+    "operation": "settings.get",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 141,
+    "operation": "settings.get",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "compact",
+    "line": 143,
+    "operation": "settings.get",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "avoid_cast",
+    "line": 144,
+    "operation": "settings.get",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 147,
+    "operation": "settings.get",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 147,
+    "operation": "settings.get",
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 59,
+    "operation": "settings.get",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 60,
+    "operation": "settings.get",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 96,
+    "operation": "settings.get",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 98,
+    "operation": "settings.get",
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 127,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "place_x",
+    "line": 129,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "place_y",
+    "line": 129,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "width",
+    "line": 131,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "status_count",
+    "line": 133,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 163,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 203,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 206,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 207,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 225,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "status_count",
+    "line": 247,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 298,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 389,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 394,
+    "operation": "settings.get",
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.place",
+    "line": 90,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 142,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 142,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 201,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 203,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 205,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 205,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 206,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 207,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 207,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.place",
+    "line": 293,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.place",
+    "line": 295,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 296,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": null,
+    "line": 30,
+    "operation": "settings.get",
+    "path": "target-cycle-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": null,
+    "line": 115,
+    "operation": "settings.get",
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 119,
+    "operation": "settings.get",
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 130,
+    "operation": "settings.get",
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": null,
+    "line": 132,
+    "operation": "settings.get",
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "range",
+    "line": 119,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 141,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 180,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "max_rows",
+    "line": 183,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 185,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 187,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 187,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 197,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 199,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 227,
+    "operation": "settings.get",
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 7,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 38,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 57,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "size",
+    "line": 58,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "columns",
+    "line": 59,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "gap",
+    "line": 60,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "timers",
+    "line": 61,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "blink",
+    "line": 62,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "cancel_click",
+    "line": 63,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 67,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 67,
+    "operation": "settings.get",
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 70,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 70,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xbb",
+    "line": 70,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage",
+    "line": 87,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 87,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xbb",
+    "line": 88,
+    "path": "xiv-buff-bar/src/bar.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "swing_text",
+    "line": 161,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 168,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "width",
+    "line": 169,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "cast",
+    "line": 171,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "swing",
+    "line": 171,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "ranged",
+    "line": 171,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "swing_text",
+    "line": 172,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 173,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 173,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "cast",
+    "line": 245,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "swing",
+    "line": 245,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "ranged",
+    "line": 245,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 260,
+    "operation": "settings.get",
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 263,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 262,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 262,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 263,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 263,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 263,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 266,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.layouts",
+    "line": 266,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 66,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 72,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 95,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 95,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 96,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 96,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 99,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 102,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 109,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 112,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 112,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 39,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_weak",
+    "line": 39,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "weak_size",
+    "line": 42,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 341,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_weak",
+    "line": 373,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "weak_size",
+    "line": 373,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "weak_offset",
+    "line": 377,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "show_weak",
+    "line": 402,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "weak_size",
+    "line": 433,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "weak_offset",
+    "line": 442,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 572,
+    "operation": "settings.get",
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "attach_vitals",
+    "line": 94,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "mode",
+    "line": 124,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 192,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 195,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "attach_vitals",
+    "line": 196,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "stats_text",
+    "line": 198,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 200,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 201,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "dark_thin",
+    "line": 201,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "attach_below",
+    "line": 208,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 216,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 217,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "attach_below",
+    "line": 221,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "dark_thin",
+    "line": 243,
+    "operation": "settings.get",
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 13,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": null,
+    "line": 14,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "chat_button",
+    "line": 51,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "chat_key",
+    "line": 54,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "chat_anywhere",
+    "line": 83,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "chat_lines",
+    "line": 184,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "chat_lines2",
+    "line": 185,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "chat_key",
+    "line": 212,
+    "operation": "settings.get",
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 134,
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account",
+    "line": 189,
+    "path": "xiv-hud-toggles/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_x",
+    "line": 78,
+    "operation": "settings.get",
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_y",
+    "line": 78,
+    "operation": "settings.get",
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_x",
+    "line": 82,
+    "operation": "settings.get",
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_y",
+    "line": 83,
+    "operation": "settings.get",
+    "path": "xiv-notify/_m18_01.lua::src.requests",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 110,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 117,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 122,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 127,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "party_notices",
+    "line": 140,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 147,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 169,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "seconds",
+    "line": 170,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 173,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "invite_reminders",
+    "line": 175,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 186,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 187,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "invite_reminders",
+    "line": 202,
+    "operation": "settings.get",
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_x",
+    "line": 78,
+    "operation": "settings.get",
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_y",
+    "line": 78,
+    "operation": "settings.get",
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_x",
+    "line": 82,
+    "operation": "settings.get",
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "request_offset_y",
+    "line": 83,
+    "operation": "settings.get",
+    "path": "xiv-notify/src/requests.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "self_only",
+    "line": 105,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "target_only",
+    "line": 105,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "idle",
+    "line": 108,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "autoreset",
+    "line": 108,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "combine_pets",
+    "line": 109,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "separate_sc",
+    "line": 109,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "separate_mb",
+    "line": 110,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "healing",
+    "line": 110,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "hps",
+    "line": 112,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "history",
+    "line": 112,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "idle",
+    "line": 118,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "history",
+    "line": 207,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 249,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 303,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "max_rows",
+    "line": 305,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 306,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 309,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 309,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 317,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 318,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "idle",
+    "line": 339,
+    "operation": "settings.get",
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 147,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 147,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 236,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 236,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 247,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 247,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.roles",
+    "line": 248,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 290,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "hide_cutscene",
+    "line": 291,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "hide_solo",
+    "line": 294,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "pets",
+    "line": 321,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "pets",
+    "line": 362,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "filter_whitelist",
+    "line": 442,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 572,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 575,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_save",
+    "line": 576,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 583,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "pets",
+    "line": 594,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "range",
+    "line": 675,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "range_numbers",
+    "line": 676,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "range",
+    "line": 678,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "range_numbers",
+    "line": 679,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 831,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "buff_count",
+    "line": 833,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 834,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 834,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "single_alliance",
+    "line": 835,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "align_bottom",
+    "line": 835,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 839,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 840,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "single_alliance",
+    "line": 843,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "align_bottom",
+    "line": 847,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "pets",
+    "line": 940,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "pets",
+    "line": 962,
+    "operation": "settings.get",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 441,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 444,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 450,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 570,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 572,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 574,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 574,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 575,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_hidden",
+    "line": 576,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.status_order",
+    "line": 576,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "early",
+    "line": 123,
+    "operation": "settings.get",
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "window",
+    "line": 254,
+    "operation": "settings.get",
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "icon_size",
+    "line": 260,
+    "operation": "settings.get",
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "icon_size",
+    "line": 280,
+    "operation": "settings.get",
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "range",
+    "line": 129,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 239,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "scale",
+    "line": 241,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 253,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 254,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_x",
+    "line": 261,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "offset_y",
+    "line": 262,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 280,
+    "operation": "settings.get",
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 25,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 67,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 73,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 96,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 97,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1.version",
+    "line": 97,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 100,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 101,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 103,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 110,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 113,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.account.xiv_ui_v1",
+    "line": 114,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 30,
+    "path": "xiv-spell-groups/prune.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 8,
+    "path": "xiv-spell-groups/prune.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_save",
+    "line": 30,
+    "path": "xiv-spell-groups/sort.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "storage_access",
+    "expression": "storage.character",
+    "line": 9,
+    "path": "xiv-spell-groups/sort.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "no_target",
+    "line": 125,
+    "operation": "settings.get",
+    "path": "xiv-spell-groups/window.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 8,
+    "operation": "settings.get",
+    "path": "xiv-status-art/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "fit",
+    "line": 12,
+    "operation": "settings.get",
+    "path": "xiv-status-art/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 80,
+    "operation": "settings.get",
+    "path": "xiv-ui-skin/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "settings_access",
+    "key": "on",
+    "line": 161,
+    "operation": "settings.get",
+    "path": "xiv-ui-skin/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  }
+]

@@ -1,0 +1,643 @@
+[
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 136,
+    "path": "focus-target-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "focus-target-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 39,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/_m18_02.lua::src.actions",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 45,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/_m18_02.lua::src.actions",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 59,
+    "operation": "sleep",
+    "path": "hotbars-xiv/_m18_02.lua::src.runner",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 63,
+    "operation": "sleep",
+    "path": "hotbars-xiv/_m18_02.lua::src.runner",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 443,
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 479,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 505,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/_m18_04.lua::src.bar",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 134,
+    "operation": "sleep",
+    "path": "hotbars-xiv/_m18_06.lua::src.stock",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 1.0,
+    "line": 163,
+    "nominal_hz": 1.0,
+    "path": "hotbars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.05,
+    "line": 165,
+    "nominal_hz": 20.0,
+    "path": "hotbars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "deferred_work",
+    "line": 39,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/src/actions.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 45,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/src/actions.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 443,
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 479,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 505,
+    "operation": "timer.after",
+    "path": "hotbars-xiv/src/bar.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 59,
+    "operation": "sleep",
+    "path": "hotbars-xiv/src/runner.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 63,
+    "operation": "sleep",
+    "path": "hotbars-xiv/src/runner.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 134,
+    "operation": "sleep",
+    "path": "hotbars-xiv/src/stock.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 145,
+    "operation": "timer.after",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 372,
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "deferred_work",
+    "line": 743,
+    "operation": "sleep",
+    "path": "pad-bars/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "deferred_work",
+    "line": 167,
+    "operation": "timer.after",
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 184,
+    "operation": "timer.after",
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 499,
+    "path": "pad-bars/src/icon_picker.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 65,
+    "operation": "sleep",
+    "path": "pad-bars/src/runner.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 76,
+    "operation": "sleep",
+    "path": "pad-bars/src/runner.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 82,
+    "operation": "sleep",
+    "path": "pad-bars/src/runner.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 191,
+    "path": "pending-actions-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 208,
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 208,
+    "nominal_hz": 4.0,
+    "path": "player-bars-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "player-bars-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.01,
+    "line": 88,
+    "nominal_hz": 100.0,
+    "path": "suggestions/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 114,
+    "nominal_hz": 4.0,
+    "path": "target-bar-xiv/_m18_11.lua::src.combat",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 1.0,
+    "line": 123,
+    "nominal_hz": 1.0,
+    "path": "target-bar-xiv/_m18_11.lua::src.combat",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 377,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 378,
+    "nominal_hz": 4.0,
+    "path": "target-bar-xiv/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 124,
+    "nominal_hz": 4.0,
+    "path": "target-bar-xiv/src/combat.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 1.0,
+    "line": 133,
+    "nominal_hz": 1.0,
+    "path": "target-bar-xiv/src/combat.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "target-bar-xiv/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 153,
+    "nominal_hz": 4.0,
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.05,
+    "line": 158,
+    "nominal_hz": 20.0,
+    "path": "timers/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.1,
+    "line": 229,
+    "nominal_hz": 10.0,
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 237,
+    "path": "xiv-aggro/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-aggro/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.5,
+    "line": 15,
+    "nominal_hz": 2.0,
+    "path": "xiv-buff-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "frame_callback",
+    "line": 266,
+    "path": "xiv-cast-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-cast-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 315,
+    "nominal_hz": 4.0,
+    "path": "xiv-config/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 122,
+    "nominal_hz": 4.0,
+    "path": "xiv-config/src/hud_config.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 541,
+    "nominal_hz": 4.0,
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.033,
+    "line": 547,
+    "nominal_hz": 30.30303,
+    "path": "xiv-enemy-info/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 1.0,
+    "line": 265,
+    "nominal_hz": 1.0,
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 277,
+    "path": "xiv-exp-bar/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-exp-bar/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-notify/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 146,
+    "nominal_hz": 4.0,
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 204,
+    "path": "xiv-notify/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-notify/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-parser/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 339,
+    "nominal_hz": 4.0,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 340,
+    "path": "xiv-parser/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-parser/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 112,
+    "operation": "timer.after",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "deferred_work",
+    "line": 345,
+    "operation": "sleep",
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.5,
+    "line": 352,
+    "nominal_hz": 2.0,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.5,
+    "line": 359,
+    "nominal_hz": 2.0,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 1070,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 1071,
+    "nominal_hz": 4.0,
+    "path": "xiv-party-list/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-party-list/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.5,
+    "line": 304,
+    "nominal_hz": 2.0,
+    "path": "xiv-rdm-buffs/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+    "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 279,
+    "nominal_hz": 4.0,
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "frame_callback",
+    "line": 283,
+    "path": "xiv-skillchain/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 123,
+    "nominal_hz": 4.0,
+    "path": "xiv-skillchain/src/hud_config.lua",
+    "source_class": "SHADOWED_LOOSE_CANDIDATE"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": null,
+    "line": 212,
+    "nominal_hz": null,
+    "path": "xiv-spell-groups/window.lua",
+    "source_class": "PHYSICAL_CANDIDATE"
+  },
+  {
+    "category": "deferred_work",
+    "line": 118,
+    "operation": "timer.after",
+    "path": "xiv-ui-skin/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "deferred_work",
+    "line": 120,
+    "operation": "timer.after",
+    "path": "xiv-ui-skin/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  },
+  {
+    "category": "recurring_timer",
+    "interval_seconds": 0.25,
+    "line": 150,
+    "nominal_hz": 4.0,
+    "path": "xiv-ui-skin/init.lua",
+    "source_class": "MANIFEST_ENTRY"
+  }
+]
