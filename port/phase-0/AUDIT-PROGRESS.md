@@ -297,3 +297,33 @@ No source regeneration, installation changes, runtime implementation
 or Android testing occurred in this installment.
 
 Phase 0B has not started.
+
+## 2026-12-19 — Phase 0A Part 3B static review
+
+- Reviewed the executed Part 3 evidence at `phase-0a-e698ed5-part3-report/`.
+- Confirmed mechanical collection PASS with no errors.
+- Reconciled the 125 embedded-module candidates against recognized M18 loaders and loose-source SHA-256 records.
+- Preserved divergent embedded B01–B05 behavior; no bundles regenerated.
+- Classified all deferred-work candidates without promoting conditional modules to unconditional startup.
+- Confirmed all 87 unresolved asset occurrences have supported dispositions:
+  - 52 `SCANNER_FRAGMENT_RESOLVED`.
+  - 34 `GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK`.
+  - 1 `DYNAMIC_FAMILY_COMPLETE`.
+- Confirmed Player Bars dynamic family completeness: 600 fills and 4 tracks.
+- Reviewed manifest numeric-choice limitations and preserved source values without clamping.
+- Reviewed Pad Bars active-bar, snapshot, trigger-key and generated-slot preservation requirements.
+- Preserved provider aliases `pad-bars-expanded`, `skillchain`, `xiv_config` and `busy`.
+- Reconciled physical controller, keyboard, synthetic and pointer ownership rules without implementing a router.
+- Mapped native visibility and skin ownership for future implementation.
+- Classified frame and timer candidates without claiming runtime cost measurements.
+- Reviewed pinned Vana installer source behavior:
+  - Android Downloads discovery.
+  - ZIP/7z/RAR recognition.
+  - `mod.toml` and identity handling.
+  - hidden/traversal filtering.
+  - `.partial` staging.
+  - `.source` provenance.
+  - Lua replacement and rollback behavior.
+- Exact future archive-root acceptance remains runtime VERIFY.
+- Phase 0A remains open.
+- Phase 0B has not started.
