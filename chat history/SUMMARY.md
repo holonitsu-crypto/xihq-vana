@@ -1,12 +1,12 @@
 # XIHQ Vana — Response summary (archived responses)
 
 Last regenerated: 2026-12-19, from the archived response files themselves
-(001–009). This file is regenerated from the archived .md files each time a
+(001–010). This file is regenerated from the archived .md files each time a
 new response is archived — never by summarizing a previous summary.
 
 ## How to use this file (for the next AI session)
 
-- This summary is authoritative for archived responses 001–009. You do not
+- This summary is authoritative for archived responses 001–010. You do not
   need to read them in full.
 - The newest response(s) stay intact in `chat history/` — read those in full.
 - Archived originals live in `chat history/archive/`. Fetch one only when you
@@ -43,7 +43,7 @@ new response is archived — never by summarizing a previous summary.
 
 ## Status
 
-- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Phase 0A complete; Phase 0B probe1 built, device test next).
+- Step 0 Preparation ✅. Step 1 Phase 0A 🔄 in progress (Phase 0A complete; Phase 0B probe1 device-tested, identity-fix 0.1.1 retest next).
   Steps 2–5 (Phase 0B–0E) ⏳. Steps 6–12 (Phase 1–7) 🔒 not authorized.
 - Phase 0B has not started. No probe, runtime code, or Android validation yet.
 
@@ -71,8 +71,9 @@ new response is archived — never by summarizing a previous summary.
 - `archive/007-astra-response-2026-12-19-phase-0a-part-3b.md` — Part 3B static review/closure.
 - `archive/008-astra-response-2026-12-19-phase-0a-completion-review.md` — completion review A28-A44.
 - `archive/009-astra-response-2026-12-19-phase-0a-final-static-reconciliation.md` — Phase 0A static acceptance.
-- Newest intact response: `010-astra-response-2026-12-19-phase-0b-probe-design.md`
-  (Phase 0B passive probe1; built+offline validated; device test pending). Read it in full.
+- `archive/010-astra-response-2026-12-19-phase-0b-probe-design.md` — Phase 0B probe design.
+- Newest intact response: `011-astra-response-2026-12-19-phase-0b-identity-fix.md`
+  (identity fallback fix, 0.1.1-probe1 built, retest pending). Read it in full.
 
 ## Key decisions and specifications (from 001)
 

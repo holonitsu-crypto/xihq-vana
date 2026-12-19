@@ -4,7 +4,7 @@ set -euo pipefail
 ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/../.." && pwd)"
 PACKAGE="$ROOT/phase-0b/probe1"
 DIST="$ROOT/../dist"
-ARCHIVE="$DIST/xihq-vana-0.1.0-probe1.zip"
+ARCHIVE="$DIST/xihq-vana-0.1.1-probe1.zip"
 VALIDATOR="$ROOT/phase-0b/tests/validate_probe1.py"
 STAGING="$(mktemp -d)"
 

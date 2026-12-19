@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline structural validator for xihq-vana-0.1.0-probe1.
+"""Offline structural validator for xihq-vana-0.1.1-probe1.
 
 This validator intentionally does not execute Lua or contact Vana Client.
 It checks package safety invariants and expected file structure.
@@ -80,8 +80,8 @@ def check_files() -> None:
 def check_manifest() -> None:
     text = (PACKAGE / "mod.toml").read_text(encoding="utf-8")
 
-    if 'version = "0.1.0-probe1"' not in text:
-        fail("manifest version is not 0.1.0-probe1")
+    if 'version = "0.1.1-probe1"' not in text:
+        fail("manifest version is not 0.1.1-probe1")
 
     if "permissions" in text:
         match = re.search(r"^permissions\s*=\s*(.+)$", text, re.MULTILINE)

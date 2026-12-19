@@ -45,7 +45,7 @@ Plan v1.0 — `chat history/xihq-vana-port-plan-v1.0.md`
 - Extended offline validation executed PASS 2026-12-18: Part 2 validator (regression 24 tests OK, full run exit 0, Lua 5.4 syntax 355/355, 87 unresolved literal asset candidates for Part 3, only command collision `buffs`; report `port/phase-0/phase-0a-e698ed5-part2-report/`) and Part 2A supplementary verifier (exit 0, Lua syntax 355 passed, PNG failures 0, duplicate asset groups 612; report `port/phase-0/phase-0a-e698ed5-verification-01/`). Source-containing diffs withheld in both reports.
 - Exhaustive effective-source, asset, settings, dependency, controller, native ownership, migration and performance review remains incomplete.
 - Part 3A findings A16–A27; 87 asset occurrences categorized (52/34/1); verify_part3.py executed PASS (24 tests OK, exit 0, review queue 75), report `port/phase-0/phase-0a-e698ed5-part3-report/`.
-- Latest response (newest, intact): `chat history/010-astra-response-2026-12-19-phase-0b-probe-design.md`. Responses 001-009 archived, summarized in `chat history/SUMMARY.md`.
+- Latest response (newest, intact): `chat history/011-astra-response-2026-12-19-phase-0b-identity-fix.md`. Responses 001-010 archived, summarized in `chat history/SUMMARY.md`.
 - Audit progress: `port/phase-0/AUDIT-PROGRESS.md`.
 - Probe not yet built; first milestone `xihq-vana-0.1.0-probe1.zip`.
 - No Android validation yet.

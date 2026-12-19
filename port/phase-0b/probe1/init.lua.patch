@@ -1,0 +1,183 @@
+diff --git a/port/phase-0b/probe1/init.lua b/port/phase-0b/probe1/init.lua
+index 0000000..0000000 100644
+--- a/port/phase-0b/probe1/init.lua
++++ b/port/phase-0b/probe1/init.lua
+@@ -32,6 +32,7 @@ local state = {
+   opened_once = false,
+ }
+ local loaded_mods = {}
+ local installed_mods = {}
++local identity_matches = {}
+ local command_owners = {}
+ local provider_names = {}
+ 
+@@ -104,11 +105,12 @@ local function installed_by_id(id)
+ 
+ local function refresh_mod_snapshot()
+   loaded_mods = {}
+   installed_mods = {}
++  identity_matches = {}
+   command_owners = {}
+   provider_names = {}
+   local loaded_ok, loaded = safe_call(mods.list)
+@@ -151,6 +153,81 @@ local function provider_status(mod_id)
+   return "loaded; provides " .. trim(table.concat(provides, ", "), 80)
+ end
++
++local function normalized_identity(value)
++  value = safe_string(value, "")
++  value = string.lower(value)
++  return value:gsub("[^a-z0-9]+", "")
++end
++
++local function identity_tokens_match(value, tokens)
++  local normalized = normalized_identity(value)
++  for _, token in ipairs(tokens or {}) do
++    if not normalized:find(normalized_identity(token), 1, true) then
++      return false
++    end
++  end
++  return #tokens > 0
++end
++
++local function candidate_identity_match(candidate, spec)
++  if not candidate then
++    return false
++  end
++
++  local candidate_id = safe_string(candidate.id, "")
++  local wanted_id = safe_string(spec.id, "")
++
++  if wanted_id ~= "" and string.lower(candidate_id) == string.lower(wanted_id) then
++    return true, "exact id"
++  end
++
++  if identity_tokens_match(candidate_id, spec.tokens) then
++    return true, "id tokens"
++  end
++
++  if identity_tokens_match(candidate.name, spec.tokens) then
++    return true, "name tokens"
++  end
++
++  return false
++end
++
++local function find_mod(spec)
++  local exact_loaded = loaded_by_id(spec.id)
++  if exact_loaded then
++    identity_matches[spec.label] = {
++      id = exact_loaded.id,
++      name = exact_loaded.name,
++      method = "exact id",
++    }
++    return exact_loaded, true
++  end
++
++  local exact_installed = installed_by_id(spec.id)
++  if exact_installed then
++    identity_matches[spec.label] = {
++      id = exact_installed.id,
++      name = exact_installed.name,
++      method = "exact id",
++    }
++    return exact_installed, false
++  end
++
++  for _, candidate in pairs(loaded_mods) do
++    local matched, method = candidate_identity_match(candidate, spec)
++    if matched then
++      identity_matches[spec.label] = {
++        id = candidate.id,
++        name = candidate.name,
++        method = method,
++      }
++      return candidate, true
++    end
++  end
++
++  for _, candidate in pairs(installed_mods) do
++    local matched, method = candidate_identity_match(candidate, spec)
++    if matched then
++      identity_matches[spec.label] = {
++        id = candidate.id,
++        name = candidate.name,
++        method = method,
++      }
++      return candidate, candidate.loaded == true
++    end
++  end
++
++  return nil, false
++end
++
++local function mod_identity_status(spec)
++  local candidate, loaded = find_mod(spec)
++  if not candidate then
++    return "not found"
++  end
++
++  local match = identity_matches[spec.label]
++  local runtime_id = safe_string(candidate.id, "unknown-id")
++  local suffix = ""
++
++  if match and match.method ~= "exact id" then
++    suffix = " [" .. match.method .. "]"
++  end
++
++  if loaded then
++    return "loaded (" .. runtime_id .. ")" .. suffix
++  end
++
++  if candidate.enabled then
++    return "enabled/not loaded (" .. runtime_id .. ")" .. suffix
++  end
++
++  return "installed/off (" .. runtime_id .. ")" .. suffix
++end
++
+ local function command_status(command)
+   local owners = command_owners[command] or {}
+   if #owners == 0 then
+@@ -206,6 +293,17 @@ local function client_status()
+   return "not exposed; VERIFY"
+ end
+ local function mod_status(mod_id)
++  return mod_identity_status({
++    label = mod_id,
++    id = mod_id,
++    tokens = {},
++  })
++end
++
++local function named_mod_status(label, id, tokens)
++  return mod_identity_status({
++    label = label,
++    id = id,
++    tokens = tokens,
++  })
++end
++
++local function legacy_mod_status(mod_id)
+   local loaded = loaded_by_id(mod_id)
+   local installed = installed_by_id(mod_id)
+ 
+@@ -234,14 +332,14 @@ local function status_text()
+     mode = "UI mode: " .. ui_mode(),
+     controller = "Controller: " .. safe_bool(state.controller_connected, "CONNECTED", "NOT CONNECTED"),
+     client = "Installed client: " .. client_status(),
+     player_bars = "Player Bars       " .. mod_status("player-bars-xiv"),
+-    party_list = "Party List        " .. mod_status("party-list-xiv"),
++    party_list = "Party List        " .. named_mod_status("Party List", "party-list-xiv", {"party", "list"}),
+     target_bar = "Target Bar        " .. mod_status("target-bar-xiv"),
+     enemy_info = "Enemy Info        " .. mod_status("xiv-enemy-info"),
+-    cast_bar = "Cast Bar          " .. mod_status("cast-bar-xiv"),
++    cast_bar = "Cast Bar          " .. named_mod_status("Cast Bar", "cast-bar-xiv", {"cast", "bar"}),
+     config = "Config            " .. mod_status("xiv-config"),
+     skillchain = "Skillchain        " .. mod_status("xiv-skillchain"),
+-    aggro = "Aggro             " .. mod_status("aggro-xiv"),
+-    spell_groups = "Spell Groups      " .. mod_status("spell-groups"),
++    aggro = "Aggro             " .. named_mod_status("Aggro", "aggro-xiv", {"aggro"}),
++    spell_groups = "Spell Groups      " .. named_mod_status("Spell Groups", "spell-groups", {"spell", "group"}),
+     start_conflict = "Start             STATIC: Enemy Info; runtime " ..
+       (state.controller_seen and "observed passively" or "VERIFY"),

@@ -237,6 +237,60 @@ local function mod_status(mod_id)
   return "not found"
 end
 
+
+local function normalized_identity(value)
+  return (safe_string(value, ""):lower():gsub("[^a-z0-9]+", ""))
+end
+
+local function identity_tokens_match(value, tokens)
+  local normalized = normalized_identity(value)
+  if not tokens or #tokens == 0 then return false end
+  for _, token in ipairs(tokens) do
+    if not normalized:find(normalized_identity(token), 1, true) then return false end
+  end
+  return true
+end
+
+local function candidate_identity_match(candidate, wanted_id, tokens)
+  if safe_string(candidate.id, ""):lower() == wanted_id:lower() then
+    return "exact id"
+  end
+  if identity_tokens_match(candidate.id, tokens) then
+    return "id tokens"
+  end
+  if identity_tokens_match(candidate.name, tokens) then
+    return "name tokens"
+  end
+  return nil
+end
+
+local function find_mod(collection, wanted_id, tokens)
+  -- exact id first
+  for _, candidate in pairs(collection) do
+    if candidate_identity_match(candidate, wanted_id, {}) == "exact id" then
+      return candidate, "exact id"
+    end
+  end
+  for _, candidate in pairs(collection) do
+    local method = candidate_identity_match(candidate, wanted_id, tokens)
+    if method then return candidate, method end
+  end
+  return nil, nil
+end
+
+local function named_mod_status(label, id, tokens)
+  local loaded, loaded_method = find_mod(loaded_mods, id, tokens)
+  if loaded then
+    return "loaded (" .. safe_string(loaded.id, id) .. ", " .. loaded_method .. ")"
+  end
+  local installed, installed_method = find_mod(installed_mods, id, tokens)
+  if installed then
+    local state_text = installed.enabled and "enabled/not loaded" or "installed/off"
+    return state_text .. " (" .. safe_string(installed.id, id) .. ", " .. installed_method .. ")"
+  end
+  return "not found"
+end
+
 local function status_text()
   local elapsed = clock() - state.started_at
   local event_rate = 0
@@ -251,14 +305,14 @@ local function status_text()
     client = "Installed client: " .. client_status(),
 
     player_bars = "Player Bars       " .. mod_status("player-bars-xiv"),
-    party_list = "Party List        " .. mod_status("party-list-xiv"),
+    party_list = "Party List        " .. named_mod_status("Party List", "party-list-xiv", {"party", "list"}),
     target_bar = "Target Bar        " .. mod_status("target-bar-xiv"),
     enemy_info = "Enemy Info        " .. mod_status("xiv-enemy-info"),
-    cast_bar = "Cast Bar          " .. mod_status("cast-bar-xiv"),
+    cast_bar = "Cast Bar          " .. named_mod_status("Cast Bar", "cast-bar-xiv", {"cast", "bar"}),
     config = "Config            " .. mod_status("xiv-config"),
     skillchain = "Skillchain        " .. mod_status("xiv-skillchain"),
-    aggro = "Aggro             " .. mod_status("aggro-xiv"),
-    spell_groups = "Spell Groups      " .. mod_status("spell-groups"),
+    aggro = "Aggro             " .. named_mod_status("Aggro", "aggro-xiv", {"aggro"}),
+    spell_groups = "Spell Groups      " .. named_mod_status("Spell Groups", "spell-groups", {"spell", "group"}),
 
     start_conflict = "Start             STATIC: Enemy Info; runtime " ..
       (state.controller_seen and "observed passively" or "VERIFY"),
