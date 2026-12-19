@@ -49,7 +49,7 @@ function M.update()
     return false
   end
 
-  state.suspended = true
+  state.suspended = not state.suspended
   state.holding = false
   state.started_at = nil
   return true

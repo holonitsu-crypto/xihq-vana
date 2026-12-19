@@ -87,6 +87,11 @@ local function ensure_profile()
   for set = 1, 8 do
     profile.sets[tostring(set)] = profile.sets[tostring(set)] or default_set()
   end
+  local proof = profile.sets["1"].left.a
+  if proof and proof.kind == "none" then
+    proof.kind = "attack"
+    proof.label = "ATTACK"
+  end
 
   return profile
 end
