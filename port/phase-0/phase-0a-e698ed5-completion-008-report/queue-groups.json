@@ -1,0 +1,50 @@
+{
+  "categories": {
+    "ANDROID_INSTALLER_REVIEW": 1,
+    "MANUAL_EFFECTIVE_SOURCE_REVIEW": 1,
+    "PROVIDER_REVIEW": 59,
+    "SETTING_REVIEW": 14
+  },
+  "numeric_settings": {
+    "focus-target-xiv": [
+      "last_x",
+      "last_y",
+      "offset_x",
+      "offset_y"
+    ],
+    "pad-bars": [
+      "offset_y"
+    ],
+    "target-bar-xiv": [
+      "place_x",
+      "place_y"
+    ],
+    "xiv-buff-bar": [
+      "offset_x",
+      "offset_y"
+    ],
+    "xiv-cast-bar": [
+      "offset_x"
+    ],
+    "xiv-exp-bar": [
+      "offset_y"
+    ],
+    "xiv-parser": [
+      "offset_x"
+    ],
+    "xiv-party-list": [
+      "offset_x",
+      "offset_y"
+    ]
+  },
+  "provider_groups": {
+    "CONFIG_DYNAMIC": 3,
+    "NOTIFY_BUSY": 2,
+    "PAD_EDITING": 9,
+    "PARTY_CAST": 1,
+    "SHARED_XIV_WRAPPER": 42,
+    "SKILLCHAIN_RULES": 1,
+    "SUGGESTIONS_FACTS_WRAPPER": 1
+  },
+  "unclassified": []
+}

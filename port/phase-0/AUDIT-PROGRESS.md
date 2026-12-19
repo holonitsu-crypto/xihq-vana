@@ -327,3 +327,78 @@ Phase 0B has not started.
 - Exact future archive-root acceptance remains runtime VERIFY.
 - Phase 0A remains open.
 - Phase 0B has not started.
+
+## 2026-12-19 — Phase 0A completion review, response 008
+
+Status: HOLD_FOR_FINAL_STATIC_RECONCILIATION
+
+Parts 1, 2, 2A, 3A and 3B remain completed.
+
+Previously executed validation remains accepted. No previous collector
+or validator rerun is requested.
+
+Completion review:
+
+- PHASE-0A-COMPLETION-REVIEW.md
+- COMPLETION-008-VALIDATION.md
+- tests/regression/phase-0a-completion-008.json
+- tools/verify_completion_008.py
+
+Additional findings A28–A44:
+
+- Five identified controller-filter registration sites across four
+  capture-requesting packages; Part 3A lexical count omitted two
+  protected alias registrations.
+- Pinned Vana filter dispatch continues delivering blocked events
+  and initially blocks the release of an already-taken button.
+- Private release-state cleanup requires separate consideration.
+- Hotbars XIV uses binds.set and binds.unset.
+- Suggestions also requests skillchain/weapon_skills,
+  skillchain/facts and timers/effects_on.
+- Party List dynamically requests target-bar-xiv/casts_for and cast.
+- Notify busy-provider loop expanded.
+- Config service operations and named-layout storage identified.
+- Hotbars macro-library, keyboard and character state documented.
+- Spell Groups ordering and pruning storage documented.
+- HUD Toggles restoration snapshots documented.
+- Buff Bar placement deltas documented.
+- Party List status ordering and hiding preferences documented.
+- Recurring-work occurrence reconciliation:
+  14 non-shadowed frame candidates, 35 non-shadowed recurring timer
+  candidates and 18 non-shadowed deferred-work candidates.
+- Installer implementation confirms static recognition of root-level
+  and containing-folder manifests.
+- Future project archive policy: exactly one root-level manifest
+  with explicit xihq-vana identity.
+- UI Skin staged workload and Status Art ownership retained.
+
+The original 75-row Part 3 review queue has been grouped into
+14 setting rows, 59 provider rows, one installer row and one
+manual effective-source review row.
+
+Runtime-only questions are explicitly retained as R01–R15.
+
+Remaining static work S01–S06:
+
+1. Residual effective-source reachability.
+2. Provider caller graph and outstanding bundled client services.
+3. Complete pointer and keyboard interaction matrix.
+4. Native-operation ownership and restoration mapping.
+5. Remaining package-specific saved-data schemas.
+6. Outstanding evidence review and supplemental validation.
+
+The response 008 validator is supplied, not executed.
+
+B01–B05 remain protected effective embedded baselines.
+
+No automatic regeneration, runtime code, Android installation,
+gameplay execution, migration writes or archive creation occurred.
+
+Phase 0A remains open.
+
+Phase 0B has not started and is not authorized by this review.
+
+Latest response:
+chat history/008-astra-response-2026-12-19-phase-0a-completion-review.md
+
+Next response: 009

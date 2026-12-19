@@ -1,0 +1,652 @@
+{
+  "by_package": {
+    "focus-target-xiv": [
+      1,
+      1,
+      0
+    ],
+    "hotbars-xiv": [
+      1,
+      2,
+      7
+    ],
+    "pad-bars": [
+      2,
+      0,
+      7
+    ],
+    "pending-actions-xiv": [
+      1,
+      0,
+      0
+    ],
+    "player-bars-xiv": [
+      1,
+      2,
+      0
+    ],
+    "suggestions": [
+      0,
+      1,
+      0
+    ],
+    "target-bar-xiv": [
+      1,
+      4,
+      0
+    ],
+    "target-cycle-xiv": [
+      0,
+      0,
+      0
+    ],
+    "timers": [
+      0,
+      2,
+      0
+    ],
+    "xiv-aggro": [
+      1,
+      2,
+      0
+    ],
+    "xiv-buff-bar": [
+      0,
+      1,
+      0
+    ],
+    "xiv-cast-bar": [
+      1,
+      1,
+      0
+    ],
+    "xiv-config": [
+      0,
+      2,
+      0
+    ],
+    "xiv-enemy-info": [
+      0,
+      2,
+      0
+    ],
+    "xiv-exp-bar": [
+      1,
+      2,
+      0
+    ],
+    "xiv-hud-toggles": [
+      0,
+      0,
+      0
+    ],
+    "xiv-notify": [
+      1,
+      2,
+      0
+    ],
+    "xiv-parser": [
+      1,
+      2,
+      0
+    ],
+    "xiv-party-list": [
+      1,
+      4,
+      2
+    ],
+    "xiv-rdm-buffs": [
+      0,
+      1,
+      0
+    ],
+    "xiv-skillchain": [
+      1,
+      2,
+      0
+    ],
+    "xiv-spell-groups": [
+      0,
+      1,
+      0
+    ],
+    "xiv-status-art": [
+      0,
+      0,
+      0
+    ],
+    "xiv-ui-skin": [
+      0,
+      1,
+      2
+    ]
+  },
+  "non_shadowed": {
+    "deferred_work": 18,
+    "frame_callback": 14,
+    "recurring_timer": 35
+  },
+  "raw": {
+    "deferred_work": 25,
+    "frame_callback": 15,
+    "recurring_timer": 47
+  },
+  "retained_sites": [
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "focus-target-xiv",
+      "path": "focus-target-xiv/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 136,
+      "package": "focus-target-xiv",
+      "path": "focus-target-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "deferred_work",
+      "line": 39,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_02.lua::src.actions",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 45,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_02.lua::src.actions",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 59,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_02.lua::src.runner",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 63,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_02.lua::src.runner",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 443,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_04.lua::src.bar",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 479,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_04.lua::src.bar",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 505,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_04.lua::src.bar",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 134,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/_m18_06.lua::src.stock",
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 163,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/init.lua",
+      "reported_interval_seconds": 1.0,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 165,
+      "package": "hotbars-xiv",
+      "path": "hotbars-xiv/init.lua",
+      "reported_interval_seconds": 0.05,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "deferred_work",
+      "line": 145,
+      "package": "pad-bars",
+      "path": "pad-bars/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 372,
+      "package": "pad-bars",
+      "path": "pad-bars/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "deferred_work",
+      "line": 743,
+      "package": "pad-bars",
+      "path": "pad-bars/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "deferred_work",
+      "line": 167,
+      "package": "pad-bars",
+      "path": "pad-bars/src/icon_picker.lua",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 184,
+      "package": "pad-bars",
+      "path": "pad-bars/src/icon_picker.lua",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 499,
+      "package": "pad-bars",
+      "path": "pad-bars/src/icon_picker.lua",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 65,
+      "package": "pad-bars",
+      "path": "pad-bars/src/runner.lua",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 76,
+      "package": "pad-bars",
+      "path": "pad-bars/src/runner.lua",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 82,
+      "package": "pad-bars",
+      "path": "pad-bars/src/runner.lua",
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 191,
+      "package": "pending-actions-xiv",
+      "path": "pending-actions-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "player-bars-xiv",
+      "path": "player-bars-xiv/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 208,
+      "package": "player-bars-xiv",
+      "path": "player-bars-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 208,
+      "package": "player-bars-xiv",
+      "path": "player-bars-xiv/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 88,
+      "package": "suggestions",
+      "path": "suggestions/init.lua",
+      "reported_interval_seconds": 0.01,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "target-bar-xiv",
+      "path": "target-bar-xiv/_m18_09.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 114,
+      "package": "target-bar-xiv",
+      "path": "target-bar-xiv/_m18_11.lua::src.combat",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "target-bar-xiv",
+      "path": "target-bar-xiv/_m18_11.lua::src.combat",
+      "reported_interval_seconds": 1.0,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 377,
+      "package": "target-bar-xiv",
+      "path": "target-bar-xiv/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 378,
+      "package": "target-bar-xiv",
+      "path": "target-bar-xiv/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 153,
+      "package": "timers",
+      "path": "timers/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 158,
+      "package": "timers",
+      "path": "timers/init.lua",
+      "reported_interval_seconds": 0.05,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-aggro",
+      "path": "xiv-aggro/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 229,
+      "package": "xiv-aggro",
+      "path": "xiv-aggro/init.lua",
+      "reported_interval_seconds": 0.1,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 237,
+      "package": "xiv-aggro",
+      "path": "xiv-aggro/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 15,
+      "package": "xiv-buff-bar",
+      "path": "xiv-buff-bar/init.lua",
+      "reported_interval_seconds": 0.5,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-cast-bar",
+      "path": "xiv-cast-bar/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "frame_callback",
+      "line": 266,
+      "package": "xiv-cast-bar",
+      "path": "xiv-cast-bar/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 315,
+      "package": "xiv-config",
+      "path": "xiv-config/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 122,
+      "package": "xiv-config",
+      "path": "xiv-config/src/hud_config.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 541,
+      "package": "xiv-enemy-info",
+      "path": "xiv-enemy-info/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 547,
+      "package": "xiv-enemy-info",
+      "path": "xiv-enemy-info/init.lua",
+      "reported_interval_seconds": 0.033,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-exp-bar",
+      "path": "xiv-exp-bar/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 265,
+      "package": "xiv-exp-bar",
+      "path": "xiv-exp-bar/init.lua",
+      "reported_interval_seconds": 1.0,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 277,
+      "package": "xiv-exp-bar",
+      "path": "xiv-exp-bar/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-notify",
+      "path": "xiv-notify/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 146,
+      "package": "xiv-notify",
+      "path": "xiv-notify/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 204,
+      "package": "xiv-notify",
+      "path": "xiv-notify/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-parser",
+      "path": "xiv-parser/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 339,
+      "package": "xiv-parser",
+      "path": "xiv-parser/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 340,
+      "package": "xiv-parser",
+      "path": "xiv-parser/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/_m18_00.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 112,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "deferred_work",
+      "line": 345,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 352,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/init.lua",
+      "reported_interval_seconds": 0.5,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 359,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/init.lua",
+      "reported_interval_seconds": 0.5,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 1070,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 1071,
+      "package": "xiv-party-list",
+      "path": "xiv-party-list/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 304,
+      "package": "xiv-rdm-buffs",
+      "path": "xiv-rdm-buffs/init.lua",
+      "reported_interval_seconds": 0.5,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 123,
+      "package": "xiv-skillchain",
+      "path": "xiv-skillchain/_m18_04.lua::src.hud_config",
+      "reported_interval_seconds": 0.25,
+      "source_class": "EMBEDDED_STARTUP_CANDIDATE"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 279,
+      "package": "xiv-skillchain",
+      "path": "xiv-skillchain/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "frame_callback",
+      "line": 283,
+      "package": "xiv-skillchain",
+      "path": "xiv-skillchain/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 212,
+      "package": "xiv-spell-groups",
+      "path": "xiv-spell-groups/window.lua",
+      "reported_interval_seconds": null,
+      "source_class": "PHYSICAL_CANDIDATE"
+    },
+    {
+      "category": "deferred_work",
+      "line": 118,
+      "package": "xiv-ui-skin",
+      "path": "xiv-ui-skin/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "deferred_work",
+      "line": 120,
+      "package": "xiv-ui-skin",
+      "path": "xiv-ui-skin/init.lua",
+      "source_class": "MANIFEST_ENTRY"
+    },
+    {
+      "category": "recurring_timer",
+      "line": 150,
+      "package": "xiv-ui-skin",
+      "path": "xiv-ui-skin/init.lua",
+      "reported_interval_seconds": 0.25,
+      "source_class": "MANIFEST_ENTRY"
+    }
+  ],
+  "shadowed": {
+    "deferred_work": 7,
+    "frame_callback": 1,
+    "recurring_timer": 12
+  },
+  "unknown_classes": [],
+  "unresolved_intervals": [
+    {
+      "line": 212,
+      "path": "xiv-spell-groups/window.lua"
+    }
+  ]
+}

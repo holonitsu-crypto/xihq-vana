@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "response": "008",
+  "phase": "0A",
+  "decision": "HOLD_FOR_FINAL_STATIC_RECONCILIATION",
+  "project_revision": "c160590a2c93d94d8bae216ed852d9e7081a753e",
+  "xiv_revision": "e698ed53f7feb0cad7ebc08cda7871ea42eb88fd",
+  "vana_revision": "de46e1bda5281aa517f2bc3fcc7e24f96da3c668",
+  "manifests": 24,
+  "physical_lua": 230,
+  "embedded_candidates": 125,
+  "bundle_containers": 49,
+  "settings_count": 158,
+  "numeric_limit_candidates": 14,
+  "declared_command_names": 41,
+  "declared_collisions": {
+    "buffs": [
+      "xiv-rdm-buffs",
+      "xiv-spell-groups"
+    ]
+  },
+  "protected_divergences": {
+    "B01": "focus-target-xiv/_m18_01.lua::src.xiv",
+    "B02": "target-bar-xiv/_m18_10.lua::src.xiv",
+    "B03": "target-bar-xiv/_m18_11.lua::src.combat",
+    "B04": "target-bar-xiv/_m18_12.lua::src.status_png",
+    "B05": "xiv-party-list/_m18_02.lua::src.status_png"
+  },
+  "asset_occurrences": 87,
+  "asset_dispositions": {
+    "SCANNER_FRAGMENT_RESOLVED": 52,
+    "GUARDED_BACKGROUND_WITH_NATIVE_FALLBACK": 34,
+    "DYNAMIC_FAMILY_COMPLETE": 1
+  },
+  "review_queue": {
+    "SETTING_REVIEW": 14,
+    "PROVIDER_REVIEW": 59,
+    "ANDROID_INSTALLER_REVIEW": 1,
+    "MANUAL_EFFECTIVE_SOURCE_REVIEW": 1
+  },
+  "provider_review_groups": {
+    "SHARED_XIV_WRAPPER": 42,
+    "PAD_EDITING": 9,
+    "SKILLCHAIN_RULES": 1,
+    "SUGGESTIONS_FACTS_WRAPPER": 1,
+    "CONFIG_DYNAMIC": 3,
+    "NOTIFY_BUSY": 2,
+    "PARTY_CAST": 1
+  },
+  "numeric_settings": {
+    "focus-target-xiv": [
+      "last_x",
+      "last_y",
+      "offset_x",
+      "offset_y"
+    ],
+    "pad-bars": [
+      "offset_y"
+    ],
+    "target-bar-xiv": [
+      "place_x",
+      "place_y"
+    ],
+    "xiv-buff-bar": [
+      "offset_x",
+      "offset_y"
+    ],
+    "xiv-cast-bar": [
+      "offset_x"
+    ],
+    "xiv-exp-bar": [
+      "offset_y"
+    ],
+    "xiv-parser": [
+      "offset_x"
+    ],
+    "xiv-party-list": [
+      "offset_x",
+      "offset_y"
+    ]
+  },
+  "recurring_raw": {
+    "frame_callback": 15,
+    "recurring_timer": 47,
+    "deferred_work": 25
+  },
+  "recurring_shadowed": {
+    "frame_callback": 1,
+    "recurring_timer": 12,
+    "deferred_work": 7
+  },
+  "recurring_non_shadowed": {
+    "frame_callback": 14,
+    "recurring_timer": 35,
+    "deferred_work": 18
+  },
+  "recurring_by_package": {
+    "focus-target-xiv": [1, 1, 0],
+    "hotbars-xiv": [1, 2, 7],
+    "pad-bars": [2, 0, 7],
+    "pending-actions-xiv": [1, 0, 0],
+    "player-bars-xiv": [1, 2, 0],
+    "suggestions": [0, 1, 0],
+    "target-bar-xiv": [1, 4, 0],
+    "target-cycle-xiv": [0, 0, 0],
+    "timers": [0, 2, 0],
+    "xiv-aggro": [1, 2, 0],
+    "xiv-buff-bar": [0, 1, 0],
+    "xiv-cast-bar": [1, 1, 0],
+    "xiv-config": [0, 2, 0],
+    "xiv-enemy-info": [0, 2, 0],
+    "xiv-exp-bar": [1, 2, 0],
+    "xiv-hud-toggles": [0, 0, 0],
+    "xiv-notify": [1, 2, 0],
+    "xiv-parser": [1, 2, 0],
+    "xiv-party-list": [1, 4, 2],
+    "xiv-rdm-buffs": [0, 1, 0],
+    "xiv-skillchain": [1, 2, 0],
+    "xiv-spell-groups": [0, 1, 0],
+    "xiv-status-art": [0, 0, 0],
+    "xiv-ui-skin": [0, 1, 2]
+  },
+  "capture_packages": [
+    "pad-bars",
+    "target-cycle-xiv",
+    "xiv-enemy-info",
+    "xiv-hud-toggles"
+  ],
+  "identified_registration_sites": [
+    "pad-bars/init.lua",
+    "pad-bars/src/icon_picker.lua",
+    "target-cycle-xiv/init.lua",
+    "xiv-enemy-info/init.lua",
+    "xiv-hud-toggles/init.lua"
+  ],
+  "installer": {
+    "root_level_manifest_recognized_statically": true,
+    "containing_folder_manifest_recognized_statically": true,
+    "future_project_root_policy": "ROOT_LEVEL_SINGLE_MANIFEST",
+    "future_project_id": "xihq-vana",
+    "concrete_android_archive_accepted": false
+  },
+  "remaining_static": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06"
+  ],
+  "runtime_verify": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15"
+  ],
+  "phase_0a_complete": false,
+  "phase_0b_started": false,
+  "runtime_code_added": false,
+  "archive_created": false,
+  "android_tested": false,
+  "migration_written": false,
+  "bundles_regenerated": false
+}

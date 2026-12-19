@@ -1,0 +1,33 @@
+{
+  "absence_proven": false,
+  "candidate_paths": [
+    "crates/vana-client/assets/mods/skillchain/init.lua",
+    "crates/vana-client/assets/mods/skillchain/mod.toml",
+    "crates/vana-client/assets/mods/skillchain/sc.lua",
+    "crates/vana-client/assets/mods/skillchain/tests/tracking.lua",
+    "crates/vana-client/assets/mods/skillchain/tracker.lua",
+    "crates/vana-client/src/client/skillchain.rs",
+    "crates/vana-client/src/dat/skillchains.rs"
+  ],
+  "runtime_availability_confirmed": false,
+  "service_declaration_candidates": [
+    {
+      "kind": "service_registration_candidate",
+      "line": 205,
+      "path": "crates/vana-client/assets/mods/skillchain/init.lua",
+      "service": "facts"
+    },
+    {
+      "kind": "service_registration_candidate",
+      "line": 224,
+      "path": "crates/vana-client/assets/mods/skillchain/init.lua",
+      "service": "weapon_skills"
+    },
+    {
+      "kind": "service_registration_candidate",
+      "line": 233,
+      "path": "crates/vana-client/assets/mods/skillchain/init.lua",
+      "service": "rules"
+    }
+  ]
+}

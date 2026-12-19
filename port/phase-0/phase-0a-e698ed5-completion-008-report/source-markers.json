@@ -1,0 +1,68 @@
+{
+  "vana:crates/vana-client/src/client/lua/input.rs": {
+    "blocked_release": true,
+    "filter_list": true,
+    "pad_filter": true,
+    "taken_mask": true
+  },
+  "vana:crates/vana-client/src/modpack.rs": {
+    "archive_test": true,
+    "lua_manifest": true,
+    "lua_pack": true,
+    "lua_prefix": true,
+    "lua_target": true
+  },
+  "xiv:hotbars-xiv/src/data.lua": {
+    "last_member": true,
+    "macros_file": true
+  },
+  "xiv:hotbars-xiv/src/keys.lua": {
+    "binds_set": true,
+    "binds_unset": true
+  },
+  "xiv:suggestions/facts.lua": {
+    "skillchain_facts": true,
+    "skillchain_weapon_skills": true,
+    "timer_effects": true
+  },
+  "xiv:target-bar-xiv/init.lua": {
+    "provides_cast": true,
+    "provides_casts_for": true
+  },
+  "xiv:timers/init.lua": {
+    "provides_effects": true
+  },
+  "xiv:xiv-buff-bar/src/bar.lua": {
+    "drag_delta": true
+  },
+  "xiv:xiv-config/init.lua": {
+    "named_layouts": true,
+    "owners": true
+  },
+  "xiv:xiv-enemy-info/init.lua": {
+    "aliased_pad_registration": true,
+    "blocked_guard": true
+  },
+  "xiv:xiv-hud-toggles/init.lua": {
+    "aliased_pad_registration": true,
+    "chat_restoration": true
+  },
+  "xiv:xiv-party-list/init.lua": {
+    "batch_cast": true,
+    "individual_cast": true,
+    "status_hidden": true,
+    "status_order": true
+  },
+  "xiv:xiv-spell-groups/prune.lua": {
+    "character_scope": true,
+    "off_table": true
+  },
+  "xiv:xiv-spell-groups/sort.lua": {
+    "character_scope": true,
+    "orders": true
+  },
+  "xiv:xiv-spell-groups/window.lua": {
+    "follow_interval": true,
+    "follow_timer": true
+  }
+}
